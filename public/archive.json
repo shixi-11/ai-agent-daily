@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-11-24T00:23:47.698Z",
+  "generatedAt": "2026-11-29T05:11:55.388Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-11-24",
-    "url": "/daily/2026/11/24/",
+    "date": "2026-11-29",
+    "url": "/daily/2026/11/29/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/11/24/"
+    "alternateUrl": "/daily/en/2026/11/29/"
   },
   "reports": [
+    {
+      "date": "2026-11-29",
+      "title": "AI Agent把结果交给验证",
+      "lead": "蛋白质设计、医学模型与创作教程各有进展；从提出候选到执行动作，证据和边界仍要分别核对。",
+      "url": "/daily/2026/11/29/",
+      "alternateUrl": "/daily/en/2026/11/29/",
+      "publicPath": "2026/11/29/index.html",
+      "sourceFile": "20261129_ALUX_AI智能体情报日报.html",
+      "sha256": "3e56dfaff2053d476c9a2bd22484f4b0ab3317097de4ce6a4b281f07acedb827",
+      "publicSha256": "e389ca769b86a5e9000695b4a418757e73ae53d1f334fb534b389e619efa09c8"
+    },
     {
       "date": "2026-11-24",
       "title": "AI Agent连接范围与验证边界",
@@ -21,7 +32,7 @@
       "publicPath": "2026/11/24/index.html",
       "sourceFile": "20261124_ALUX_AI智能体情报日报.html",
       "sha256": "5b2a44fc555fdc72d0ccf70360ea9765f25a9201bde3a881a9b517f40daf5adb",
-      "publicSha256": "b96b703edafb2969e9955324bb4cad6c11786577eec7b5e6934c4075681ca670"
+      "publicSha256": "ee04628b7a00e8e80edf900711e75c7469328f2a864d41c5ee9cc93a1c030d4b"
     },
     {
       "date": "2026-11-23",

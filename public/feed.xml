@@ -6,6 +6,13 @@
     <description>新模型、新产品与有趣发现。由光之十一出品。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-11-29 AI Agent把结果交给验证</title>
+      <link>https://ai.alux.network/daily/2026/11/29/</link>
+      <guid>https://ai.alux.network/daily/2026/11/29/</guid>
+      <pubDate>Sat, 28 Nov 2026 16:00:00 GMT</pubDate>
+      <description>蛋白质设计、医学模型与创作教程各有进展；从提出候选到执行动作，证据和边界仍要分别核对。</description>
+    </item>
+    <item>
       <title>2026-11-24 AI Agent连接范围与验证边界</title>
       <link>https://ai.alux.network/daily/2026/11/24/</link>
       <guid>https://ai.alux.network/daily/2026/11/24/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/2026/10/20/</guid>
       <pubDate>Mon, 19 Oct 2026 16:00:00 GMT</pubDate>
       <description>新模型压低调用成本，开放权重细分部署档位；从会说话的肖像到儿童阅读，AI正试着把复杂能力放进更具体的日常入口。</description>
-    </item>
-    <item>
-      <title>2026-10-19 AI Agent让结果经得起检查</title>
-      <link>https://ai.alux.network/daily/2026/10/19/</link>
-      <guid>https://ai.alux.network/daily/2026/10/19/</guid>
-      <pubDate>Sun, 18 Oct 2026 16:00:00 GMT</pubDate>
-      <description>材料权重、语音轮次与积木连接都有了可检查的入口；从招聘模拟到公益股权，今天更值得看的是证据与承诺之间的距离。</description>
     </item>
   </channel>
 </rss>

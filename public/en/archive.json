@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-11-24T00:23:47.698Z",
+  "generatedAt": "2026-11-29T05:11:55.388Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-11-24",
-    "url": "/daily/en/2026/11/24/",
+    "date": "2026-11-29",
+    "url": "/daily/en/2026/11/29/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/11/24/"
+    "alternateUrl": "/daily/2026/11/29/"
   },
   "reports": [
+    {
+      "date": "2026-11-29",
+      "title": "AI Agent — Verify Results",
+      "lead": "Protein design, medical models, and creative workflows are advancing. Proposing a candidate, validating it, and acting on it remain separate steps.",
+      "url": "/daily/en/2026/11/29/",
+      "alternateUrl": "/daily/2026/11/29/",
+      "publicPath": "en/2026/11/29/index.html",
+      "sourceFile": "20261129.body.html",
+      "sha256": "f38df60dea711883b3a57af495c9a29266bbcf4a9c492745675d95e6b2ce90ff",
+      "publicSha256": "aea2bcfd8ef35348667d121fadb95af102b2dd12b78f3d3f8f27d53684d1dac7"
+    },
     {
       "date": "2026-11-24",
       "title": "AI Agent — Context, Controls, and Proof",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/11/24/index.html",
       "sourceFile": "20261124.body.html",
       "sha256": "5b1e8827c9c3fc842fc8c5e5500febe330bc091c72de53b939d780683daffc5a",
-      "publicSha256": "3816f43d85f0187b3a789f3ca844b06e752a708b95369906222404c25165844e"
+      "publicSha256": "4dab8b28ed2f2776f5d53fe27fdcd1bda758a50283d4e085f34c5883199764e6"
     },
     {
       "date": "2026-11-23",
