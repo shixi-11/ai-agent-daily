@@ -6,6 +6,13 @@
     <description>新模型、新产品与有趣发现。由光之十一出品。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-01 AI Agent生成与工作流</title>
+      <link>https://ai.alux.network/daily/2026/12/01/</link>
+      <guid>https://ai.alux.network/daily/2026/12/01/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>多模态检索、专业决策与共享桌面，把AI的价值从答出一句话推进到可查、可改、可接手的结果。</description>
+    </item>
+    <item>
       <title>2026-11-29 AI Agent把结果交给验证</title>
       <link>https://ai.alux.network/daily/2026/11/29/</link>
       <guid>https://ai.alux.network/daily/2026/11/29/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/2026/10/21/</guid>
       <pubDate>Tue, 20 Oct 2026 16:00:00 GMT</pubDate>
       <description>Voxtral 3扩展语音能力，小项目把照片、笔记和桌面变成可操作的入口；系统研究则追问，哪些状态值得保留。</description>
-    </item>
-    <item>
-      <title>2026-10-20 AI Agent把等待与依赖减下来</title>
-      <link>https://ai.alux.network/daily/2026/10/20/</link>
-      <guid>https://ai.alux.network/daily/2026/10/20/</guid>
-      <pubDate>Mon, 19 Oct 2026 16:00:00 GMT</pubDate>
-      <description>新模型压低调用成本，开放权重细分部署档位；从会说话的肖像到儿童阅读，AI正试着把复杂能力放进更具体的日常入口。</description>
     </item>
   </channel>
 </rss>

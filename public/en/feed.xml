@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-01 AI Agent — Making AI Output Work Beyond the First Answer</title>
+      <link>https://ai.alux.network/daily/en/2026/12/01/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/01/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Multimodal retrieval, specialized decisions, and shared desktops move AI toward results people can inspect, edit, and take over.</description>
+    </item>
+    <item>
       <title>2026-11-29 AI Agent — Verify Results</title>
       <link>https://ai.alux.network/daily/en/2026/11/29/</link>
       <guid>https://ai.alux.network/daily/en/2026/11/29/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/10/21/</guid>
       <pubDate>Tue, 20 Oct 2026 16:00:00 GMT</pubDate>
       <description>Voxtral 3 expands voice capabilities as small projects turn photos, notes, and desktops into places to act. Systems research asks which state is worth keeping.</description>
-    </item>
-    <item>
-      <title>2026-10-20 AI Agent — Less Waiting and Dependence</title>
-      <link>https://ai.alux.network/daily/en/2026/10/20/</link>
-      <guid>https://ai.alux.network/daily/en/2026/10/20/</guid>
-      <pubDate>Mon, 19 Oct 2026 16:00:00 GMT</pubDate>
-      <description>New models cut API costs and refine deployment choices. Talking portraits, phone agents, and phonics stories put complex capabilities into more specific everyday experiences.</description>
     </item>
   </channel>
 </rss>

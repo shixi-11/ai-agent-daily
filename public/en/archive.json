@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-11-29T05:11:55.388Z",
+  "generatedAt": "2026-12-01T07:48:52.212Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-11-29",
-    "url": "/daily/en/2026/11/29/",
+    "date": "2026-12-01",
+    "url": "/daily/en/2026/12/01/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/11/29/"
+    "alternateUrl": "/daily/2026/12/01/"
   },
   "reports": [
+    {
+      "date": "2026-12-01",
+      "title": "AI Agent — Making AI Output Work Beyond the First Answer",
+      "lead": "Multimodal retrieval, specialized decisions, and shared desktops move AI toward results people can inspect, edit, and take over.",
+      "url": "/daily/en/2026/12/01/",
+      "alternateUrl": "/daily/2026/12/01/",
+      "publicPath": "en/2026/12/01/index.html",
+      "sourceFile": "20261201.body.html",
+      "sha256": "f04e82fd551b30df4f684ab84c42df644e42383fa43a3e869714df9bff02fd5c",
+      "publicSha256": "a0a9fae643694076299352aabc796043a981c20405a1fcebabac03cf344a7605"
+    },
     {
       "date": "2026-11-29",
       "title": "AI Agent — Verify Results",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/11/29/index.html",
       "sourceFile": "20261129.body.html",
       "sha256": "f38df60dea711883b3a57af495c9a29266bbcf4a9c492745675d95e6b2ce90ff",
-      "publicSha256": "aea2bcfd8ef35348667d121fadb95af102b2dd12b78f3d3f8f27d53684d1dac7"
+      "publicSha256": "cf4b042b246586d271e871b20079352fdf9d9cd23ff86bfedb1704e1211b4b3f"
     },
     {
       "date": "2026-11-24",

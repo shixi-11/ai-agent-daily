@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-11-29T05:11:55.388Z",
+  "generatedAt": "2026-12-01T07:48:52.212Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-11-29",
-    "url": "/daily/2026/11/29/",
+    "date": "2026-12-01",
+    "url": "/daily/2026/12/01/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/11/29/"
+    "alternateUrl": "/daily/en/2026/12/01/"
   },
   "reports": [
+    {
+      "date": "2026-12-01",
+      "title": "AI Agent生成与工作流",
+      "lead": "多模态检索、专业决策与共享桌面，把AI的价值从答出一句话推进到可查、可改、可接手的结果。",
+      "url": "/daily/2026/12/01/",
+      "alternateUrl": "/daily/en/2026/12/01/",
+      "publicPath": "2026/12/01/index.html",
+      "sourceFile": "20261201_ALUX_AI智能体情报日报.html",
+      "sha256": "f289b2821029160d10b084d1db3575677cc8672fe962a89140bb4ece076677f2",
+      "publicSha256": "508a72c44ccbf92ed9bfd612290270769ef486f5dc03af2e7d6bcf4b183713b4"
+    },
     {
       "date": "2026-11-29",
       "title": "AI Agent把结果交给验证",
@@ -21,7 +32,7 @@
       "publicPath": "2026/11/29/index.html",
       "sourceFile": "20261129_ALUX_AI智能体情报日报.html",
       "sha256": "3e56dfaff2053d476c9a2bd22484f4b0ab3317097de4ce6a4b281f07acedb827",
-      "publicSha256": "e389ca769b86a5e9000695b4a418757e73ae53d1f334fb534b389e619efa09c8"
+      "publicSha256": "5cb86f2759b2868cfda3395e593c99a295818b84861daed84b86013f55c05805"
     },
     {
       "date": "2026-11-24",
