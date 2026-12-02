@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-02 AI Agent — Models at Work</title>
+      <link>https://ai.alux.network/daily/en/2026/12/02/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/02/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Specialist models reach cells, translation, and managed runtimes. New hardware and small creative tools offer practical ways to explore.</description>
+    </item>
+    <item>
       <title>2026-12-01 AI Agent — Making AI Output Work Beyond the First Answer</title>
       <link>https://ai.alux.network/daily/en/2026/12/01/</link>
       <guid>https://ai.alux.network/daily/en/2026/12/01/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/10/22/</guid>
       <pubDate>Wed, 21 Oct 2026 16:00:00 GMT</pubDate>
       <description>Flint brings tool calling to local devices, Rerank 5 isolates relevant passages, and Claude Duet tries to organize work proactively. Small projects turn screens, speech, and an old game into new ways to interact.</description>
-    </item>
-    <item>
-      <title>2026-10-21 AI Agent — Voice Meets Personal Tools</title>
-      <link>https://ai.alux.network/daily/en/2026/10/21/</link>
-      <guid>https://ai.alux.network/daily/en/2026/10/21/</guid>
-      <pubDate>Tue, 20 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Voxtral 3 expands voice capabilities as small projects turn photos, notes, and desktops into places to act. Systems research asks which state is worth keeping.</description>
     </item>
   </channel>
 </rss>

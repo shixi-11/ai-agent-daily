@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-01T07:48:52.212Z",
+  "generatedAt": "2026-12-02T04:30:46.079Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-01",
-    "url": "/daily/en/2026/12/01/",
+    "date": "2026-12-02",
+    "url": "/daily/en/2026/12/02/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/01/"
+    "alternateUrl": "/daily/2026/12/02/"
   },
   "reports": [
+    {
+      "date": "2026-12-02",
+      "title": "AI Agent — Models at Work",
+      "lead": "Specialist models reach cells, translation, and managed runtimes. New hardware and small creative tools offer practical ways to explore.",
+      "url": "/daily/en/2026/12/02/",
+      "alternateUrl": "/daily/2026/12/02/",
+      "publicPath": "en/2026/12/02/index.html",
+      "sourceFile": "20261202.body.html",
+      "sha256": "3e929511bf44fa7707e14ac77dc87590cb6dc02eb620b8051365f30224e9cf2b",
+      "publicSha256": "372e95e487c1ccae5870e234d6b02fcdf69f9abdd3c93f222e456cb6d8c6c689"
+    },
     {
       "date": "2026-12-01",
       "title": "AI Agent — Making AI Output Work Beyond the First Answer",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/01/index.html",
       "sourceFile": "20261201.body.html",
       "sha256": "f04e82fd551b30df4f684ab84c42df644e42383fa43a3e869714df9bff02fd5c",
-      "publicSha256": "a0a9fae643694076299352aabc796043a981c20405a1fcebabac03cf344a7605"
+      "publicSha256": "4ea3976b5efb15a5b0d8181dfbc5069f5c23bff0498c18f3febefc87a820bdde"
     },
     {
       "date": "2026-11-29",
