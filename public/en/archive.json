@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-02T04:30:46.079Z",
+  "generatedAt": "2026-12-04T11:23:40.267Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-02",
-    "url": "/daily/en/2026/12/02/",
+    "date": "2026-12-03",
+    "url": "/daily/en/2026/12/03/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/02/"
+    "alternateUrl": "/daily/2026/12/03/"
   },
   "reports": [
+    {
+      "date": "2026-12-03",
+      "title": "AI Agent — Live Speech, Visible Edits",
+      "lead": "Voice models cut waiting while creative tools expose revisions and evidence. Open weights still do not imply commercial-use rights.",
+      "url": "/daily/en/2026/12/03/",
+      "alternateUrl": "/daily/2026/12/03/",
+      "publicPath": "en/2026/12/03/index.html",
+      "sourceFile": "20261203.body.html",
+      "sha256": "85165e755d885fb4f5838872f9c3614d6ac0664e6e17ac2b1734b1d6a03dc3c5",
+      "publicSha256": "4012390cc894deec5a21ffe9271069d76f2b89593ffb02223b1b0a4c44d4e3d8"
+    },
     {
       "date": "2026-12-02",
       "title": "AI Agent — Models at Work",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/02/index.html",
       "sourceFile": "20261202.body.html",
       "sha256": "3e929511bf44fa7707e14ac77dc87590cb6dc02eb620b8051365f30224e9cf2b",
-      "publicSha256": "372e95e487c1ccae5870e234d6b02fcdf69f9abdd3c93f222e456cb6d8c6c689"
+      "publicSha256": "9dc3d9b42d8cbc3275bfc88b2e48c8a3a285ab5c7d70a577d2c6c3e76668c992"
     },
     {
       "date": "2026-12-01",

@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-03 AI Agent — Live Speech, Visible Edits</title>
+      <link>https://ai.alux.network/daily/en/2026/12/03/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/03/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Voice models cut waiting while creative tools expose revisions and evidence. Open weights still do not imply commercial-use rights.</description>
+    </item>
+    <item>
       <title>2026-12-02 AI Agent — Models at Work</title>
       <link>https://ai.alux.network/daily/en/2026/12/02/</link>
       <guid>https://ai.alux.network/daily/en/2026/12/02/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/10/23/</guid>
       <pubDate>Thu, 22 Oct 2026 16:00:00 GMT</pubDate>
       <description>Decision APIs reach general availability, design models plan layouts, and password managers help authorize agents. Small projects reconnect code, voice messages, and workspaces.</description>
-    </item>
-    <item>
-      <title>2026-10-22 AI Agent — Models Get Practical</title>
-      <link>https://ai.alux.network/daily/en/2026/10/22/</link>
-      <guid>https://ai.alux.network/daily/en/2026/10/22/</guid>
-      <pubDate>Wed, 21 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Flint brings tool calling to local devices, Rerank 5 isolates relevant passages, and Claude Duet tries to organize work proactively. Small projects turn screens, speech, and an old game into new ways to interact.</description>
     </item>
   </channel>
 </rss>

@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-02T04:30:46.079Z",
+  "generatedAt": "2026-12-04T11:23:40.267Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-02",
-    "url": "/daily/2026/12/02/",
+    "date": "2026-12-03",
+    "url": "/daily/2026/12/03/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/02/"
+    "alternateUrl": "/daily/en/2026/12/03/"
   },
   "reports": [
+    {
+      "date": "2026-12-03",
+      "title": "AI Agent实时交谈与可检查创作",
+      "lead": "实时语音继续缩短等待，创作工具把修改与证据交还用户；开放权重与可商用仍须分开判断。",
+      "url": "/daily/2026/12/03/",
+      "alternateUrl": "/daily/en/2026/12/03/",
+      "publicPath": "2026/12/03/index.html",
+      "sourceFile": "20261203_ALUX_AI智能体情报日报.html",
+      "sha256": "03a3472b79793e00ff62621f449a18145ff5bda834be1f6104693be6caaed946",
+      "publicSha256": "64db9ed0bcaf28ce1b094636e9491a3df8a55725d8fbdfb628cff95e5025b957"
+    },
     {
       "date": "2026-12-02",
       "title": "AI Agent模型走进细胞与现场",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/02/index.html",
       "sourceFile": "20261202_ALUX_AI智能体情报日报.html",
       "sha256": "36c24e17c57572653417224ad2670f48592f9a3aa8cf7d423823111ffb03dcc7",
-      "publicSha256": "04cff9581e11c698b666cdcce8d3a6d2b8ce21d9c41419fc39703bf6908fbbd8"
+      "publicSha256": "539399ba65399939f4d4d049190f89bcd620f725ccdd5318b519ae3761553a84"
     },
     {
       "date": "2026-12-01",
