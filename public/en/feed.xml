@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-05 AI Agent — Long Tasks, Inspectable Research</title>
+      <link>https://ai.alux.network/daily/en/2026/12/05/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/05/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Open models expand long-running work while research agents expose their reasoning and review paths. Games, creative tools, and farm robots offer concrete new uses.</description>
+    </item>
+    <item>
       <title>2026-12-03 AI Agent — Live Speech, Visible Edits</title>
       <link>https://ai.alux.network/daily/en/2026/12/03/</link>
       <guid>https://ai.alux.network/daily/en/2026/12/03/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/10/24/</guid>
       <pubDate>Fri, 23 Oct 2026 16:00:00 GMT</pubDate>
       <description>Kimi adds 3D creation, MiniMax releases weights, and an audio-only model explores natural conversation. Agents also reach TVs and image editors, with more concrete permission and failure checks.</description>
-    </item>
-    <item>
-      <title>2026-10-23 AI Agent — Decisions Meet Actions</title>
-      <link>https://ai.alux.network/daily/en/2026/10/23/</link>
-      <guid>https://ai.alux.network/daily/en/2026/10/23/</guid>
-      <pubDate>Thu, 22 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Decision APIs reach general availability, design models plan layouts, and password managers help authorize agents. Small projects reconnect code, voice messages, and workspaces.</description>
     </item>
   </channel>
 </rss>

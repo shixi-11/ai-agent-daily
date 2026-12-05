@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-04T11:23:40.267Z",
+  "generatedAt": "2026-12-05T14:45:22.861Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-03",
-    "url": "/daily/2026/12/03/",
+    "date": "2026-12-05",
+    "url": "/daily/2026/12/05/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/03/"
+    "alternateUrl": "/daily/en/2026/12/05/"
   },
   "reports": [
+    {
+      "date": "2026-12-05",
+      "title": "AI Agent长任务模型与可检查研究",
+      "lead": "开放模型扩展长程工作，科研Agent公开推理与复核路径；游戏、声画和田间机器人带来可见的新玩法。",
+      "url": "/daily/2026/12/05/",
+      "alternateUrl": "/daily/en/2026/12/05/",
+      "publicPath": "2026/12/05/index.html",
+      "sourceFile": "20261205_ALUX_AI智能体情报日报.html",
+      "sha256": "8fd5d98350ecd112dcf0e3ee931ba10cfdb850a95031714af4b97675384d96a6",
+      "publicSha256": "5570d6082df7e1ce15ebd7d0ee6e41bf249c8a45cd2261ac7fb368493b416cfb"
+    },
     {
       "date": "2026-12-03",
       "title": "AI Agent实时交谈与可检查创作",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/03/index.html",
       "sourceFile": "20261203_ALUX_AI智能体情报日报.html",
       "sha256": "03a3472b79793e00ff62621f449a18145ff5bda834be1f6104693be6caaed946",
-      "publicSha256": "64db9ed0bcaf28ce1b094636e9491a3df8a55725d8fbdfb628cff95e5025b957"
+      "publicSha256": "d62f396cbd793a32462f874c6b49497d7be8b73807b7c485d7e8c5eabe09a086"
     },
     {
       "date": "2026-12-02",

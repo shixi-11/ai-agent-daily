@@ -6,6 +6,13 @@
     <description>新模型、新产品与有趣发现。由光之十一出品。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-05 AI Agent长任务模型与可检查研究</title>
+      <link>https://ai.alux.network/daily/2026/12/05/</link>
+      <guid>https://ai.alux.network/daily/2026/12/05/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+      <description>开放模型扩展长程工作，科研Agent公开推理与复核路径；游戏、声画和田间机器人带来可见的新玩法。</description>
+    </item>
+    <item>
       <title>2026-12-03 AI Agent实时交谈与可检查创作</title>
       <link>https://ai.alux.network/daily/2026/12/03/</link>
       <guid>https://ai.alux.network/daily/2026/12/03/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/2026/10/24/</guid>
       <pubDate>Fri, 23 Oct 2026 16:00:00 GMT</pubDate>
       <description>Kimi把三维创作带进新模型，MiniMax放出权重，纯语音模型尝试自然接话。Agent也开始改电视、修图，并接受更具体的权限与故障检验。</description>
-    </item>
-    <item>
-      <title>2026-10-23 AI Agent让判断接上行动</title>
-      <link>https://ai.alux.network/daily/2026/10/23/</link>
-      <guid>https://ai.alux.network/daily/2026/10/23/</guid>
-      <pubDate>Thu, 22 Oct 2026 16:00:00 GMT</pubDate>
-      <description>决策接口走向正式服务，设计模型先安排版式，密码管理器参与账号授权。小项目把代码、语音和工作空间重新连接起来。</description>
     </item>
   </channel>
 </rss>

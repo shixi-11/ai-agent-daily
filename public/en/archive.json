@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-04T11:23:40.267Z",
+  "generatedAt": "2026-12-05T14:45:22.861Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-03",
-    "url": "/daily/en/2026/12/03/",
+    "date": "2026-12-05",
+    "url": "/daily/en/2026/12/05/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/03/"
+    "alternateUrl": "/daily/2026/12/05/"
   },
   "reports": [
+    {
+      "date": "2026-12-05",
+      "title": "AI Agent — Long Tasks, Inspectable Research",
+      "lead": "Open models expand long-running work while research agents expose their reasoning and review paths. Games, creative tools, and farm robots offer concrete new uses.",
+      "url": "/daily/en/2026/12/05/",
+      "alternateUrl": "/daily/2026/12/05/",
+      "publicPath": "en/2026/12/05/index.html",
+      "sourceFile": "20261205.body.html",
+      "sha256": "050bdaf49315efcc7d5d79b43f9ca6ed2ee2d873e9792a80e37c11af6bf264c9",
+      "publicSha256": "10d5b2f5987fa4dddf01fafdbcb38cc88d42e9f4884e894cbaba0e1a9f34aa8d"
+    },
     {
       "date": "2026-12-03",
       "title": "AI Agent — Live Speech, Visible Edits",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/03/index.html",
       "sourceFile": "20261203.body.html",
       "sha256": "85165e755d885fb4f5838872f9c3614d6ac0664e6e17ac2b1734b1d6a03dc3c5",
-      "publicSha256": "4012390cc894deec5a21ffe9271069d76f2b89593ffb02223b1b0a4c44d4e3d8"
+      "publicSha256": "3bfbf65b882a958fd5ecaa7f945bea2c271eacc7338503c913420e8ef24503b7"
     },
     {
       "date": "2026-12-02",
