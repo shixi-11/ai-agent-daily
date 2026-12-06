@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-06 AI Agent — Checks That Keep Pace With Agents</title>
+      <link>https://ai.alux.network/daily/en/2026/12/06/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/06/</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Cryptography research accelerates defensive migration; caching changes retention choices. Arcade mods, tabletop games, and robot tests make agent behavior concrete and inspectable.</description>
+    </item>
+    <item>
       <title>2026-12-05 AI Agent — Long Tasks, Inspectable Research</title>
       <link>https://ai.alux.network/daily/en/2026/12/05/</link>
       <guid>https://ai.alux.network/daily/en/2026/12/05/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/10/25/</guid>
       <pubDate>Sat, 24 Oct 2026 16:00:00 GMT</pubDate>
       <description>Microsoft opens thousand-agent experiments, while parametric CAD gains a shared control layer. Reading, music discovery, and collaborative art reach everyday users; local training and speech tools expose more checks.</description>
-    </item>
-    <item>
-      <title>2026-10-24 AI Agent — Capabilities Beyond Chat</title>
-      <link>https://ai.alux.network/daily/en/2026/10/24/</link>
-      <guid>https://ai.alux.network/daily/en/2026/10/24/</guid>
-      <pubDate>Fri, 23 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Kimi adds 3D creation, MiniMax releases weights, and an audio-only model explores natural conversation. Agents also reach TVs and image editors, with more concrete permission and failure checks.</description>
     </item>
   </channel>
 </rss>

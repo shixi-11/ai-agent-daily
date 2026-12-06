@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-05T14:45:22.861Z",
+  "generatedAt": "2026-12-06T02:23:00.448Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-05",
-    "url": "/daily/2026/12/05/",
+    "date": "2026-12-06",
+    "url": "/daily/2026/12/06/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/05/"
+    "alternateUrl": "/daily/en/2026/12/06/"
   },
   "reports": [
+    {
+      "date": "2026-12-06",
+      "title": "AI Agent让验证跟上行动",
+      "lead": "密码研究加快防守迁移，缓存改变留存选择；街机、跑团与机器人测试，把Agent能力变成可检查的具体动作。",
+      "url": "/daily/2026/12/06/",
+      "alternateUrl": "/daily/en/2026/12/06/",
+      "publicPath": "2026/12/06/index.html",
+      "sourceFile": "20261206_ALUX_AI智能体情报日报.html",
+      "sha256": "7e95eeee87d1eaf60f9c8af1d716e3361150d32697b8c30b19b0f0f87e5ee745",
+      "publicSha256": "92a3b5322673a31ddb30477f66f61daa18123b99d1edf87627190d306b8b5f62"
+    },
     {
       "date": "2026-12-05",
       "title": "AI Agent长任务模型与可检查研究",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/05/index.html",
       "sourceFile": "20261205_ALUX_AI智能体情报日报.html",
       "sha256": "8fd5d98350ecd112dcf0e3ee931ba10cfdb850a95031714af4b97675384d96a6",
-      "publicSha256": "5570d6082df7e1ce15ebd7d0ee6e41bf249c8a45cd2261ac7fb368493b416cfb"
+      "publicSha256": "45c3f3e283443bea4830a84bad5964950b031e70bf1a0f5d2a7f4ae1b2353e79"
     },
     {
       "date": "2026-12-03",

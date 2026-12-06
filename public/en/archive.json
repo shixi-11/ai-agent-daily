@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-05T14:45:22.861Z",
+  "generatedAt": "2026-12-06T02:23:00.448Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-05",
-    "url": "/daily/en/2026/12/05/",
+    "date": "2026-12-06",
+    "url": "/daily/en/2026/12/06/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/05/"
+    "alternateUrl": "/daily/2026/12/06/"
   },
   "reports": [
+    {
+      "date": "2026-12-06",
+      "title": "AI Agent — Checks That Keep Pace With Agents",
+      "lead": "Cryptography research accelerates defensive migration; caching changes retention choices. Arcade mods, tabletop games, and robot tests make agent behavior concrete and inspectable.",
+      "url": "/daily/en/2026/12/06/",
+      "alternateUrl": "/daily/2026/12/06/",
+      "publicPath": "en/2026/12/06/index.html",
+      "sourceFile": "20261206.body.html",
+      "sha256": "d880ee212bb8988b73a8573d22f53900536f8ca88f9af22ca7df6b97fc9d1d75",
+      "publicSha256": "daf161b95965ad05527a1988f412dc92546cb1edda838942f1b158600d1f87cc"
+    },
     {
       "date": "2026-12-05",
       "title": "AI Agent — Long Tasks, Inspectable Research",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/05/index.html",
       "sourceFile": "20261205.body.html",
       "sha256": "050bdaf49315efcc7d5d79b43f9ca6ed2ee2d873e9792a80e37c11af6bf264c9",
-      "publicSha256": "10d5b2f5987fa4dddf01fafdbcb38cc88d42e9f4884e894cbaba0e1a9f34aa8d"
+      "publicSha256": "47d6391cbe6291fbf9136ca7350ba91cef2afa5d282ebb202d94e35e65a5c0bc"
     },
     {
       "date": "2026-12-03",
