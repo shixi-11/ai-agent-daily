@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-06T02:23:00.448Z",
+  "generatedAt": "2026-12-07T10:16:21.855Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-06",
-    "url": "/daily/2026/12/06/",
+    "date": "2026-12-07",
+    "url": "/daily/2026/12/07/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/06/"
+    "alternateUrl": "/daily/en/2026/12/07/"
   },
   "reports": [
+    {
+      "date": "2026-12-07",
+      "title": "AI Agent让行动变得可检查",
+      "lead": "从支付重试到文本乐谱，工具正在把未知结果、权限、数据处理与可编辑输出变成可检查接口。",
+      "url": "/daily/2026/12/07/",
+      "alternateUrl": "/daily/en/2026/12/07/",
+      "publicPath": "2026/12/07/index.html",
+      "sourceFile": "20261207_ALUX_AI智能体情报日报.html",
+      "sha256": "21affa8fed7ec2018ef7902a23a147f035b8b9e7e287b660a84d43395b84554e",
+      "publicSha256": "a34e5230e09e557158e40f5681470bb28ceb7d676682bb724fc9f225867107d8"
+    },
     {
       "date": "2026-12-06",
       "title": "AI Agent让验证跟上行动",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/06/index.html",
       "sourceFile": "20261206_ALUX_AI智能体情报日报.html",
       "sha256": "7e95eeee87d1eaf60f9c8af1d716e3361150d32697b8c30b19b0f0f87e5ee745",
-      "publicSha256": "92a3b5322673a31ddb30477f66f61daa18123b99d1edf87627190d306b8b5f62"
+      "publicSha256": "5b2ad0bab8d66f92fec238e936c40a256d91e9a0947a65a432d76e7bd95b6957"
     },
     {
       "date": "2026-12-05",

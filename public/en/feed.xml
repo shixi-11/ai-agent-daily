@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-07 AI Agent — Checkable Actions</title>
+      <link>https://ai.alux.network/daily/en/2026/12/07/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/07/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+      <description>From payment retries to text scores, tools are making uncertain outcomes, permissions, data handling, and editable outputs easier to inspect.</description>
+    </item>
+    <item>
       <title>2026-12-06 AI Agent — Checks That Keep Pace With Agents</title>
       <link>https://ai.alux.network/daily/en/2026/12/06/</link>
       <guid>https://ai.alux.network/daily/en/2026/12/06/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/10/26/</guid>
       <pubDate>Sun, 25 Oct 2026 16:00:00 GMT</pubDate>
       <description>Nanbeige releases a 33B teacher model, UMA adds scientific checkpoints, and Blender tools, Latin speech, and batch simulation turn model capabilities into tangible results.</description>
-    </item>
-    <item>
-      <title>2026-10-25 AI Agent — Collaboration You Can Inspect</title>
-      <link>https://ai.alux.network/daily/en/2026/10/25/</link>
-      <guid>https://ai.alux.network/daily/en/2026/10/25/</guid>
-      <pubDate>Sat, 24 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Microsoft opens thousand-agent experiments, while parametric CAD gains a shared control layer. Reading, music discovery, and collaborative art reach everyday users; local training and speech tools expose more checks.</description>
     </item>
   </channel>
 </rss>

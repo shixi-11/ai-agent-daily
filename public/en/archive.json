@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-06T02:23:00.448Z",
+  "generatedAt": "2026-12-07T10:16:21.855Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-06",
-    "url": "/daily/en/2026/12/06/",
+    "date": "2026-12-07",
+    "url": "/daily/en/2026/12/07/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/06/"
+    "alternateUrl": "/daily/2026/12/07/"
   },
   "reports": [
+    {
+      "date": "2026-12-07",
+      "title": "AI Agent — Checkable Actions",
+      "lead": "From payment retries to text scores, tools are making uncertain outcomes, permissions, data handling, and editable outputs easier to inspect.",
+      "url": "/daily/en/2026/12/07/",
+      "alternateUrl": "/daily/2026/12/07/",
+      "publicPath": "en/2026/12/07/index.html",
+      "sourceFile": "20261207.body.html",
+      "sha256": "0076e8ff163cb8a6adb0e06377ad162f9937047972f97b12d79793ac67a0eb02",
+      "publicSha256": "3993f6cbe2eab5e348b327850ff3b305ca711f3dfc641c2401c0dfa2be549a69"
+    },
     {
       "date": "2026-12-06",
       "title": "AI Agent — Checks That Keep Pace With Agents",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/06/index.html",
       "sourceFile": "20261206.body.html",
       "sha256": "d880ee212bb8988b73a8573d22f53900536f8ca88f9af22ca7df6b97fc9d1d75",
-      "publicSha256": "daf161b95965ad05527a1988f412dc92546cb1edda838942f1b158600d1f87cc"
+      "publicSha256": "4f925931e0854ba19a6b0b008267f26f0b8ae21b2ea6dbc11b36b7bef9ad23ac"
     },
     {
       "date": "2026-12-05",
