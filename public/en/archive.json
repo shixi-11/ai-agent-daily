@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-07T10:16:21.855Z",
+  "generatedAt": "2026-12-08T00:40:49.004Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-07",
-    "url": "/daily/en/2026/12/07/",
+    "date": "2026-12-08",
+    "url": "/daily/en/2026/12/08/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/07/"
+    "alternateUrl": "/daily/2026/12/08/"
   },
   "reports": [
+    {
+      "date": "2026-12-08",
+      "title": "AI Agent — Smaller Models Meet Real Work",
+      "lead": "Speech recognition, robot control, and chess show where smaller models can be useful. Research and infrastructure cases expose the limits of adoption metrics.",
+      "url": "/daily/en/2026/12/08/",
+      "alternateUrl": "/daily/2026/12/08/",
+      "publicPath": "en/2026/12/08/index.html",
+      "sourceFile": "20261208.body.html",
+      "sha256": "e49dbd978a4085325a9961e528ae194f149332b8fb990a8482c3f810ae608742",
+      "publicSha256": "07d04206ff36be183ad2b5b4c71ceb4558c723aec0e47366f6316645920ede1b"
+    },
     {
       "date": "2026-12-07",
       "title": "AI Agent — Checkable Actions",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/07/index.html",
       "sourceFile": "20261207.body.html",
       "sha256": "0076e8ff163cb8a6adb0e06377ad162f9937047972f97b12d79793ac67a0eb02",
-      "publicSha256": "3993f6cbe2eab5e348b327850ff3b305ca711f3dfc641c2401c0dfa2be549a69"
+      "publicSha256": "522428d06000a01f64d7d8c2daebe5e214c36a0485cfe1920672b53e0250f2c7"
     },
     {
       "date": "2026-12-06",

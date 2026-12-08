@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-07T10:16:21.855Z",
+  "generatedAt": "2026-12-08T00:40:49.004Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-07",
-    "url": "/daily/2026/12/07/",
+    "date": "2026-12-08",
+    "url": "/daily/2026/12/08/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/07/"
+    "alternateUrl": "/daily/en/2026/12/08/"
   },
   "reports": [
+    {
+      "date": "2026-12-08",
+      "title": "AI Agent小模型走进真实现场",
+      "lead": "从转写、机械臂到国际象棋，小模型走向具体现场；科研试验与推理集群案例则提醒我们，采用工具不等于已经改善最终成果。",
+      "url": "/daily/2026/12/08/",
+      "alternateUrl": "/daily/en/2026/12/08/",
+      "publicPath": "2026/12/08/index.html",
+      "sourceFile": "20261208_ALUX_AI智能体情报日报.html",
+      "sha256": "450e9f179b310641960539f83070b9063d5d3fe9cf9df7f60ff4ca8ff3a8c0cc",
+      "publicSha256": "fe8927389b9ef0ed65dd1114709b13d2553a4c2b903ab558dceacb594606a573"
+    },
     {
       "date": "2026-12-07",
       "title": "AI Agent让行动变得可检查",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/07/index.html",
       "sourceFile": "20261207_ALUX_AI智能体情报日报.html",
       "sha256": "21affa8fed7ec2018ef7902a23a147f035b8b9e7e287b660a84d43395b84554e",
-      "publicSha256": "a34e5230e09e557158e40f5681470bb28ceb7d676682bb724fc9f225867107d8"
+      "publicSha256": "a3caa4f3c39a7e55e43bc598d7f42f6b81b1fbe4a1bfa954c8401d3aa375a255"
     },
     {
       "date": "2026-12-06",

@@ -6,6 +6,13 @@
     <description>新模型、新产品与有趣发现。由光之十一出品。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-08 AI Agent小模型走进真实现场</title>
+      <link>https://ai.alux.network/daily/2026/12/08/</link>
+      <guid>https://ai.alux.network/daily/2026/12/08/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>从转写、机械臂到国际象棋，小模型走向具体现场；科研试验与推理集群案例则提醒我们，采用工具不等于已经改善最终成果。</description>
+    </item>
+    <item>
       <title>2026-12-07 AI Agent让行动变得可检查</title>
       <link>https://ai.alux.network/daily/2026/12/07/</link>
       <guid>https://ai.alux.network/daily/2026/12/07/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/2026/10/27/</guid>
       <pubDate>Mon, 26 Oct 2026 16:00:00 GMT</pubDate>
       <description>Terra扩展视觉操作选择，ThinkingBox把任务终态变成奖励；从剪辑、盲文钢琴到课堂游戏，AI的用法正变得具体而可检查。</description>
-    </item>
-    <item>
-      <title>2026-10-26 AI Agent从生成答案到留下可用成果</title>
-      <link>https://ai.alux.network/daily/2026/10/26/</link>
-      <guid>https://ai.alux.network/daily/2026/10/26/</guid>
-      <pubDate>Sun, 25 Oct 2026 16:00:00 GMT</pubDate>
-      <description>南北阁开放33B教师模型，UMA增加科学计算权重；Blender节点、拉丁语语音与批量仿真，让模型能力落到具体材料。</description>
     </item>
   </channel>
 </rss>

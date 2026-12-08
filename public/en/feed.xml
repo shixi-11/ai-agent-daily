@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-08 AI Agent — Smaller Models Meet Real Work</title>
+      <link>https://ai.alux.network/daily/en/2026/12/08/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/08/</guid>
+      <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Speech recognition, robot control, and chess show where smaller models can be useful. Research and infrastructure cases expose the limits of adoption metrics.</description>
+    </item>
+    <item>
       <title>2026-12-07 AI Agent — Checkable Actions</title>
       <link>https://ai.alux.network/daily/en/2026/12/07/</link>
       <guid>https://ai.alux.network/daily/en/2026/12/07/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/10/27/</guid>
       <pubDate>Mon, 26 Oct 2026 16:00:00 GMT</pubDate>
       <description>Terra adds a visual automation option, while ThinkingBox trains against final task states. Editing tools, braille music, and classroom games make AI use more tangible and inspectable.</description>
-    </item>
-    <item>
-      <title>2026-10-26 AI Agent — Turning Answers into Useful Work</title>
-      <link>https://ai.alux.network/daily/en/2026/10/26/</link>
-      <guid>https://ai.alux.network/daily/en/2026/10/26/</guid>
-      <pubDate>Sun, 25 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Nanbeige releases a 33B teacher model, UMA adds scientific checkpoints, and Blender tools, Latin speech, and batch simulation turn model capabilities into tangible results.</description>
     </item>
   </channel>
 </rss>
