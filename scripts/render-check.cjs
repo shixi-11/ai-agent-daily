@@ -622,7 +622,8 @@ async function auditAllEnglishLayouts(browser) {
       await page.setViewportSize({ width: viewport.width, height: viewport.height });
       let heatRowsChecked = 0;
       for (const report of archiveEn.reports) {
-        await page.goto(`http://127.0.0.1:${port}${report.url}`, { waitUntil: 'networkidle' });
+        await page.goto(`http://127.0.0.1:${port}${report.url}`, { waitUntil: 'load' });
+        await page.evaluate(() => document.fonts.ready);
         const common = await inspectCommon(page, { checkOrphans: false, checkSemanticWrap: false, localeKey: 'en', reportPage: true });
         const heatRowCount = await page.locator('.heat-row').count();
         if (heatRowCount !== 4) throw new Error(`en/${viewport.name}${report.url}: expected 4 heat rows, got ${heatRowCount}`);
