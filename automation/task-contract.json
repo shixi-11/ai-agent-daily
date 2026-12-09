@@ -165,7 +165,8 @@
         "followUp"
       ],
       "rule": "Explicit editorial disposition for a candidate whose actual release/change cannot be verified after recorded official-source attempts. Not selected or counted toward minimum six; not no-update, already-covered or not-substantive evidence. Preserve epistemic uncertainty and recheck next issue. A fully documented excluded candidate does not globally block independently verified news. Does not waive any selected-source, novelty, translation, or minimum-six gate."
-    }
+    },
+    "heroStatisticsEvidencePolicy": "Every numeric KPI must be traceable. When verified geographic coverage is unavailable, the fourth KPI may be Event categories / 事件类别, counted from explicitly described mutually distinct editorial groups; never invent region counts."
   },
   "layoutContract": {
     "effectiveFrom": "2026-08-26",
