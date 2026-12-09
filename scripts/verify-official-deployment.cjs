@@ -2,6 +2,21 @@ const { rewriteDailyText } = require('./daily-public-presentation.cjs');
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
+const { spawnSync } = require('child_process');
+const { setGlobalProxyFromEnv } = require('node:http');
+
+// Cron does not inherit the interactive shell's proxy environment on macOS.
+if (process.platform === 'darwin' && !process.env.HTTPS_PROXY && !process.env.https_proxy) {
+  const settings = spawnSync('/usr/sbin/scutil', ['--proxy'], { encoding: 'utf8', timeout: 3000 }).stdout || '';
+  const enabled = settings.match(/^\s*HTTPSEnable\s*:\s*(\d+)/m)?.[1];
+  const host = settings.match(/^\s*HTTPSProxy\s*:\s*(\S+)/m)?.[1];
+  const port = settings.match(/^\s*HTTPSPort\s*:\s*(\d+)/m)?.[1];
+  if (enabled === '1' && host && port) {
+    process.env.HTTPS_PROXY = `http://${host}:${port}`;
+    process.env.NO_PROXY ||= '127.0.0.1,localhost,::1';
+  }
+}
+if (typeof setGlobalProxyFromEnv === 'function') setGlobalProxyFromEnv();
 
 const siteRoot = path.resolve(__dirname, '..');
 const publicRoot = path.join(siteRoot, 'public');
