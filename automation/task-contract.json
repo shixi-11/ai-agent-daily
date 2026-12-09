@@ -152,6 +152,19 @@
       "rule": "Check official vendor news and API/product releases for closed and open models, plus six discovery areas; retain a real candidate pool, dated source checks and explicit dispositions. Verified major model releases must be selected or proven already covered in the ledger. A GitHub/Hugging Face scan alone is insufficient.",
       "coverageConfig": "tasks/alux-daily-editorial-coverage.json",
       "gate": "scripts/alux-daily-editorial-gate.cjs"
+    },
+    "insufficientEvidencePolicy": {
+      "disposition": "insufficient-evidence",
+      "requiredFields": [
+        "qualified=false",
+        "checkedAt (report date)",
+        "reason",
+        "failureReason",
+        "evidenceFiles (existing nonempty local files)",
+        "verificationAttempts (url, outcome, existing evidenceFile)",
+        "followUp"
+      ],
+      "rule": "Explicit editorial disposition for a candidate whose actual release/change cannot be verified after recorded official-source attempts. Not selected or counted toward minimum six; not no-update, already-covered or not-substantive evidence. Preserve epistemic uncertainty and recheck next issue. A fully documented excluded candidate does not globally block independently verified news. Does not waive any selected-source, novelty, translation, or minimum-six gate."
     }
   },
   "layoutContract": {
