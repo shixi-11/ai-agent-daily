@@ -403,6 +403,14 @@ const englishDateRange = formatArchiveRange(earliest.date, latest.date, localesB
 
 const hreflangHome = homeHreflangLinks(baseUrl, basePath);
 
+function chineseTitleMarkup(title) {
+  const segmenter = new Intl.Segmenter('zh-CN', { granularity: 'word' });
+  return Array.from(segmenter.segment(title), ({ segment, isWordLike }) => {
+    const text = encodeHtml(segment);
+    return isWordLike ? `<span class="no-break">${text}</span>` : text;
+  }).join('');
+}
+
 const chineseIndex = fillTemplate(readUtf8(path.join(templateRoot, 'index.template.html')), {
   '{{HREFLANG_LINKS}}': hreflangHome,
   '{{LANGUAGE_MORE}}': languageMoreForHome(localesById.zh, basePath),
@@ -414,6 +422,7 @@ const chineseIndex = fillTemplate(readUtf8(path.join(templateRoot, 'index.templa
   '{{LATEST_URL}}': featured.url,
   '{{LATEST_TITLE_MAIN}}': encodeHtml(featured.titleMain || 'AI Agent'),
   '{{LATEST_TITLE_SUBJECT}}': encodeHtml(featured.titleSubject || featured.title),
+  '{{LATEST_TITLE_SUBJECT_HTML}}': chineseTitleMarkup(featured.titleSubject || featured.title),
   '{{LATEST_LEAD}}': encodeHtml(featured.lead),
   '{{LATEST_KICKER}}': encodeHtml(localesById.zh.ui.latestLabel),
   '{{READ_LATEST}}': encodeHtml(localesById.zh.ui.readLatest),
