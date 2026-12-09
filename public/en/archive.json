@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-08T00:40:49.004Z",
+  "generatedAt": "2026-12-09T07:03:06.443Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-08",
-    "url": "/daily/en/2026/12/08/",
+    "date": "2026-12-09",
+    "url": "/daily/en/2026/12/09/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/08/"
+    "alternateUrl": "/daily/2026/12/09/"
   },
   "reports": [
+    {
+      "date": "2026-12-09",
+      "title": "AI Agent — Editing, Speech, and Headless 3D",
+      "lead": "Image layers, contextual speech, cloud coding, and two new 3D repositories connect creative work with explicit tool interfaces.",
+      "url": "/daily/en/2026/12/09/",
+      "alternateUrl": "/daily/2026/12/09/",
+      "publicPath": "en/2026/12/09/index.html",
+      "sourceFile": "20261209.body.html",
+      "sha256": "3455d99f8c7eec5e302e33993b5ad318661131366ed5b90206d63a34bf23134b",
+      "publicSha256": "8dadaa4171ac5e21a1a7b9ba85810a417c1bc98ff4e4f84550e1f71b62718c51"
+    },
     {
       "date": "2026-12-08",
       "title": "AI Agent — Smaller Models Meet Real Work",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/08/index.html",
       "sourceFile": "20261208.body.html",
       "sha256": "e49dbd978a4085325a9961e528ae194f149332b8fb990a8482c3f810ae608742",
-      "publicSha256": "07d04206ff36be183ad2b5b4c71ceb4558c723aec0e47366f6316645920ede1b"
+      "publicSha256": "87dfb2e3485238011cdc012c1144122d3aeede6eb319149795f003c567655476"
     },
     {
       "date": "2026-12-07",

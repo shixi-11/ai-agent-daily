@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-08T00:40:49.004Z",
+  "generatedAt": "2026-12-09T07:03:06.443Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-08",
-    "url": "/daily/2026/12/08/",
+    "date": "2026-12-09",
+    "url": "/daily/2026/12/09/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/08/"
+    "alternateUrl": "/daily/en/2026/12/09/"
   },
   "reports": [
+    {
+      "date": "2026-12-09",
+      "title": "AI Agent从局部编辑走向无界面创作",
+      "lead": "图像拆层、语音规范化与无界面三维工具，把创作能力接进更具体的操作接口。",
+      "url": "/daily/2026/12/09/",
+      "alternateUrl": "/daily/en/2026/12/09/",
+      "publicPath": "2026/12/09/index.html",
+      "sourceFile": "20261209_ALUX_AI智能体情报日报.html",
+      "sha256": "336a6938dcf761e21c6053265d74d5939de3e5f1e5629159b5726e8bacc51f1c",
+      "publicSha256": "9124d80d8a5e39dfa36ddcd4a5398000a5a8eb59f2ddbf22069e92f79f41acc0"
+    },
     {
       "date": "2026-12-08",
       "title": "AI Agent小模型走进真实现场",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/08/index.html",
       "sourceFile": "20261208_ALUX_AI智能体情报日报.html",
       "sha256": "450e9f179b310641960539f83070b9063d5d3fe9cf9df7f60ff4ca8ff3a8c0cc",
-      "publicSha256": "fe8927389b9ef0ed65dd1114709b13d2553a4c2b903ab558dceacb594606a573"
+      "publicSha256": "4216c54b75f9365f59229540b280d797955f3da2c93263d99b5abc0d3d72b230"
     },
     {
       "date": "2026-12-07",

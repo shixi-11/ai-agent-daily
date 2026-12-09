@@ -6,6 +6,13 @@
     <description>新模型、新产品与有趣发现。由光之十一出品。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-09 AI Agent从局部编辑走向无界面创作</title>
+      <link>https://ai.alux.network/daily/2026/12/09/</link>
+      <guid>https://ai.alux.network/daily/2026/12/09/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <description>图像拆层、语音规范化与无界面三维工具，把创作能力接进更具体的操作接口。</description>
+    </item>
+    <item>
       <title>2026-12-08 AI Agent小模型走进真实现场</title>
       <link>https://ai.alux.network/daily/2026/12/08/</link>
       <guid>https://ai.alux.network/daily/2026/12/08/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/2026/10/28/</guid>
       <pubDate>Tue, 27 Oct 2026 16:00:00 GMT</pubDate>
       <description>小模型走进设备，世界模型接受指令，视频研究开始留下可追溯的材料。今天看能力如何开放，也看谁能真正上手。</description>
-    </item>
-    <item>
-      <title>2026-10-27 AI Agent智能体学会自查工作</title>
-      <link>https://ai.alux.network/daily/2026/10/27/</link>
-      <guid>https://ai.alux.network/daily/2026/10/27/</guid>
-      <pubDate>Mon, 26 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Terra扩展视觉操作选择，ThinkingBox把任务终态变成奖励；从剪辑、盲文钢琴到课堂游戏，AI的用法正变得具体而可检查。</description>
     </item>
   </channel>
 </rss>
