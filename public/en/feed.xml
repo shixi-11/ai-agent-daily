@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-10 AI Agent — Live music, bounded action</title>
+      <link>https://ai.alux.network/daily/en/2026/12/10/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/10/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+      <description>A local model plays along with live audio. Elsewhere, agents gain clearer controls for subscriptions, payments, literature, and code.</description>
+    </item>
+    <item>
       <title>2026-12-09 AI Agent — Editing, Speech, and Headless 3D</title>
       <link>https://ai.alux.network/daily/en/2026/12/09/</link>
       <guid>https://ai.alux.network/daily/en/2026/12/09/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/10/29/</guid>
       <pubDate>Wed, 28 Oct 2026 16:00:00 GMT</pubDate>
       <description>Live conversation, long-form transcription, and multiple-choice audio analysis each come with different requirements. This issue examines how models fit into work—and what their inference systems actually provide.</description>
-    </item>
-    <item>
-      <title>2026-10-28 AI Agent — Models Become More Controllable</title>
-      <link>https://ai.alux.network/daily/en/2026/10/28/</link>
-      <guid>https://ai.alux.network/daily/en/2026/10/28/</guid>
-      <pubDate>Tue, 27 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Small models move onto devices, world models respond to instructions, and video research leaves a clearer evidence trail. The question is not just what works, but who can use it.</description>
     </item>
   </channel>
 </rss>

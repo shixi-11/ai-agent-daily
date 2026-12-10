@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-09T07:03:06.443Z",
+  "generatedAt": "2026-12-10T01:51:03.844Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-09",
-    "url": "/daily/2026/12/09/",
+    "date": "2026-12-10",
+    "url": "/daily/2026/12/10/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/09/"
+    "alternateUrl": "/daily/en/2026/12/10/"
   },
   "reports": [
+    {
+      "date": "2026-12-10",
+      "title": "AI Agent现场伴奏与执行边界",
+      "lead": "本地模型边听边伴奏，订阅、支付、科研与代码工具则把权限和证据拆得更清楚。",
+      "url": "/daily/2026/12/10/",
+      "alternateUrl": "/daily/en/2026/12/10/",
+      "publicPath": "2026/12/10/index.html",
+      "sourceFile": "20261210_ALUX_AI智能体情报日报.html",
+      "sha256": "ab926e4967abbd5826205a2dc1dc55146896ddd84147b0b1b08f2aebd78e6183",
+      "publicSha256": "0489a9f6f78c7768929af3175b35c81964c9beaeb9cfa42a42bc75553b696d69"
+    },
     {
       "date": "2026-12-09",
       "title": "AI Agent从局部编辑走向无界面创作",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/09/index.html",
       "sourceFile": "20261209_ALUX_AI智能体情报日报.html",
       "sha256": "336a6938dcf761e21c6053265d74d5939de3e5f1e5629159b5726e8bacc51f1c",
-      "publicSha256": "9124d80d8a5e39dfa36ddcd4a5398000a5a8eb59f2ddbf22069e92f79f41acc0"
+      "publicSha256": "e8c151af3679b9388cdbcb6bbaac017657919b61a223901d7ee6c7986b5ac0c4"
     },
     {
       "date": "2026-12-08",

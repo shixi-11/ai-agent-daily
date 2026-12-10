@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-09T07:03:06.443Z",
+  "generatedAt": "2026-12-10T01:51:03.844Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-09",
-    "url": "/daily/en/2026/12/09/",
+    "date": "2026-12-10",
+    "url": "/daily/en/2026/12/10/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/09/"
+    "alternateUrl": "/daily/2026/12/10/"
   },
   "reports": [
+    {
+      "date": "2026-12-10",
+      "title": "AI Agent — Live music, bounded action",
+      "lead": "A local model plays along with live audio. Elsewhere, agents gain clearer controls for subscriptions, payments, literature, and code.",
+      "url": "/daily/en/2026/12/10/",
+      "alternateUrl": "/daily/2026/12/10/",
+      "publicPath": "en/2026/12/10/index.html",
+      "sourceFile": "20261210.body.html",
+      "sha256": "15144acf0df0fdf11dce8aed94cefafdeef5b5ab36f6bcb2dcbfccd40442f566",
+      "publicSha256": "075140c858392cc13025af81f19ba870b97a543c5aac5ba26765d2148155d2c5"
+    },
     {
       "date": "2026-12-09",
       "title": "AI Agent — Editing, Speech, and Headless 3D",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/09/index.html",
       "sourceFile": "20261209.body.html",
       "sha256": "3455d99f8c7eec5e302e33993b5ad318661131366ed5b90206d63a34bf23134b",
-      "publicSha256": "8dadaa4171ac5e21a1a7b9ba85810a417c1bc98ff4e4f84550e1f71b62718c51"
+      "publicSha256": "64022845e9b417716a26a663aa40e472a01cf582bf6b297082adbbba8af0a6e7"
     },
     {
       "date": "2026-12-08",
