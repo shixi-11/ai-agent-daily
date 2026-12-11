@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-10T01:51:03.844Z",
+  "generatedAt": "2026-12-11T01:41:03.077Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-10",
-    "url": "/daily/2026/12/10/",
+    "date": "2026-12-11",
+    "url": "/daily/2026/12/11/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/10/"
+    "alternateUrl": "/daily/en/2026/12/11/"
   },
   "reports": [
+    {
+      "date": "2026-12-11",
+      "title": "AI Agent让声音与行动留下可查记录",
+      "lead": "新转写模型听清细节，游戏创作扩大开放；从会议到科研，Agent的下一步越来越依赖可核对的中间记录。",
+      "url": "/daily/2026/12/11/",
+      "alternateUrl": "/daily/en/2026/12/11/",
+      "publicPath": "2026/12/11/index.html",
+      "sourceFile": "20261211_ALUX_AI智能体情报日报.html",
+      "sha256": "388dc8d418a9279c450fa3a16244f105f7b3f1b5ff86b01ed77943ecb7d62465",
+      "publicSha256": "ab8bd6d1babfc026498193a1f86c2f8fdbd2cd92e8f97d5bd9f70c98f2ba5f23"
+    },
     {
       "date": "2026-12-10",
       "title": "AI Agent现场伴奏与执行边界",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/10/index.html",
       "sourceFile": "20261210_ALUX_AI智能体情报日报.html",
       "sha256": "ab926e4967abbd5826205a2dc1dc55146896ddd84147b0b1b08f2aebd78e6183",
-      "publicSha256": "0489a9f6f78c7768929af3175b35c81964c9beaeb9cfa42a42bc75553b696d69"
+      "publicSha256": "de88534e540358661a0e3a68ac7ef47fc5ff5deeac0842c19dbbc18ba3524acd"
     },
     {
       "date": "2026-12-09",

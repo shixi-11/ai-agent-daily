@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-10T01:51:03.844Z",
+  "generatedAt": "2026-12-11T01:41:03.077Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-10",
-    "url": "/daily/en/2026/12/10/",
+    "date": "2026-12-11",
+    "url": "/daily/en/2026/12/11/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/10/"
+    "alternateUrl": "/daily/2026/12/11/"
   },
   "reports": [
+    {
+      "date": "2026-12-11",
+      "title": "AI Agent — Auditable Work",
+      "lead": "New transcription models capture details, game creation reaches more users, and agents increasingly depend on records people can inspect.",
+      "url": "/daily/en/2026/12/11/",
+      "alternateUrl": "/daily/2026/12/11/",
+      "publicPath": "en/2026/12/11/index.html",
+      "sourceFile": "20261211.body.html",
+      "sha256": "cadc584990f10c52b3212c1b282f42d5958717fd673bdf1f199ee9874530b791",
+      "publicSha256": "f56559ce122f89cc35b51ff5218b197b8e5c240384c751dd889336ea96064016"
+    },
     {
       "date": "2026-12-10",
       "title": "AI Agent — Live music, bounded action",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/10/index.html",
       "sourceFile": "20261210.body.html",
       "sha256": "15144acf0df0fdf11dce8aed94cefafdeef5b5ab36f6bcb2dcbfccd40442f566",
-      "publicSha256": "075140c858392cc13025af81f19ba870b97a543c5aac5ba26765d2148155d2c5"
+      "publicSha256": "913b1f3770ae689eb3b304441f84a30916b3dc91269826f481e0d5f133c489e4"
     },
     {
       "date": "2026-12-09",
