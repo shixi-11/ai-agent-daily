@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-11T01:41:03.077Z",
+  "generatedAt": "2026-12-12T02:20:18.431Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-11",
-    "url": "/daily/2026/12/11/",
+    "date": "2026-12-12",
+    "url": "/daily/2026/12/12/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/11/"
+    "alternateUrl": "/daily/en/2026/12/12/"
   },
   "reports": [
+    {
+      "date": "2026-12-12",
+      "title": "AI Agent声画能力走向完整交付",
+      "lead": "十二条消息，从原生声画理解到本地发声、作品分享与数据修复：能做得更多，也要交接得更清楚。",
+      "url": "/daily/2026/12/12/",
+      "alternateUrl": "/daily/en/2026/12/12/",
+      "publicPath": "2026/12/12/index.html",
+      "sourceFile": "20261212_ALUX_AI智能体情报日报.html",
+      "sha256": "34e5b5f69d2941291422f16e2cd08207defd4921a91d4bdceef6d2e0b8106ec8",
+      "publicSha256": "8ab8a176ceb412ce55c330b3f2fd001db67f17c58bfb227821e027d32efa8eb5"
+    },
     {
       "date": "2026-12-11",
       "title": "AI Agent让声音与行动留下可查记录",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/11/index.html",
       "sourceFile": "20261211_ALUX_AI智能体情报日报.html",
       "sha256": "388dc8d418a9279c450fa3a16244f105f7b3f1b5ff86b01ed77943ecb7d62465",
-      "publicSha256": "ab8bd6d1babfc026498193a1f86c2f8fdbd2cd92e8f97d5bd9f70c98f2ba5f23"
+      "publicSha256": "08ffb7a7ff2bcc0f4879b8ce5eb87469ab11b47f9484a88c370d370f2c6b867e"
     },
     {
       "date": "2026-12-10",

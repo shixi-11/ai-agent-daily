@@ -6,6 +6,13 @@
     <description>新模型、新产品与有趣发现。由光之十一出品。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-12 AI Agent声画能力走向完整交付</title>
+      <link>https://ai.alux.network/daily/2026/12/12/</link>
+      <guid>https://ai.alux.network/daily/2026/12/12/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>十二条消息，从原生声画理解到本地发声、作品分享与数据修复：能做得更多，也要交接得更清楚。</description>
+    </item>
+    <item>
       <title>2026-12-11 AI Agent让声音与行动留下可查记录</title>
       <link>https://ai.alux.network/daily/2026/12/11/</link>
       <guid>https://ai.alux.network/daily/2026/12/11/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/2026/10/31/</guid>
       <pubDate>Fri, 30 Oct 2026 16:00:00 GMT</pubDate>
       <description>从生物研究与声音场景，到桌面、机器人和望远镜，AI正在接入更多动作。真正值得看的，是每一步怎样被执行、检查与限制。</description>
-    </item>
-    <item>
-      <title>2026-10-30 AI Agent让模型交出可检查的结果</title>
-      <link>https://ai.alux.network/daily/2026/10/30/</link>
-      <guid>https://ai.alux.network/daily/2026/10/30/</guid>
-      <pubDate>Thu, 29 Oct 2026 16:00:00 GMT</pubDate>
-      <description>权重、测试和小实验，把模型能力变成读者能检查的东西。今天看自主部署的进展，也看声音、短片与游戏里的新玩法。</description>
     </item>
   </channel>
 </rss>

@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-11T01:41:03.077Z",
+  "generatedAt": "2026-12-12T02:20:18.431Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-11",
-    "url": "/daily/en/2026/12/11/",
+    "date": "2026-12-12",
+    "url": "/daily/en/2026/12/12/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/11/"
+    "alternateUrl": "/daily/2026/12/12/"
   },
   "reports": [
+    {
+      "date": "2026-12-12",
+      "title": "AI Agent — Richer inputs, clearer handoffs",
+      "lead": "Twelve signals connect richer media input with local speech, shareable artifacts, and more explicit operating boundaries.",
+      "url": "/daily/en/2026/12/12/",
+      "alternateUrl": "/daily/2026/12/12/",
+      "publicPath": "en/2026/12/12/index.html",
+      "sourceFile": "20261212.body.html",
+      "sha256": "dd3540063d05238e4d69153ceb38420e504deb591183132e728b91d6fa7d810a",
+      "publicSha256": "fefafc1de008308302a3ab6f93aa03ffa7dfb3034404909ce1ab4bdce0ce5650"
+    },
     {
       "date": "2026-12-11",
       "title": "AI Agent — Auditable Work",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/11/index.html",
       "sourceFile": "20261211.body.html",
       "sha256": "cadc584990f10c52b3212c1b282f42d5958717fd673bdf1f199ee9874530b791",
-      "publicSha256": "f56559ce122f89cc35b51ff5218b197b8e5c240384c751dd889336ea96064016"
+      "publicSha256": "f38cead1d09932fc6ebd4c9a5c796bfbb189c6fa30b8bda8ba8f935c8ac3590e"
     },
     {
       "date": "2026-12-10",

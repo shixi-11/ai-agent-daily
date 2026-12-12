@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-12 AI Agent — Richer inputs, clearer handoffs</title>
+      <link>https://ai.alux.network/daily/en/2026/12/12/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/12/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Twelve signals connect richer media input with local speech, shareable artifacts, and more explicit operating boundaries.</description>
+    </item>
+    <item>
       <title>2026-12-11 AI Agent — Auditable Work</title>
       <link>https://ai.alux.network/daily/en/2026/12/11/</link>
       <guid>https://ai.alux.network/daily/en/2026/12/11/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/10/31/</guid>
       <pubDate>Fri, 30 Oct 2026 16:00:00 GMT</pubDate>
       <description>From biological research and audio scenes to desktops, robots, and telescopes, AI is taking on more actions. The revealing details are how those actions are executed, checked, and constrained.</description>
-    </item>
-    <item>
-      <title>2026-10-30 AI Agent — Results You Can Inspect</title>
-      <link>https://ai.alux.network/daily/en/2026/10/30/</link>
-      <guid>https://ai.alux.network/daily/en/2026/10/30/</guid>
-      <pubDate>Thu, 29 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Weights, tests, and small experiments make model capabilities easier to inspect. This issue covers self-hosting alongside new ways to work with speech, films, and games.</description>
     </item>
   </channel>
 </rss>
