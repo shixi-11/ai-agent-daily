@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-21 AI Agent — Where Live AI Meets Work You Can Revise</title>
+      <link>https://ai.alux.network/daily/en/2026/12/21/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/21/</guid>
+      <pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Voice assistants can respond to live video, creative tools can revise selected parts, and agent costs can be traced to individual steps.</description>
+    </item>
+    <item>
       <title>2026-12-12 AI Agent — Richer inputs, clearer handoffs</title>
       <link>https://ai.alux.network/daily/en/2026/12/12/</link>
       <guid>https://ai.alux.network/daily/en/2026/12/12/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/11/01/</guid>
       <pubDate>Sat, 31 Oct 2026 16:00:00 GMT</pubDate>
       <description>Lips become an input device, a boot sector runs a neural network, and robots need matching calibration. Research agents face a different test: separating discovery from retrieval. Specific settings reveal both uses and limits.</description>
-    </item>
-    <item>
-      <title>2026-10-31 AI Agent — Connecting Models to Real Actions</title>
-      <link>https://ai.alux.network/daily/en/2026/10/31/</link>
-      <guid>https://ai.alux.network/daily/en/2026/10/31/</guid>
-      <pubDate>Fri, 30 Oct 2026 16:00:00 GMT</pubDate>
-      <description>From biological research and audio scenes to desktops, robots, and telescopes, AI is taking on more actions. The revealing details are how those actions are executed, checked, and constrained.</description>
     </item>
   </channel>
 </rss>

@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-12T02:20:18.431Z",
+  "generatedAt": "2026-12-21T13:55:06.322Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-12",
-    "url": "/daily/2026/12/12/",
+    "date": "2026-12-21",
+    "url": "/daily/2026/12/21/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/12/"
+    "alternateUrl": "/daily/en/2026/12/21/"
   },
   "reports": [
+    {
+      "date": "2026-12-21",
+      "title": "AI Agent从实时对话到可修改的作品",
+      "lead": "语音助手开始边看边答，创作工具开始支持局部返工，运行成本也能拆到执行步骤。",
+      "url": "/daily/2026/12/21/",
+      "alternateUrl": "/daily/en/2026/12/21/",
+      "publicPath": "2026/12/21/index.html",
+      "sourceFile": "20261221_ALUX_AI智能体情报日报.html",
+      "sha256": "33c3011971744b6f75550714d646e546e4922ae3f0120a657ef67d0fe9d61379",
+      "publicSha256": "e55c38a92eb76d76fd531542c4494c8d1c460b082dfa6671566bb9edc8b1b93a"
+    },
     {
       "date": "2026-12-12",
       "title": "AI Agent声画能力走向完整交付",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/12/index.html",
       "sourceFile": "20261212_ALUX_AI智能体情报日报.html",
       "sha256": "34e5b5f69d2941291422f16e2cd08207defd4921a91d4bdceef6d2e0b8106ec8",
-      "publicSha256": "8ab8a176ceb412ce55c330b3f2fd001db67f17c58bfb227821e027d32efa8eb5"
+      "publicSha256": "5fbebba1df2c67c5d1ce2908ad328562e51927fda7e6ac6fb6cc8bc519c0a66b"
     },
     {
       "date": "2026-12-11",
