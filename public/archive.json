@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-21T13:55:06.322Z",
+  "generatedAt": "2026-12-22T04:17:25.030Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-21",
-    "url": "/daily/2026/12/21/",
+    "date": "2026-12-22",
+    "url": "/daily/2026/12/22/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/21/"
+    "alternateUrl": "/daily/en/2026/12/22/"
   },
   "reports": [
+    {
+      "date": "2026-12-22",
+      "title": "AI Agent模型走进三维制作",
+      "lead": "GPT‑Ada 与 Claude 5.6 走进三维工作流，语音模型拆分转写与合成，网络和推理框架也有新变化。",
+      "url": "/daily/2026/12/22/",
+      "alternateUrl": "/daily/en/2026/12/22/",
+      "publicPath": "2026/12/22/index.html",
+      "sourceFile": "20261222_ALUX_AI智能体情报日报.html",
+      "sha256": "f9e7f4a8076d6eec05d26483c18b8d9f4e75675273c54ab821dea0e62afe8baf",
+      "publicSha256": "52363e42c77022545df4ded55a9d85f8b5dd6082ca7e4ab0159cdd23ef896d8d"
+    },
     {
       "date": "2026-12-21",
       "title": "AI Agent从实时对话到可修改的作品",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/21/index.html",
       "sourceFile": "20261221_ALUX_AI智能体情报日报.html",
       "sha256": "33c3011971744b6f75550714d646e546e4922ae3f0120a657ef67d0fe9d61379",
-      "publicSha256": "e55c38a92eb76d76fd531542c4494c8d1c460b082dfa6671566bb9edc8b1b93a"
+      "publicSha256": "5e4a0ad362ec274a8365cbfa304cc9422ee569af842caa6aae43b6baf24c965a"
     },
     {
       "date": "2026-12-12",

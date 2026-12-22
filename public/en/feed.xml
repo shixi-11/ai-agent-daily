@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-22 AI Agent — AI Moves Into 3D Production</title>
+      <link>https://ai.alux.network/daily/en/2026/12/22/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/22/</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+      <description>GPT-Ada and Claude 5.6 enter 3D workflows. Speech models split transcription from synthesis, while new infrastructure targets the work behind inference.</description>
+    </item>
+    <item>
       <title>2026-12-21 AI Agent — Where Live AI Meets Work You Can Revise</title>
       <link>https://ai.alux.network/daily/en/2026/12/21/</link>
       <guid>https://ai.alux.network/daily/en/2026/12/21/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/11/02/</guid>
       <pubDate>Sun, 01 Nov 2026 16:00:00 GMT</pubDate>
       <description>Translation models process speech as it arrives, while creative tools expose more controls. Paper edits, quotations, and computer tasks face a related demand: results need specific checks.</description>
-    </item>
-    <item>
-      <title>2026-11-01 AI Agent — Silent Input Meets Robotics</title>
-      <link>https://ai.alux.network/daily/en/2026/11/01/</link>
-      <guid>https://ai.alux.network/daily/en/2026/11/01/</guid>
-      <pubDate>Sat, 31 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Lips become an input device, a boot sector runs a neural network, and robots need matching calibration. Research agents face a different test: separating discovery from retrieval. Specific settings reveal both uses and limits.</description>
     </item>
   </channel>
 </rss>

@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-21T13:55:06.322Z",
+  "generatedAt": "2026-12-22T04:17:25.030Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-21",
-    "url": "/daily/en/2026/12/21/",
+    "date": "2026-12-22",
+    "url": "/daily/en/2026/12/22/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/21/"
+    "alternateUrl": "/daily/2026/12/22/"
   },
   "reports": [
+    {
+      "date": "2026-12-22",
+      "title": "AI Agent — AI Moves Into 3D Production",
+      "lead": "GPT-Ada and Claude 5.6 enter 3D workflows. Speech models split transcription from synthesis, while new infrastructure targets the work behind inference.",
+      "url": "/daily/en/2026/12/22/",
+      "alternateUrl": "/daily/2026/12/22/",
+      "publicPath": "en/2026/12/22/index.html",
+      "sourceFile": "20261222.body.html",
+      "sha256": "ec47a97befeeb99f2c73a59906daf9e23f06bdcfafc2fb557b106c66bab55303",
+      "publicSha256": "89b6cbaec976c1bc69469c0e24fb20cf7e16eaa800668c27f1d4b84bc6c5743f"
+    },
     {
       "date": "2026-12-21",
       "title": "AI Agent — Where Live AI Meets Work You Can Revise",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/21/index.html",
       "sourceFile": "20261221.body.html",
       "sha256": "c47ce8cf4168af9c0014edce3eb011eba3462675d194c8a8ba9e3550ea0d65fb",
-      "publicSha256": "99864c8ae80ffe118a0bf1dfd3e8d6197482be8c63cfe94d38e26d9a5b3b7317"
+      "publicSha256": "c9b45a633a36b4c9bde1c0620349ff987a814dbec78e9c6be3be8c792294a5e3"
     },
     {
       "date": "2026-12-12",
