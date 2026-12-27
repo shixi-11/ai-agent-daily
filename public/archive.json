@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-22T04:17:25.030Z",
+  "generatedAt": "2026-12-27T02:45:26.475Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-22",
-    "url": "/daily/2026/12/22/",
+    "date": "2026-12-27",
+    "url": "/daily/2026/12/27/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/22/"
+    "alternateUrl": "/daily/en/2026/12/27/"
   },
   "reports": [
+    {
+      "date": "2026-12-27",
+      "title": "AI Agent把过程交出来",
+      "lead": "从着色器的像素检查，到告警回放，再到按遥测改写驾驶程序，三种场景都能复查 Agent 的工作。",
+      "url": "/daily/2026/12/27/",
+      "alternateUrl": "/daily/en/2026/12/27/",
+      "publicPath": "2026/12/27/index.html",
+      "sourceFile": "20261227_ALUX_AI智能体情报日报.html",
+      "sha256": "f950b4f78eca87a8ee71834589dec851bc0a3280634d6f1a0ec2657b66dd988b",
+      "publicSha256": "6b2eb38df8631bad493dd41f84f0c30da251d4f5e6b4cd254ae40652739f8a4a"
+    },
     {
       "date": "2026-12-22",
       "title": "AI Agent模型走进三维制作",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/22/index.html",
       "sourceFile": "20261222_ALUX_AI智能体情报日报.html",
       "sha256": "f9e7f4a8076d6eec05d26483c18b8d9f4e75675273c54ab821dea0e62afe8baf",
-      "publicSha256": "52363e42c77022545df4ded55a9d85f8b5dd6082ca7e4ab0159cdd23ef896d8d"
+      "publicSha256": "c70d2cd47eaab730802d430439e95a0295234574ccf8d8547de8a2d8f76aa580"
     },
     {
       "date": "2026-12-21",

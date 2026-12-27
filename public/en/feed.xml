@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-27 AI Agent — Show your work</title>
+      <link>https://ai.alux.network/daily/en/2026/12/27/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/27/</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Shader tests, replayable alert investigations, and browser-racing telemetry give readers three ways to check an agent’s work.</description>
+    </item>
+    <item>
       <title>2026-12-22 AI Agent — AI Moves Into 3D Production</title>
       <link>https://ai.alux.network/daily/en/2026/12/22/</link>
       <guid>https://ai.alux.network/daily/en/2026/12/22/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/11/03/</guid>
       <pubDate>Mon, 02 Nov 2026 16:00:00 GMT</pubDate>
       <description>Small speech models add sighs, desktop video tools open their code, and a team coding prototype exposes its workflow. New interfaces also separate conversations, tasks, and memory.</description>
-    </item>
-    <item>
-      <title>2026-11-02 AI Agent — Speech Tools Meet Evidence</title>
-      <link>https://ai.alux.network/daily/en/2026/11/02/</link>
-      <guid>https://ai.alux.network/daily/en/2026/11/02/</guid>
-      <pubDate>Sun, 01 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Translation models process speech as it arrives, while creative tools expose more controls. Paper edits, quotations, and computer tasks face a related demand: results need specific checks.</description>
     </item>
   </channel>
 </rss>

@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-22T04:17:25.030Z",
+  "generatedAt": "2026-12-27T02:45:26.475Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-22",
-    "url": "/daily/en/2026/12/22/",
+    "date": "2026-12-27",
+    "url": "/daily/en/2026/12/27/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/22/"
+    "alternateUrl": "/daily/2026/12/27/"
   },
   "reports": [
+    {
+      "date": "2026-12-27",
+      "title": "AI Agent — Show your work",
+      "lead": "Shader tests, replayable alert investigations, and browser-racing telemetry give readers three ways to check an agent’s work.",
+      "url": "/daily/en/2026/12/27/",
+      "alternateUrl": "/daily/2026/12/27/",
+      "publicPath": "en/2026/12/27/index.html",
+      "sourceFile": "20261227.body.html",
+      "sha256": "2dfbc2bc30c07a9cb5c617fc5c2239cc42e0bbfef4b39c6a2460380693e42e5a",
+      "publicSha256": "0e1d4374f9f034e15314b4cea0dd84101f38437c3f2da96cd5273ccac5198ce6"
+    },
     {
       "date": "2026-12-22",
       "title": "AI Agent — AI Moves Into 3D Production",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/22/index.html",
       "sourceFile": "20261222.body.html",
       "sha256": "ec47a97befeeb99f2c73a59906daf9e23f06bdcfafc2fb557b106c66bab55303",
-      "publicSha256": "89b6cbaec976c1bc69469c0e24fb20cf7e16eaa800668c27f1d4b84bc6c5743f"
+      "publicSha256": "34c89b61b2c1fbe7095ffa2db24ca8c21615c28c296fc3f3142f70c966c1aa76"
     },
     {
       "date": "2026-12-21",

@@ -6,6 +6,13 @@
     <description>新模型、新产品与有趣发现。由光之十一出品。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-27 AI Agent把过程交出来</title>
+      <link>https://ai.alux.network/daily/2026/12/27/</link>
+      <guid>https://ai.alux.network/daily/2026/12/27/</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <description>从着色器的像素检查，到告警回放，再到按遥测改写驾驶程序，三种场景都能复查 Agent 的工作。</description>
+    </item>
+    <item>
       <title>2026-12-22 AI Agent模型走进三维制作</title>
       <link>https://ai.alux.network/daily/2026/12/22/</link>
       <guid>https://ai.alux.network/daily/2026/12/22/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/2026/11/03/</guid>
       <pubDate>Mon, 02 Nov 2026 16:00:00 GMT</pubDate>
       <description>小语音模型能叹气，桌面视频工具开放源码，团队编码原型公开协作流程。新接口也在重划对话、任务与记忆的分工。</description>
-    </item>
-    <item>
-      <title>2026-11-02 AI Agent从实时同传到结果核验</title>
-      <link>https://ai.alux.network/daily/2026/11/02/</link>
-      <guid>https://ai.alux.network/daily/2026/11/02/</guid>
-      <pubDate>Sun, 01 Nov 2026 16:00:00 GMT</pubDate>
-      <description>同传模型边听边译，创作工具开放更多控制；从论文修改、资料引文到电脑操作，助手交出的结果也开始接受更具体的检查。</description>
     </item>
   </channel>
 </rss>
