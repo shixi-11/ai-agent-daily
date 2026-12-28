@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-27T02:45:26.475Z",
+  "generatedAt": "2026-12-28T01:28:33.022Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-27",
-    "url": "/daily/2026/12/27/",
+    "date": "2026-12-28",
+    "url": "/daily/2026/12/28/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/27/"
+    "alternateUrl": "/daily/en/2026/12/28/"
   },
   "reports": [
+    {
+      "date": "2026-12-28",
+      "title": "AI Agent成本不只写在价目表上",
+      "lead": "网关保留热缓存，工具开始量回复体积，适配器给同一底座多一种用法。",
+      "url": "/daily/2026/12/28/",
+      "alternateUrl": "/daily/en/2026/12/28/",
+      "publicPath": "2026/12/28/index.html",
+      "sourceFile": "20261228_ALUX_AI智能体情报日报.html",
+      "sha256": "1044bd4f6407e7d053072c9efb5ca6d40a680dfa3a3560b66dd22b4747431b75",
+      "publicSha256": "ac7906f9f75b165600031c63e9809453c4c2b1425f4fac3a2a9444213359ceff"
+    },
     {
       "date": "2026-12-27",
       "title": "AI Agent把过程交出来",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/27/index.html",
       "sourceFile": "20261227_ALUX_AI智能体情报日报.html",
       "sha256": "f950b4f78eca87a8ee71834589dec851bc0a3280634d6f1a0ec2657b66dd988b",
-      "publicSha256": "6b2eb38df8631bad493dd41f84f0c30da251d4f5e6b4cd254ae40652739f8a4a"
+      "publicSha256": "7eecc3994677287a9d31c270832e8741553d259c41411d4c65e32b53b3b6d3a3"
     },
     {
       "date": "2026-12-22",

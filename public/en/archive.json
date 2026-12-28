@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-27T02:45:26.475Z",
+  "generatedAt": "2026-12-28T01:28:33.022Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-27",
-    "url": "/daily/en/2026/12/27/",
+    "date": "2026-12-28",
+    "url": "/daily/en/2026/12/28/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/27/"
+    "alternateUrl": "/daily/2026/12/28/"
   },
   "reports": [
+    {
+      "date": "2026-12-28",
+      "title": "AI Agent — Beyond the price tag",
+      "lead": "Model routing, MCP response metrics, and targeted adapters reveal costs the price list misses.",
+      "url": "/daily/en/2026/12/28/",
+      "alternateUrl": "/daily/2026/12/28/",
+      "publicPath": "en/2026/12/28/index.html",
+      "sourceFile": "20261228.body.html",
+      "sha256": "97662a1381b159bdff9b26948a863751814c933ca268af0299990a8c0c9aaa4d",
+      "publicSha256": "41820e65ac22b0347642f9594f6e04c98f3ac73b9570002697571a8437952bc7"
+    },
     {
       "date": "2026-12-27",
       "title": "AI Agent — Show your work",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/27/index.html",
       "sourceFile": "20261227.body.html",
       "sha256": "2dfbc2bc30c07a9cb5c617fc5c2239cc42e0bbfef4b39c6a2460380693e42e5a",
-      "publicSha256": "0e1d4374f9f034e15314b4cea0dd84101f38437c3f2da96cd5273ccac5198ce6"
+      "publicSha256": "2b6d6c4b7ee527c6a00b131890b55550b5a018106607c2dc9acbb2f7114e5ae7"
     },
     {
       "date": "2026-12-22",
