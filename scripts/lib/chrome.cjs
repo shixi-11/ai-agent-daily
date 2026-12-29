@@ -77,6 +77,7 @@ ${hreflangLinks(baseUrl, pathsByLocale, available)}
 <link rel="icon" type="image/png" href="${sitePath}/assets/shixi-favicon.png">
 <link rel="apple-touch-icon" href="${sitePath}/assets/shixi-favicon.png">
 <link rel="stylesheet" href="${sitePath}/assets/report-site.css">
+<script src="${sitePath}/assets/current-year.js" defer></script>
 <!-- site:i18n-head:end -->
 `;
   if (!/<\/head>/i.test(page)) throw new Error(`${dateIso} 报告缺少 </head>。`);
@@ -106,9 +107,11 @@ ${hreflangLinks(baseUrl, pathsByLocale, available)}
   const nextMarkup = nextPath
     ? `<a rel="next" href="${encodeHtml(nextPath)}">${encodeHtml(ui.nextLabel)}</a>`
     : `<span>${encodeHtml(ui.nextLabel)}</span>`;
+  // The issue's own year keeps past pages byte-stable; current-year.js moves it forward.
+  const copyright = `© <span data-current-year>${dateIso.slice(0, 4)}</span>`;
   const footerCreditMarkup = dateIso >= '2026-09-06'
-    ? `<p class="report-credit">${ui.publisherCredit}</p>`
-    : `<a href="${homePath}">${encodeHtml(ui.brand)} · ${dateIso}</a>`;
+    ? `<p class="report-credit">${copyright} ${ui.publisherCredit}</p>`
+    : `<span>${copyright} ${encodeHtml(ui.ownerLabel)} · <a href="${homePath}">${encodeHtml(ui.brand)} · ${dateIso}</a></span>`;
   const footer = `<!-- site:issue-footer:start -->
 <footer class="report-sitefooter">
   <div class="report-support"><a href="${encodeHtml(ui.supportUrl)}">${encodeHtml(ui.supportLabel)}</a></div>

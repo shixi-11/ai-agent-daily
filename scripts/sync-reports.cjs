@@ -284,7 +284,7 @@ for (const locale of optionalLocales) {
 
 const publicAssetRoot = path.join(publicRoot, 'assets');
 fs.mkdirSync(publicAssetRoot, { recursive: true });
-for (const asset of ['agent-daily-social-zh-v3.png', 'agent-daily-social-en-v3.png', 'report-site.css', 'shixi-mark.png', 'shixi-favicon.png', 'homepage.css', 'daily-landscape-v3.webp']) {
+for (const asset of ['agent-daily-social-zh-v3.png', 'agent-daily-social-en-v3.png', 'report-site.css', 'current-year.js', 'shixi-mark.png', 'shixi-favicon.png', 'homepage.css', 'daily-landscape-v3.webp']) {
   copyDirFile(path.join(assetRoot, asset), path.join(publicAssetRoot, asset));
 }
 
@@ -431,6 +431,7 @@ const chineseIndex = fillTemplate(readUtf8(path.join(templateRoot, 'index.templa
   '{{MONTH_COUNT}}': String(monthCount),
   '{{ARCHIVE_GROUPS}}': chineseArchiveMarkup,
   '{{GENERATED_AT}}': generatedAtStamp,
+  '{{COPYRIGHT_YEAR}}': featured.dateIso.slice(0, 4),
 });
 writeUtf8(path.join(publicRoot, 'index.html'), chineseIndex);
 
@@ -452,6 +453,7 @@ const englishIndex = fillTemplate(readUtf8(path.join(templateRoot, 'index.en.tem
   '{{MONTH_COUNT}}': String(monthCount),
   '{{ARCHIVE_GROUPS}}': englishArchiveMarkup,
   '{{GENERATED_AT}}': generatedAtStamp,
+  '{{COPYRIGHT_YEAR}}': featured.dateIso.slice(0, 4),
 });
 writeUtf8(path.join(publicRoot, 'en/index.html'), englishIndex);
 

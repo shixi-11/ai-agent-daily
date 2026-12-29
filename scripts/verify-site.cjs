@@ -49,6 +49,7 @@ const requiredFiles = [
   'robots.txt',
   '404.html',
   'assets/report-site.css',
+  'assets/current-year.js',
   'assets/shixi-mark.png',
   'assets/shixi-favicon.png',
 ].map((relative) => path.join(publicRoot, relative));
@@ -222,7 +223,7 @@ for (const chineseReport of chineseReports) {
   const englishHtml = readUtf8(englishPublicPath);
   for (const html of [chineseHtml, englishHtml]) {
     if (/(?:src|href)\s*=\s*["'](?:file:|[a-z]:[\\/])/i.test(html)) throw new Error(`${dateIso} 公开页含本地引用。`);
-    for (const required of ['site:i18n-head:start', 'site:i18n-nav:start', 'site:issue-footer:start', '/daily/assets/shixi-mark.png', '/daily/assets/shixi-favicon.png']) {
+    for (const required of ['site:i18n-head:start', 'site:i18n-nav:start', 'site:issue-footer:start', '/daily/assets/current-year.js', 'data-current-year', '/daily/assets/shixi-mark.png', '/daily/assets/shixi-favicon.png']) {
       if (!html.toLowerCase().includes(required.toLowerCase())) throw new Error(`${dateIso} 公开页缺少：${required}`);
     }
     if (html.toLowerCase().includes(legacyBaseUrl.toLowerCase())) throw new Error(`${dateIso} 公开页仍把旧域名作为页面地址。`);

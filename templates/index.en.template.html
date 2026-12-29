@@ -75,6 +75,7 @@
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.report-row,.report-arrow{transition:none}}
   </style>
   <link rel="stylesheet" href="{{BASE_PATH}}/assets/homepage.css">
+  <script src="{{BASE_PATH}}/assets/current-year.js" defer></script>
 </head>
 <body>
   <header class="shell topbar">
@@ -122,7 +123,7 @@
 
   <footer class="shell">
     <div class="footer-support"><a href="https://shixilin.com/support?lang=en">Support this project</a></div>
-    <span>AI News Daily · <a href="https://shixilin.com/" target="_blank" rel="noopener noreferrer">Shixi Lin · Personal website <span aria-hidden="true">↗</span></a></span>
+    <span>© <span data-current-year>{{COPYRIGHT_YEAR}}</span> AI News Daily · <a href="https://shixilin.com/" target="_blank" rel="noopener noreferrer">Shixi Lin · Personal website <span aria-hidden="true">↗</span></a></span>
     <span>Last updated (China Standard Time): {{GENERATED_AT}} · <a href="{{BASE_PATH}}/en/archive.json">Archive Manifest</a></span>
   </footer>
   <script>

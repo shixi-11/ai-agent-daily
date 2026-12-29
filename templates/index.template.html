@@ -78,6 +78,7 @@
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.report-row,.report-arrow{transition:none}}
   </style>
   <link rel="stylesheet" href="{{BASE_PATH}}/assets/homepage.css">
+  <script src="{{BASE_PATH}}/assets/current-year.js" defer></script>
 </head>
 <body>
   <header class="shell topbar">
@@ -126,7 +127,7 @@
 
   <footer class="shell">
     <div class="footer-support"><a href="https://shixilin.com/support?lang=zh">支持这份日报</a></div>
-    <span>AI资讯日报 · <a href="https://shixilin.com/" target="_blank" rel="noopener noreferrer">光之十一 · 个人网站 <span aria-hidden="true">↗</span></a></span>
+    <span>© <span data-current-year>{{COPYRIGHT_YEAR}}</span> AI资讯日报 · <a href="https://shixilin.com/" target="_blank" rel="noopener noreferrer">光之十一 · 个人网站 <span aria-hidden="true">↗</span></a></span>
     <span>最近更新（中国标准时间）：{{GENERATED_AT}} · <a href="{{BASE_PATH}}/archive.json">归档清单</a></span>
   </footer>
   <script>
