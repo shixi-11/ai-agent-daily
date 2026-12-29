@@ -6,6 +6,13 @@
     <description>New AI models, products and interesting discoveries. Published by Shixi Lin.</description>
     <language>en</language>
     <item>
+      <title>2026-12-29 AI Agent — Who holds session state?</title>
+      <link>https://ai.alux.network/daily/en/2026/12/29/</link>
+      <guid>https://ai.alux.network/daily/en/2026/12/29/</guid>
+      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+      <description>Bedrock separates sessions from tool execution. WEX traces each call to an identity.</description>
+    </item>
+    <item>
       <title>2026-12-28 AI Agent — Beyond the price tag</title>
       <link>https://ai.alux.network/daily/en/2026/12/28/</link>
       <guid>https://ai.alux.network/daily/en/2026/12/28/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/en/2026/11/05/</guid>
       <pubDate>Wed, 04 Nov 2026 16:00:00 GMT</pubDate>
       <description>Hy4 adds vision and computer use; GPT Image gains vectors and animation. Native runtimes and small creative tools bring agent capabilities closer to usable workflows.</description>
-    </item>
-    <item>
-      <title>2026-11-04 AI Agent — Creative Control Meets Runtime Design</title>
-      <link>https://ai.alux.network/daily/en/2026/11/04/</link>
-      <guid>https://ai.alux.network/daily/en/2026/11/04/</guid>
-      <pubDate>Tue, 03 Nov 2026 16:00:00 GMT</pubDate>
-      <description>References guide video and sound, coding agents gain a canvas, and a research model opens full weights. Identity, caching, and release boundaries shape what works beyond the demo.</description>
     </item>
   </channel>
 </rss>

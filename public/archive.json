@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-28T01:28:33.022Z",
+  "generatedAt": "2026-12-29T07:24:49.915Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-28",
-    "url": "/daily/2026/12/28/",
+    "date": "2026-12-29",
+    "url": "/daily/2026/12/29/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/28/"
+    "alternateUrl": "/daily/en/2026/12/29/"
   },
   "reports": [
+    {
+      "date": "2026-12-29",
+      "title": "AI Agent谁来保管会话",
+      "lead": "Bedrock把会话与工具执行分开，WEX为每次工具调用保留身份。",
+      "url": "/daily/2026/12/29/",
+      "alternateUrl": "/daily/en/2026/12/29/",
+      "publicPath": "2026/12/29/index.html",
+      "sourceFile": "20261229_ALUX_AI智能体情报日报.html",
+      "sha256": "8f47a50d39f106721f5dd4977e8b87b0883dd127429faced7e1e6d180c0cd00a",
+      "publicSha256": "727bef2cb3da86313eefe63cec1b9dcc387fc6e6335333f0dc71c085b51be09e"
+    },
     {
       "date": "2026-12-28",
       "title": "AI Agent成本不只写在价目表上",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/28/index.html",
       "sourceFile": "20261228_ALUX_AI智能体情报日报.html",
       "sha256": "1044bd4f6407e7d053072c9efb5ca6d40a680dfa3a3560b66dd22b4747431b75",
-      "publicSha256": "c617b297b8cfc11e234cb0835adca60de5713c4cd42d8c3f5d580e2c90348a7d"
+      "publicSha256": "1d6bdbb490c6e305b757bdfd6179e671d1aacf876d4d1ead2280f566e5f77b3b"
     },
     {
       "date": "2026-12-27",

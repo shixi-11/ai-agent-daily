@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-28T01:28:33.022Z",
+  "generatedAt": "2026-12-29T07:24:49.915Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-28",
-    "url": "/daily/en/2026/12/28/",
+    "date": "2026-12-29",
+    "url": "/daily/en/2026/12/29/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/28/"
+    "alternateUrl": "/daily/2026/12/29/"
   },
   "reports": [
+    {
+      "date": "2026-12-29",
+      "title": "AI Agent — Who holds session state?",
+      "lead": "Bedrock separates sessions from tool execution. WEX traces each call to an identity.",
+      "url": "/daily/en/2026/12/29/",
+      "alternateUrl": "/daily/2026/12/29/",
+      "publicPath": "en/2026/12/29/index.html",
+      "sourceFile": "20261229.body.html",
+      "sha256": "8597d20a948e05d2b6e40abe4296e344766c2275624b5d6f92f3748e93032725",
+      "publicSha256": "0dc2904ff1bffc022f351bddcf0d8125984e67618bc90de4523bfa1ae68d4551"
+    },
     {
       "date": "2026-12-28",
       "title": "AI Agent — Beyond the price tag",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/28/index.html",
       "sourceFile": "20261228.body.html",
       "sha256": "97662a1381b159bdff9b26948a863751814c933ca268af0299990a8c0c9aaa4d",
-      "publicSha256": "5c54bf2ed25da381989c8cd0d0e43e1484a56d6875589f560939010d73361a4d"
+      "publicSha256": "decdc3232a2d8245b57f5b2c3ad774bdc371231f1c3b46ccd8ed78b647f7f781"
     },
     {
       "date": "2026-12-27",
