@@ -19,4 +19,6 @@ jobs:
         env:
           BASE_REF: ${{ github.event.before }}
         run: node scripts/verify-archive-history.cjs --base-ref "$BASE_REF"
-      - run: node scripts/verify-site.cjs
+      - name: Verify the site even when the archive check fails
+        if: ${{ !cancelled() }}
+        run: node scripts/verify-site.cjs
