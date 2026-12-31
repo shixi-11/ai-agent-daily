@@ -57,6 +57,32 @@ if (!/<main\b[^>]*\bdata-layout-version=["']compact-v1["']/i.test(html)) {
   fail('pinned report is not marked data-layout-version="compact-v1"');
 }
 
+// 首屏导航和雷达的必有块。漏掉任何一块，格子会被撑空，版式就走样。
+function assertPanelBlocks(name, report) {
+  const slice = (pattern) => report.match(pattern)?.[1] || '';
+  const count = (text, pattern) => (text.match(pattern) || []).length;
+  const plain = (text) => text.replace(/<[^>]+>|&nbsp;|\s+/g, '');
+  const panel = slice(/<aside class="intel-panel">([\s\S]*?)<\/aside>/i);
+  const radar = slice(/<div class="radar">([\s\S]*?)<\/section>/i);
+  const required = [
+    ['导航右上角的分类 .panel-head span', count(panel, /<div class="panel-head">\s*<strong>[^<]+<\/strong>\s*<span>[^<]+<\/span>/g), 1],
+    ['导航主题 .heat-summary b 加一句说明 p', count(panel, /<div class="heat-summary">\s*<b>[^<]+<\/b>\s*<p[^>]*>[\s\S]+?<\/p>/g), 1],
+    ['每行的数量 .strength', count(panel, /<span class="strength[^"]*">[^<]+<\/span>/g), 4],
+    ['每行的看点 em', count(panel, /<em>[\s\S]+?<\/em>/g), 4],
+    ['底部的顺手试试 .priority-note span + strong', count(panel, /<div class="priority-note">\s*<span>[^<]+<\/span>\s*<strong>/g), 1],
+    ['雷达卡的彩色标签 .tag', count(radar, /<span class="tag[^"]*">[^<]+<\/span>/g), 3],
+  ];
+  for (const [label, actual, expected] of required) {
+    if (actual !== expected) fail(`${name} 缺少版式块：${label}，应有 ${expected} 个，实有 ${actual} 个；照 ${contract.sourceFile} 补齐`);
+  }
+  const closing = plain(slice(/<div class="risc-primer-line">([\s\S]*?)<\/div>/i));
+  const closingLine = name.startsWith('en/') ? 'ALUX is building that complete machine.' : 'ALUX 构建的，就是这台完整机器。';
+  if (!closing.endsWith(plain(closingLine))) fail(`${name} 的 RISC 机器说明必须以固定原句收尾：${closingLine}`);
+  if (!/<div\s+class=["']judgment["'][^>]*>(?:(?!<\/div>)[\s\S])*<\/div>\s*<\/div>\s*<aside class="intel-panel">/i.test(report)) {
+    fail(`${name} 首屏“今日总判断”后面不能再加段落；统计口径写进内部 manifest，不放公开页`);
+  }
+}
+
 const effectivePrefix = String(contract.effectiveFrom || '').replace(/-/g, '');
 const chineseRoot = path.join(root, 'content', 'zh');
 const governedReports = fs.readdirSync(chineseRoot)
@@ -82,6 +108,10 @@ for (const name of governedReports) {
     const actual = classCount(report, className);
     if (actual !== expected) fail(`${name} must contain ${expected} .${className} element(s); found ${actual}`);
   }
+  assertPanelBlocks(name, report);
+  const english = `${name.slice(0, 8)}.body.html`;
+  const englishFile = path.join(root, 'content', 'en', english);
+  if (fs.existsSync(englishFile)) assertPanelBlocks(`en/${english}`, fs.readFileSync(englishFile, 'utf8'));
   const signals = classCount(report, 'signal');
   const utilityFooters = classCount(report, 'side');
   if (signals < 6 || (name.slice(0, 8) < '20260906' && signals > 9) || utilityFooters !== signals) {

@@ -50,8 +50,8 @@ const requiredFiles = [
   '404.html',
   'assets/report-site.css',
   'assets/current-year.js',
-  'assets/shixi-mark.png',
-  'assets/shixi-favicon.png',
+  'assets/alux-mark.png',
+  'assets/alux-favicon.png',
 ].map((relative) => path.join(publicRoot, relative));
 requiredFiles.push(path.join(englishRoot, 'translation-manifest.json'), path.join(siteRoot, 'vercel.json'));
 for (const locale of optionalLocales) {
@@ -145,8 +145,8 @@ for (const homeCheck of [
   }
 }
 for (const indexCheck of [
-  { html: chineseIndex, required: ['href="/daily/en/"', 'hreflang="en"', '/daily/assets/shixi-mark.png', '/daily/assets/shixi-favicon.png'] },
-  { html: englishIndex, required: ['href="/daily/"', 'hreflang="zh-CN"', '/daily/assets/shixi-mark.png', '/daily/assets/shixi-favicon.png'] },
+  { html: chineseIndex, required: ['href="/daily/en/"', 'hreflang="en"', '/daily/assets/alux-mark.png', '/daily/assets/alux-favicon.png'] },
+  { html: englishIndex, required: ['href="/daily/"', 'hreflang="zh-CN"', '/daily/assets/alux-mark.png', '/daily/assets/alux-favicon.png'] },
 ]) {
   for (const required of indexCheck.required) {
     if (!indexCheck.html.toLowerCase().includes(required.toLowerCase())) {
@@ -223,7 +223,7 @@ for (const chineseReport of chineseReports) {
   const englishHtml = readUtf8(englishPublicPath);
   for (const html of [chineseHtml, englishHtml]) {
     if (/(?:src|href)\s*=\s*["'](?:file:|[a-z]:[\\/])/i.test(html)) throw new Error(`${dateIso} 公开页含本地引用。`);
-    for (const required of ['site:i18n-head:start', 'site:i18n-nav:start', 'site:issue-footer:start', '/daily/assets/current-year.js', 'data-current-year', '/daily/assets/shixi-mark.png', '/daily/assets/shixi-favicon.png']) {
+    for (const required of ['site:i18n-head:start', 'site:i18n-nav:start', 'site:issue-footer:start', '/daily/assets/current-year.js', 'data-current-year', '/daily/assets/alux-mark.png', '/daily/assets/alux-favicon.png']) {
       if (!html.toLowerCase().includes(required.toLowerCase())) throw new Error(`${dateIso} 公开页缺少：${required}`);
     }
     if (html.toLowerCase().includes(legacyBaseUrl.toLowerCase())) throw new Error(`${dateIso} 公开页仍把旧域名作为页面地址。`);
@@ -261,7 +261,7 @@ if (sha256File(path.join(publicRoot, 'latest/index.html')) !== String(latestZh.p
   throw new Error('中英 latest 与最新日期页不一致。');
 }
 
-for (const assetName of ['shixi-mark.png', 'shixi-favicon.png']) {
+for (const assetName of ['alux-mark.png', 'alux-favicon.png']) {
   if (sha256File(path.join(siteRoot, 'assets', assetName)) !== sha256File(path.join(publicRoot, 'assets', assetName))) {
     throw new Error(`站点品牌资产源文件与公开资产不一致：${assetName}`);
   }

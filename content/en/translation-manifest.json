@@ -1176,19 +1176,19 @@
       "date": "2026-12-05",
       "sourceFile": "20261205_ALUX_AI智能体情报日报.html",
       "translationFile": "20261205.body.html",
-      "sourceSha256": "8fd5d98350ecd112dcf0e3ee931ba10cfdb850a95031714af4b97675384d96a6",
-      "translationSha256": "050bdaf49315efcc7d5d79b43f9ca6ed2ee2d873e9792a80e37c11af6bf264c9",
+      "sourceSha256": "eea572499e3d7892ed1dcdbf0c36fcef70acba4f9ddff36b2842a499c278a144",
+      "translationSha256": "c5b1224293097664da6874b86a4e12c54b4241205db8d898f7a9e6a6f086b6f4",
       "status": "reviewed",
-      "reviewedAt": "2026-12-05T14:45:22.861Z"
+      "reviewedAt": "2026-12-31T09:06:59.512Z"
     },
     {
       "date": "2026-12-06",
       "sourceFile": "20261206_ALUX_AI智能体情报日报.html",
       "translationFile": "20261206.body.html",
-      "sourceSha256": "7e95eeee87d1eaf60f9c8af1d716e3361150d32697b8c30b19b0f0f87e5ee745",
-      "translationSha256": "d880ee212bb8988b73a8573d22f53900536f8ca88f9af22ca7df6b97fc9d1d75",
+      "sourceSha256": "45fef6bc04a07a0fb7fec19614f684893709832be18a20f90ccad954ebab92c6",
+      "translationSha256": "5ae49c2275c0751252c0f8c4a8abf221b2531b2303806dc2eb30435516eae0db",
       "status": "reviewed",
-      "reviewedAt": "2026-12-06T02:23:00.448Z"
+      "reviewedAt": "2026-12-31T09:06:59.637Z"
     },
     {
       "date": "2026-12-07",
@@ -1203,10 +1203,10 @@
       "date": "2026-12-08",
       "sourceFile": "20261208_ALUX_AI智能体情报日报.html",
       "translationFile": "20261208.body.html",
-      "sourceSha256": "450e9f179b310641960539f83070b9063d5d3fe9cf9df7f60ff4ca8ff3a8c0cc",
-      "translationSha256": "e49dbd978a4085325a9961e528ae194f149332b8fb990a8482c3f810ae608742",
+      "sourceSha256": "3908f4ddd54af7e08a40acf702af21a131f711d9114c7c5a54d8cc1f4c98c74a",
+      "translationSha256": "680387e77f8bd3ed22966d4014cc7f76f4976a49c4b140d99a9c51005b94260b",
       "status": "reviewed",
-      "reviewedAt": "2026-12-08T00:40:49.004Z"
+      "reviewedAt": "2026-12-31T09:06:59.727Z"
     },
     {
       "date": "2026-12-09",
@@ -1266,37 +1266,37 @@
       "date": "2026-12-27",
       "sourceFile": "20261227_ALUX_AI智能体情报日报.html",
       "translationFile": "20261227.body.html",
-      "sourceSha256": "f950b4f78eca87a8ee71834589dec851bc0a3280634d6f1a0ec2657b66dd988b",
-      "translationSha256": "2dfbc2bc30c07a9cb5c617fc5c2239cc42e0bbfef4b39c6a2460380693e42e5a",
+      "sourceSha256": "a60809eada9c35b50d3fb655f71f6ae7d5d676893a4de0cf58579068c411c1a1",
+      "translationSha256": "9a44470b2a76edbf0da3599cb19649ee16903a196ec8c7a1e516eec75245935e",
       "status": "reviewed",
-      "reviewedAt": "2026-12-27T02:45:26.475Z"
+      "reviewedAt": "2026-12-31T09:07:58.579Z"
     },
     {
       "date": "2026-12-28",
       "sourceFile": "20261228_ALUX_AI智能体情报日报.html",
       "translationFile": "20261228.body.html",
-      "sourceSha256": "1044bd4f6407e7d053072c9efb5ca6d40a680dfa3a3560b66dd22b4747431b75",
-      "translationSha256": "97662a1381b159bdff9b26948a863751814c933ca268af0299990a8c0c9aaa4d",
+      "sourceSha256": "c68860d76e85079c43aa832f447dffeb0eb9270983166c66fca83cef3ce050ae",
+      "translationSha256": "d6874fabe375f0c92ba192acbe16455ee841528ecee155740a12028a163ed36e",
       "status": "reviewed",
-      "reviewedAt": "2026-12-28T01:28:33.022Z"
+      "reviewedAt": "2026-12-31T09:06:59.947Z"
     },
     {
       "date": "2026-12-29",
       "sourceFile": "20261229_ALUX_AI智能体情报日报.html",
       "translationFile": "20261229.body.html",
-      "sourceSha256": "8f47a50d39f106721f5dd4977e8b87b0883dd127429faced7e1e6d180c0cd00a",
-      "translationSha256": "8597d20a948e05d2b6e40abe4296e344766c2275624b5d6f92f3748e93032725",
+      "sourceSha256": "edeb90f15460099202457af0e0fc37c60f1c9f7f4c8d48e284080112d95ff062",
+      "translationSha256": "4c061e53921b8fc6c29662dfd972c690ecba35f3bd312a00e087faf9468bc04b",
       "status": "reviewed",
-      "reviewedAt": "2026-12-29T07:24:49.915Z"
+      "reviewedAt": "2026-12-31T09:07:58.763Z"
     },
     {
       "date": "2026-12-31",
       "sourceFile": "20261231_ALUX_AI智能体情报日报.html",
       "translationFile": "20261231.body.html",
-      "sourceSha256": "5ac0a511936de2b8f6c91ba5bce256dc0b17b8a1a5daedb79143f80784940a69",
-      "translationSha256": "ead8d76c5009dd7ade2cec6077cd6f29e79f63bd189561f6735124162bd85154",
+      "sourceSha256": "8557ac992747324bf291417ea445f971f210fa3bc501d1f5a3b6e42844f4f8de",
+      "translationSha256": "448d67d2371df1d200f9d769915ca320aa26fb33d6166400fec264b8816efa32",
       "status": "reviewed",
-      "reviewedAt": "2026-12-31T01:38:45.872Z"
+      "reviewedAt": "2026-12-31T09:07:00.188Z"
     }
   ]
 }

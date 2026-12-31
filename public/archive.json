@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-31T01:38:45.872Z",
+  "generatedAt": "2026-12-31T09:07:58.763Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
@@ -20,8 +20,8 @@
       "alternateUrl": "/daily/en/2026/12/31/",
       "publicPath": "2026/12/31/index.html",
       "sourceFile": "20261231_ALUX_AI智能体情报日报.html",
-      "sha256": "5ac0a511936de2b8f6c91ba5bce256dc0b17b8a1a5daedb79143f80784940a69",
-      "publicSha256": "5480157eec36fbaa62bc8533a014783d10978809f1fe1b318093ee1763f0cbcf"
+      "sha256": "8557ac992747324bf291417ea445f971f210fa3bc501d1f5a3b6e42844f4f8de",
+      "publicSha256": "befc7b32846e604545bc4c765c97cac8cdc7557901bf7a8472401c10f4c9d5e6"
     },
     {
       "date": "2026-12-29",
@@ -31,8 +31,8 @@
       "alternateUrl": "/daily/en/2026/12/29/",
       "publicPath": "2026/12/29/index.html",
       "sourceFile": "20261229_ALUX_AI智能体情报日报.html",
-      "sha256": "8f47a50d39f106721f5dd4977e8b87b0883dd127429faced7e1e6d180c0cd00a",
-      "publicSha256": "56ba86a45686b98fae58586b21ad0a8b940b4bd4884aa229262368adc5f3eef3"
+      "sha256": "edeb90f15460099202457af0e0fc37c60f1c9f7f4c8d48e284080112d95ff062",
+      "publicSha256": "736a049147a69935aeaf8ff16a36d178d865bb3e7614ec6f377a09c9a717e85b"
     },
     {
       "date": "2026-12-28",
@@ -42,8 +42,8 @@
       "alternateUrl": "/daily/en/2026/12/28/",
       "publicPath": "2026/12/28/index.html",
       "sourceFile": "20261228_ALUX_AI智能体情报日报.html",
-      "sha256": "1044bd4f6407e7d053072c9efb5ca6d40a680dfa3a3560b66dd22b4747431b75",
-      "publicSha256": "1d6bdbb490c6e305b757bdfd6179e671d1aacf876d4d1ead2280f566e5f77b3b"
+      "sha256": "c68860d76e85079c43aa832f447dffeb0eb9270983166c66fca83cef3ce050ae",
+      "publicSha256": "9f6a0d176d1ff31dacaf22bb6e8a02dbd2f84f75dda834488ddf8c1b255239b4"
     },
     {
       "date": "2026-12-27",
@@ -53,8 +53,8 @@
       "alternateUrl": "/daily/en/2026/12/27/",
       "publicPath": "2026/12/27/index.html",
       "sourceFile": "20261227_ALUX_AI智能体情报日报.html",
-      "sha256": "f950b4f78eca87a8ee71834589dec851bc0a3280634d6f1a0ec2657b66dd988b",
-      "publicSha256": "9a73e93b321dcfc3c3387ddfa7358994c805c9aaa35259a7a1dc482a89417a4d"
+      "sha256": "a60809eada9c35b50d3fb655f71f6ae7d5d676893a4de0cf58579068c411c1a1",
+      "publicSha256": "7e28405de39c655a81764519cd543e81b747edfc49f15835e9f8453dfcd9f794"
     },
     {
       "date": "2026-12-22",
@@ -65,7 +65,7 @@
       "publicPath": "2026/12/22/index.html",
       "sourceFile": "20261222_ALUX_AI智能体情报日报.html",
       "sha256": "f9e7f4a8076d6eec05d26483c18b8d9f4e75675273c54ab821dea0e62afe8baf",
-      "publicSha256": "f281433217b9897ab85f0fccb0947b1dc8bb21d36b7119f1f4dac51ee7319b21"
+      "publicSha256": "c92cc709c8bd60f45fedad19d86b24f23fceba2f0da676a0b13389a3ef58fce5"
     },
     {
       "date": "2026-12-21",
@@ -76,7 +76,7 @@
       "publicPath": "2026/12/21/index.html",
       "sourceFile": "20261221_ALUX_AI智能体情报日报.html",
       "sha256": "33c3011971744b6f75550714d646e546e4922ae3f0120a657ef67d0fe9d61379",
-      "publicSha256": "311b839c0976870455286fc8834cdd34b9ced38b73d900b95348141cf45f39c1"
+      "publicSha256": "0e07b787299dcb25324e82a11d0404868068f524afea6c3b38bb236811b4ad18"
     },
     {
       "date": "2026-12-12",
@@ -87,7 +87,7 @@
       "publicPath": "2026/12/12/index.html",
       "sourceFile": "20261212_ALUX_AI智能体情报日报.html",
       "sha256": "34e5b5f69d2941291422f16e2cd08207defd4921a91d4bdceef6d2e0b8106ec8",
-      "publicSha256": "b2bf9b09547b1d000c7e3f3e4bb0eba868889fa986185cdab30ba2e35918b9db"
+      "publicSha256": "e7ea91655be00da0f0f204c8f4afcc66b88b563e38aadbf5e5cf27ff6afba8a4"
     },
     {
       "date": "2026-12-11",
@@ -98,7 +98,7 @@
       "publicPath": "2026/12/11/index.html",
       "sourceFile": "20261211_ALUX_AI智能体情报日报.html",
       "sha256": "388dc8d418a9279c450fa3a16244f105f7b3f1b5ff86b01ed77943ecb7d62465",
-      "publicSha256": "826cefef0b70065aaef9cc3612df1cc330c24909e65deb0a840278a6486f1fec"
+      "publicSha256": "a43282d52df4b0cd4f87d6567d804a8846b3d9d1187eab14ec643983c2f3545e"
     },
     {
       "date": "2026-12-10",
@@ -109,7 +109,7 @@
       "publicPath": "2026/12/10/index.html",
       "sourceFile": "20261210_ALUX_AI智能体情报日报.html",
       "sha256": "ab926e4967abbd5826205a2dc1dc55146896ddd84147b0b1b08f2aebd78e6183",
-      "publicSha256": "92964c61931627a83a44145620061d18bbcca242c39171b1d5b53bc676441b33"
+      "publicSha256": "20cb59e07bf6828fbce99a7b8d44a2d2c809dd13d14cd80b8086055ce9f25ac9"
     },
     {
       "date": "2026-12-09",
@@ -120,7 +120,7 @@
       "publicPath": "2026/12/09/index.html",
       "sourceFile": "20261209_ALUX_AI智能体情报日报.html",
       "sha256": "336a6938dcf761e21c6053265d74d5939de3e5f1e5629159b5726e8bacc51f1c",
-      "publicSha256": "f55814cd664826b83813f9422c86ce6dbf5bdba917d1833fba0bc1cecb515ca0"
+      "publicSha256": "dc453aa1001f61471d72ad75459d26a8d51c263f345f953f4174c3c73952d6ea"
     },
     {
       "date": "2026-12-08",
@@ -130,8 +130,8 @@
       "alternateUrl": "/daily/en/2026/12/08/",
       "publicPath": "2026/12/08/index.html",
       "sourceFile": "20261208_ALUX_AI智能体情报日报.html",
-      "sha256": "450e9f179b310641960539f83070b9063d5d3fe9cf9df7f60ff4ca8ff3a8c0cc",
-      "publicSha256": "bfee57683a2088f0e6ba37599da136441f7fbf5bf9ee17dd57ba1b3542974fe6"
+      "sha256": "3908f4ddd54af7e08a40acf702af21a131f711d9114c7c5a54d8cc1f4c98c74a",
+      "publicSha256": "d2f0a82dc44068529f6a5292154b1e74662d24641f70c5e5d3e1ef661ca2bdaa"
     },
     {
       "date": "2026-12-07",
@@ -142,7 +142,7 @@
       "publicPath": "2026/12/07/index.html",
       "sourceFile": "20261207_ALUX_AI智能体情报日报.html",
       "sha256": "21affa8fed7ec2018ef7902a23a147f035b8b9e7e287b660a84d43395b84554e",
-      "publicSha256": "c25a348abcf4cb38a62b6dc00a522ac8c46324a1002c0dcab78d4c65901ab613"
+      "publicSha256": "5e040451ddf2370dca3f945507fdf83d12b0408579530993f0bcec662a57b692"
     },
     {
       "date": "2026-12-06",
@@ -152,8 +152,8 @@
       "alternateUrl": "/daily/en/2026/12/06/",
       "publicPath": "2026/12/06/index.html",
       "sourceFile": "20261206_ALUX_AI智能体情报日报.html",
-      "sha256": "7e95eeee87d1eaf60f9c8af1d716e3361150d32697b8c30b19b0f0f87e5ee745",
-      "publicSha256": "d650a4bcad73e9d0efaf7357084b7e7b9f00fc8718c2dac5c8da1a0aa6497586"
+      "sha256": "45fef6bc04a07a0fb7fec19614f684893709832be18a20f90ccad954ebab92c6",
+      "publicSha256": "6c04af10eba26f87a447de9d3e63bb45d46cd178ae7fecb298aa68460c5320a2"
     },
     {
       "date": "2026-12-05",
@@ -163,8 +163,8 @@
       "alternateUrl": "/daily/en/2026/12/05/",
       "publicPath": "2026/12/05/index.html",
       "sourceFile": "20261205_ALUX_AI智能体情报日报.html",
-      "sha256": "8fd5d98350ecd112dcf0e3ee931ba10cfdb850a95031714af4b97675384d96a6",
-      "publicSha256": "d01bb585c175abf1c1251d849b821a0a0907a80b4b247e4600da0b95250d8c86"
+      "sha256": "eea572499e3d7892ed1dcdbf0c36fcef70acba4f9ddff36b2842a499c278a144",
+      "publicSha256": "f04ae252cf105d397a5b9f0777d396e282198f8269ae7e7bf6e773d0bbcdb308"
     },
     {
       "date": "2026-12-03",
@@ -175,7 +175,7 @@
       "publicPath": "2026/12/03/index.html",
       "sourceFile": "20261203_ALUX_AI智能体情报日报.html",
       "sha256": "03a3472b79793e00ff62621f449a18145ff5bda834be1f6104693be6caaed946",
-      "publicSha256": "f040c0abc95630271b288debb4fce74fb6476230c8b5185263ce49901eda2294"
+      "publicSha256": "19e9c71d6dfc60d0b2006ec5c7618d778a2f76b1793f868e5ba7fd23a95b9f92"
     },
     {
       "date": "2026-12-02",
@@ -186,7 +186,7 @@
       "publicPath": "2026/12/02/index.html",
       "sourceFile": "20261202_ALUX_AI智能体情报日报.html",
       "sha256": "36c24e17c57572653417224ad2670f48592f9a3aa8cf7d423823111ffb03dcc7",
-      "publicSha256": "8bab61a4447f8a5802fd8fd7d5976c64c782e0d33fa7486e3ff1eddea99504fa"
+      "publicSha256": "37f47ec2042fd859dd359e40bd533a717adeb671a1ab9f65870c1073cb8330a4"
     },
     {
       "date": "2026-12-01",
@@ -197,7 +197,7 @@
       "publicPath": "2026/12/01/index.html",
       "sourceFile": "20261201_ALUX_AI智能体情报日报.html",
       "sha256": "f289b2821029160d10b084d1db3575677cc8672fe962a89140bb4ece076677f2",
-      "publicSha256": "6475d5961c8491af25762ab81fbf584b41595352a70df1e8195cac4ea434cd60"
+      "publicSha256": "75e26f17f9ad0a6121177a76c2227c036ff58f087c1fe60d3d67617502d6696b"
     },
     {
       "date": "2026-11-29",
@@ -208,7 +208,7 @@
       "publicPath": "2026/11/29/index.html",
       "sourceFile": "20261129_ALUX_AI智能体情报日报.html",
       "sha256": "3e56dfaff2053d476c9a2bd22484f4b0ab3317097de4ce6a4b281f07acedb827",
-      "publicSha256": "0c0c5a9d7011dc599a900440c046cc3ad745d8e29a9581fba90861bad711e08b"
+      "publicSha256": "e2fc72e9369ea345dbe97bcd55cd0073ef25ee73f643ca553a043db6d1d48576"
     },
     {
       "date": "2026-11-24",
@@ -219,7 +219,7 @@
       "publicPath": "2026/11/24/index.html",
       "sourceFile": "20261124_ALUX_AI智能体情报日报.html",
       "sha256": "5b2a44fc555fdc72d0ccf70360ea9765f25a9201bde3a881a9b517f40daf5adb",
-      "publicSha256": "35ee63256eb2635ccacb2cd9f743c588c8bf65023fb6449f9fddc60c6b2f75b0"
+      "publicSha256": "089c26c1ef8f57e6b0ea4f1ef85c1c109ecd9020284c1eb0f966f71af215362e"
     },
     {
       "date": "2026-11-23",
@@ -230,7 +230,7 @@
       "publicPath": "2026/11/23/index.html",
       "sourceFile": "20261123_ALUX_AI智能体情报日报.html",
       "sha256": "760273a93ce430b70418789b158f052f1564a4f1ab254039ab813729775ce155",
-      "publicSha256": "1eb917e1228bbbdfcc5f6455ada3bf6600eeb5e75bfcc01c2ccc8a0ac79067b8"
+      "publicSha256": "fe7e738313fa909d9234c1e5521a1fad06800aebc88a175a7655d5560e259f0d"
     },
     {
       "date": "2026-11-21",
@@ -241,7 +241,7 @@
       "publicPath": "2026/11/21/index.html",
       "sourceFile": "20261121_ALUX_AI智能体情报日报.html",
       "sha256": "66249e149e75a6a1b2dc335350eb613ee193ed8650dd304163640f27e3706daa",
-      "publicSha256": "6d214b009df8d43d43d0b3c15eacbf6cc0fff1cb571086c9aaa11e510891dd81"
+      "publicSha256": "e1641479d83b52c152800ecb39ef16218c333608f23540b17837e6b7bb8e3541"
     },
     {
       "date": "2026-11-14",
@@ -252,7 +252,7 @@
       "publicPath": "2026/11/14/index.html",
       "sourceFile": "20261114_ALUX_AI智能体情报日报.html",
       "sha256": "f19ca85ed1bfe69a9951fc2c66e7d2507d8f5f62231253ec91d6c91f28afdce8",
-      "publicSha256": "e1224125265eeac76d341ee0ec1f48fb5a49fd0db1602545caeb6818429b3c49"
+      "publicSha256": "30e78efadb53c4a1b241f07d44e65d4643d60c4bc92c7ced2507f71f22d579df"
     },
     {
       "date": "2026-11-13",
@@ -263,7 +263,7 @@
       "publicPath": "2026/11/13/index.html",
       "sourceFile": "20261113_ALUX_AI智能体情报日报.html",
       "sha256": "9c1c9490582c554d3f7e66571b5ccea54dbab955baafa10130ea642980a5bfcb",
-      "publicSha256": "0406b0592375dd42d37ba3f609b980a1876561e443291af65e66ad61cf316c6d"
+      "publicSha256": "eb1e51a83db4d44f7302e99b9a585721573ec2e9397fcb34ffc7dda3db32838e"
     },
     {
       "date": "2026-11-12",
@@ -274,7 +274,7 @@
       "publicPath": "2026/11/12/index.html",
       "sourceFile": "20261112_ALUX_AI智能体情报日报.html",
       "sha256": "a2a7ef57b52c6a78a2fe4d8589c9f9629fe51f90f83564fa4afcf9374652fde7",
-      "publicSha256": "3b2a597a3b7a63cf2a2a691c234ba0e6496247b95e078f7bf50382f16534c92e"
+      "publicSha256": "0adebeda26f297fda4d3bfb7294df371641e923718b68ba92a2dac26ec1d8725"
     },
     {
       "date": "2026-11-11",
@@ -285,7 +285,7 @@
       "publicPath": "2026/11/11/index.html",
       "sourceFile": "20261111_ALUX_AI智能体情报日报.html",
       "sha256": "fa27b77be2468aaf910d2652da98e30fc68537262a226cc17c80ca74f27cabb5",
-      "publicSha256": "ece73eedecfa2ca92f3752f5b3a1f658da51e660a2b75d682bc8481a4d9de7de"
+      "publicSha256": "79947937060e734d160afa1a462e5c270a3acbb5ae2ac97a22fe66158a70cd4e"
     },
     {
       "date": "2026-11-10",
@@ -296,7 +296,7 @@
       "publicPath": "2026/11/10/index.html",
       "sourceFile": "20261110_ALUX_AI智能体情报日报.html",
       "sha256": "03986f0e932e5096e6f6a1c04dd0024a1a20749bd0b2946cf61d44b2cb6552b1",
-      "publicSha256": "0882fcaac4f75a1bedea058fe3014665bcec792da3ce8eb8ee402785e587fbc6"
+      "publicSha256": "84ccd15c4b85b1b155b18f43bd54a9dc46e127158044fb909c2b3db14ba32bf1"
     },
     {
       "date": "2026-11-09",
@@ -307,7 +307,7 @@
       "publicPath": "2026/11/09/index.html",
       "sourceFile": "20261109_ALUX_AI智能体情报日报.html",
       "sha256": "1aab6d943fe0349f70dd67178f5371d721dd37c1acc913d34e8d5b7f2ff9a291",
-      "publicSha256": "8e31f941be4b60aa6de1e68ad029f2e9dceb705740ff8b68c271257bf6a38ad8"
+      "publicSha256": "7c7b061ea8409f3dd243600b74a0d8bb8d0c1e59875f8ec0ea5ca8cb79969381"
     },
     {
       "date": "2026-11-08",
@@ -318,7 +318,7 @@
       "publicPath": "2026/11/08/index.html",
       "sourceFile": "20261108_ALUX_AI智能体情报日报.html",
       "sha256": "dc5612ebe44e29304e3b3397949e711c75a4805ebe4c3b0798b1d8924335f650",
-      "publicSha256": "90435ec1f63fb99d1c76aed3e7efe6bfa41d8c31fecf75245da97d2c7ec98e09"
+      "publicSha256": "8a30e44cec83e638d44e8876a752e2657b1e40515f74f0b0ed4938190cd2953e"
     },
     {
       "date": "2026-11-07",
@@ -329,7 +329,7 @@
       "publicPath": "2026/11/07/index.html",
       "sourceFile": "20261107_ALUX_AI智能体情报日报.html",
       "sha256": "853f5f7cac93d11cb2890b3dfce0171ed6036aff79d5bb0b78819a70ceb14fba",
-      "publicSha256": "a5941597d555523b36ead72076cd8c4d596a72f615e004a972549bf86b10be64"
+      "publicSha256": "d5421b7eb68e77e2795635e8bfbc7cd7c571bb4416021625cfd784c77df4a9f5"
     },
     {
       "date": "2026-11-06",
@@ -340,7 +340,7 @@
       "publicPath": "2026/11/06/index.html",
       "sourceFile": "20261106_ALUX_AI智能体情报日报.html",
       "sha256": "4d59996945ea5af5a7154fb80e9051db523f3028b8450e15cd75d6e7a632ee06",
-      "publicSha256": "dca42b11bc3cb871e79d1268a3ad6129aae5d9f3b1efeaad2b11dfd1edb08e99"
+      "publicSha256": "8fb192aeef5e4472fe3b08d417c83aa5b52590b1d31d23a0dbb079b6e2771f15"
     },
     {
       "date": "2026-11-05",
@@ -351,7 +351,7 @@
       "publicPath": "2026/11/05/index.html",
       "sourceFile": "20261105_ALUX_AI智能体情报日报.html",
       "sha256": "eba10040fed9748cca2a26fa88080bc468bb4a7c480792696ddd0200ca842b35",
-      "publicSha256": "9978aed4df0d78fce9b4e6d875cea648db6904727aba2159a6b2226c69fb4d54"
+      "publicSha256": "d1e51c562035021f82dfdbd61f92c93507e67c0b74080ecf8caae057999c7459"
     },
     {
       "date": "2026-11-04",
@@ -362,7 +362,7 @@
       "publicPath": "2026/11/04/index.html",
       "sourceFile": "20261104_ALUX_AI智能体情报日报.html",
       "sha256": "a7f02a91bf9ba9b7ce98dea748b24d0728f4ad17cb33aac83bed40159d656ced",
-      "publicSha256": "9d05c7f84be9c336a866ede43af9c2893ff35a16ee4ae15258bdd8ac57727752"
+      "publicSha256": "d9217c1e6cdb05477e0826ec060d24b5ce2de9c1212aca73072a60695727680b"
     },
     {
       "date": "2026-11-03",
@@ -373,7 +373,7 @@
       "publicPath": "2026/11/03/index.html",
       "sourceFile": "20261103_ALUX_AI智能体情报日报.html",
       "sha256": "7be68a056a757a4511df8604d59f03586bda5574c3d11ab50b518bdbb64f5eed",
-      "publicSha256": "2bded334beb70c2f0ebfe51df5aa5c094aee8ef8e2ebc18de2e458d4d81a1259"
+      "publicSha256": "759dbba87d5341ce1bf8883df9ccf41547aa864e0ac2be1cb1cbdaa33d4822a8"
     },
     {
       "date": "2026-11-02",
@@ -384,7 +384,7 @@
       "publicPath": "2026/11/02/index.html",
       "sourceFile": "20261102_ALUX_AI智能体情报日报.html",
       "sha256": "01e3865c1def6e6f544286798bb548f503d31bf73e37401c4cf9ad16855fed3b",
-      "publicSha256": "8fc3026c7f09b033c27b4928b2eec0a66ff885e7a63dc1ffdbdcdf6ceea6b89e"
+      "publicSha256": "fa347b9c5cfc4e534f243f40ca19b6683c38d24a861e96f28d8fc83bde4e60e2"
     },
     {
       "date": "2026-11-01",
@@ -395,7 +395,7 @@
       "publicPath": "2026/11/01/index.html",
       "sourceFile": "20261101_ALUX_AI智能体情报日报.html",
       "sha256": "384d5b38af8043ca3c36e7bb2fb7e7105f3d7acc408cd75273df48ca37418b91",
-      "publicSha256": "f498f268d1cc69e2ea3b1ec61679d7bc5de53403bc4cebf259f9e65c80eb319e"
+      "publicSha256": "a9b084b5ec470b2d90c158857284ca524a6dc5d0e43f3116efaa5ff971b089b0"
     },
     {
       "date": "2026-10-31",
@@ -406,7 +406,7 @@
       "publicPath": "2026/10/31/index.html",
       "sourceFile": "20261031_ALUX_AI智能体情报日报.html",
       "sha256": "6e502a67f6bbb665d99be4812b67eb4590be97540074404727fe49b654e64d67",
-      "publicSha256": "69fe0fbf937a04c5ce66c4ae904db9f2dad38a3a9bd8fa190994bb181a5679b6"
+      "publicSha256": "3480011fd078cca8ab17ada29387cbb2ba3bd076a26c4f805247d5107858d15b"
     },
     {
       "date": "2026-10-30",
@@ -417,7 +417,7 @@
       "publicPath": "2026/10/30/index.html",
       "sourceFile": "20261030_ALUX_AI智能体情报日报.html",
       "sha256": "645d14942a940942a4ea738525411823857d79827d5f75da8247d7644b55fefb",
-      "publicSha256": "33380329f70980fe0b9b1c8b683941ccd00504e3e99b09174a116969fdedb9c9"
+      "publicSha256": "d096793a9f33e8dbbb9f2915558dee0a23c41a719459088441314c7a23d232cf"
     },
     {
       "date": "2026-10-29",
@@ -428,7 +428,7 @@
       "publicPath": "2026/10/29/index.html",
       "sourceFile": "20261029_ALUX_AI智能体情报日报.html",
       "sha256": "e351a9d8719def3ad48e324eac9544fbfb3d71888bb6186d1df5f140da04c45f",
-      "publicSha256": "cb2f15b138cfd8e1385e6a6e05fb9a01485ecee2c38cc8e2e814601add982038"
+      "publicSha256": "d0b3304eaca73a7db0d8f727ad6f2a644eb1e9d4c145f7a17985e1eee16ed5b3"
     },
     {
       "date": "2026-10-28",
@@ -439,7 +439,7 @@
       "publicPath": "2026/10/28/index.html",
       "sourceFile": "20261028_ALUX_AI智能体情报日报.html",
       "sha256": "bb3abcabb1e80027fc49599a1b576e684c203c936395a65f695bde6d3b0af245",
-      "publicSha256": "2fe94387c1a89b2ca98b448842d5ad108c4eb15ed7470e79173fdaa77a97f9ff"
+      "publicSha256": "875cd5f3b420cd8e9e7377deacc6d46ccd26affb7349c7a1ec3e6998eeede426"
     },
     {
       "date": "2026-10-27",
@@ -450,7 +450,7 @@
       "publicPath": "2026/10/27/index.html",
       "sourceFile": "20261027_ALUX_AI智能体情报日报.html",
       "sha256": "ebcf481972d7da0801a8bc37b1086083830c1b39f35c721f025c69c082b95c19",
-      "publicSha256": "4d6c304295eb9f7c3e9f97da647066ed8dbe528bbc7c4f21b7fea7a171bc4772"
+      "publicSha256": "5db53ea0c6485ae4e7291cfb8074f8d3bfc70cdb84aad2e4503e18203e452ee5"
     },
     {
       "date": "2026-10-26",
@@ -461,7 +461,7 @@
       "publicPath": "2026/10/26/index.html",
       "sourceFile": "20261026_ALUX_AI智能体情报日报.html",
       "sha256": "0df13a0d19108abc8f89a18b074f987a3ea3fc9657542ceb63791c7d845fc1ed",
-      "publicSha256": "eba03faa46f86abea1778e4cf3cbd4e79e04d7472c92d91e363af56a8b84f39d"
+      "publicSha256": "ec01f2120e4e6b13d7490c0bbc8f1b021fcc4c3301d9d0d88609ad9bc00258e2"
     },
     {
       "date": "2026-10-25",
@@ -472,7 +472,7 @@
       "publicPath": "2026/10/25/index.html",
       "sourceFile": "20261025_ALUX_AI智能体情报日报.html",
       "sha256": "fff845ab358be474054ce98e21cdf0f753effafe4e6d2d110bad0b26fbff812a",
-      "publicSha256": "c2ed266fcc46b19c9fee3cdbcee97ef10fe4001a47c6fbde9270ae9e0639378f"
+      "publicSha256": "b7262f599cddaf3fb390b3a8a9ac4b0f5c0b4c361de9360b76b7fabf4af878a2"
     },
     {
       "date": "2026-10-24",
@@ -483,7 +483,7 @@
       "publicPath": "2026/10/24/index.html",
       "sourceFile": "20261024_ALUX_AI智能体情报日报.html",
       "sha256": "bdce03fe6e06bab41ce83c86b93ca8de427accb058b8b0123a7fdb8e9f901c5b",
-      "publicSha256": "952430abbbb63fe78f63108fa0a16b6e3199f07eba846357340d93becacaae98"
+      "publicSha256": "d1c9f52ee6fbdf44b40913311b4243d2a405260ab01fb717408d8fd42c28a600"
     },
     {
       "date": "2026-10-23",
@@ -494,7 +494,7 @@
       "publicPath": "2026/10/23/index.html",
       "sourceFile": "20261023_ALUX_AI智能体情报日报.html",
       "sha256": "a27ff738a5480bbb2db985d9513d21ee99c8394ef36bdc4b657c227b26a9a952",
-      "publicSha256": "16fe90a350f72f1c0cedf0615757e60741f5799b91bb02a20883d57148b594e2"
+      "publicSha256": "c3755ebfff8d682607f6a74605243cb2ee8b53825e7949214a27ba7efcd2df5b"
     },
     {
       "date": "2026-10-22",
@@ -505,7 +505,7 @@
       "publicPath": "2026/10/22/index.html",
       "sourceFile": "20261022_ALUX_AI智能体情报日报.html",
       "sha256": "e656f1e31f8c9e72d6a6b7fdc5925b6d97e8227374319168d73b844b35c552f2",
-      "publicSha256": "99ac27198a512daf375a64aee412a21f3bf59ffcc475405072bc96e5f76fed28"
+      "publicSha256": "4a47c9e4ed46bd0e7991dbecead30e3bc78e7ac0f7558821379c4045a29d6c6d"
     },
     {
       "date": "2026-10-21",
@@ -516,7 +516,7 @@
       "publicPath": "2026/10/21/index.html",
       "sourceFile": "20261021_ALUX_AI智能体情报日报.html",
       "sha256": "e1b9fca931aa1db28096ebe7f0cce000ec252111cc367163a004b10f5a47f385",
-      "publicSha256": "dbe310a93f3bf901687ff4304eb7cfc7834ad348cf08b008fad4a4345ae46ca7"
+      "publicSha256": "507a7d601a84fa0df8162c5220e1c90ba85dc3a649e3f42ab059c025b58df2cc"
     },
     {
       "date": "2026-10-20",
@@ -527,7 +527,7 @@
       "publicPath": "2026/10/20/index.html",
       "sourceFile": "20261020_ALUX_AI智能体情报日报.html",
       "sha256": "730fd32e8d43229fc73d194437c19f8ef3f33d5c1cda53e45f2b77ee849138bf",
-      "publicSha256": "ff90bf9effba1085d3843eeb1cf80bc2f13ed1d8e032456d9d3037bcf1b1efa3"
+      "publicSha256": "a383c7e0d9299b71e0752d7e7de9883bed7f2c8b309036d075500aa1fe20c7f0"
     },
     {
       "date": "2026-10-19",
@@ -538,7 +538,7 @@
       "publicPath": "2026/10/19/index.html",
       "sourceFile": "20261019_ALUX_AI智能体情报日报.html",
       "sha256": "10bbc6ccad5c6989d35e00f10b155eb48932126982970974adfee462f7617b1a",
-      "publicSha256": "1a85b6414e82e06e43b009ce7c7d4312a3368ad45ac636d4213f95573cb3d7c3"
+      "publicSha256": "2975b3afccba8f8b228bae81033c2f6fe4793cf4cbb577a13f5f0a0610e85145"
     },
     {
       "date": "2026-10-18",
@@ -549,7 +549,7 @@
       "publicPath": "2026/10/18/index.html",
       "sourceFile": "20261018_ALUX_AI智能体情报日报.html",
       "sha256": "650b1413895cc2a6a372dd50baf9e76102d2ee0d27ac0883519bb9b58ac3f89d",
-      "publicSha256": "2d89f51471f3f0c61f81a53a23b63a0f944e564a12fd5f870b9050dbf9417ede"
+      "publicSha256": "e8726adc1bfe731de7a80c2ee4360ad0180b11fc7168a8ff1c52fdde27b59d5e"
     },
     {
       "date": "2026-10-17",
@@ -560,7 +560,7 @@
       "publicPath": "2026/10/17/index.html",
       "sourceFile": "20261017_ALUX_AI智能体情报日报.html",
       "sha256": "af2c4d72c4c76b47e932532757cae786609038f7ce92784cb51aa82ec3ad84b5",
-      "publicSha256": "65c7f3be55ae6513c63f113beadef1c8005782d07fbe4321bcf3a9255c9c58ee"
+      "publicSha256": "3d629c719597e5f00e7ddfeb23a497d40f40d63e72d2906f4d6d0809bae3b25e"
     },
     {
       "date": "2026-10-16",
@@ -571,7 +571,7 @@
       "publicPath": "2026/10/16/index.html",
       "sourceFile": "20261016_ALUX_AI智能体情报日报.html",
       "sha256": "502bcbe3fcefe540ee118fefb79ecf51ede7555e6e7ed94bdf6d54f602bba505",
-      "publicSha256": "d28d34f0a1ac1c340e3007b823c66927d288f48e7e47e94d1dde6b89c613cbe0"
+      "publicSha256": "2e4157c9ff2d35394bf08c581a1a026169e4a2922d180914ae2549b26fdefd31"
     },
     {
       "date": "2026-10-15",
@@ -582,7 +582,7 @@
       "publicPath": "2026/10/15/index.html",
       "sourceFile": "20261015_ALUX_AI智能体情报日报.html",
       "sha256": "804169755e379f2d090eb0f5e570b62a00b519deb10ba14fbeddb642c9f33f9c",
-      "publicSha256": "49c3342e798980d6781f93ca2f3d173ae1842be89af2f46fd80158d731fe8f7b"
+      "publicSha256": "30bfea96077fface60bd5ebcd12fcfdf1b20721b06ce913f1faddc6e8279cfc3"
     },
     {
       "date": "2026-10-14",
@@ -593,7 +593,7 @@
       "publicPath": "2026/10/14/index.html",
       "sourceFile": "20261014_ALUX_AI智能体情报日报.html",
       "sha256": "4ac5090b1d35a22fab0bf633ff479d1ea513794e49fcb692891407b7ea083a9c",
-      "publicSha256": "dff6578e4ff29fb8d46047cab224423237f30e4b690e7ef6e5ec832c3f6a74e0"
+      "publicSha256": "b85c6acd32e0ed8531e8114a7eac21da562308cfd0bb927b62480c09e745ed1a"
     },
     {
       "date": "2026-10-13",
@@ -604,7 +604,7 @@
       "publicPath": "2026/10/13/index.html",
       "sourceFile": "20261013_ALUX_AI智能体情报日报.html",
       "sha256": "5dfc8205f917ff93cd148c1dc3bb0308a7cd44b022b82ddf952c1d3fb59aea3d",
-      "publicSha256": "c4ad9d9dc32c904570ad84d5304df91f1802a17ee897a4b459ae56257b03cbf1"
+      "publicSha256": "a1d968708dacfd252ec148e19b9e869bc0486820e24dfaeeafcfd914c67bba76"
     },
     {
       "date": "2026-10-12",
@@ -615,7 +615,7 @@
       "publicPath": "2026/10/12/index.html",
       "sourceFile": "20261012_ALUX_AI智能体情报日报.html",
       "sha256": "c07352d5454486a468514337796b64a22ed53966507873b396e00c10c348a42c",
-      "publicSha256": "d6e95cd8a59b2a51cefee24f04473235af8a3b4f4e754c5cc6dafd1f0b97edb4"
+      "publicSha256": "a7e8046fb601c438b7f9da6b895630d589efa7ba767085d3feda31505204ffcd"
     },
     {
       "date": "2026-10-11",
@@ -626,7 +626,7 @@
       "publicPath": "2026/10/11/index.html",
       "sourceFile": "20261011_ALUX_AI智能体情报日报.html",
       "sha256": "5e8921ae80eda5b82bf90804e8c3a990fad6404459fac4f6d7b0adba2fd79d2c",
-      "publicSha256": "78bf5cb255a9d08679701abf4fd952be69a43e93efb5ecf9506bef3516b04ee2"
+      "publicSha256": "24eec54d9fe5f8d8cf525374dc13fc665e83e8451c6194bcf38aa840ec517fbe"
     },
     {
       "date": "2026-10-10",
@@ -637,7 +637,7 @@
       "publicPath": "2026/10/10/index.html",
       "sourceFile": "20261010_ALUX_AI智能体情报日报.html",
       "sha256": "ae48ec7bca37672b86135afe6612a3ac07304fd54b5e7a55af2a478abe4eae29",
-      "publicSha256": "5609a6971f1ead665f2c54254cc0f26657e38460e6ce7a576fe3da050cec918b"
+      "publicSha256": "25d9f0c914ff7b1c738208621a7851508ef02477e357f24f19f7617de396323b"
     },
     {
       "date": "2026-10-09",
@@ -648,7 +648,7 @@
       "publicPath": "2026/10/09/index.html",
       "sourceFile": "20261009_ALUX_AI智能体情报日报.html",
       "sha256": "f99f2be8dc46f08a40acd0bbff5bef33161a790c8aff7fbe27e3dba8e70f341b",
-      "publicSha256": "afc35c9a9e37799dd9a803b5be20f50b6c85d5f8d76864b1738abda93fbec8f0"
+      "publicSha256": "a4d9eac6b0417fecc107ccdc2e5c9b49b8656e5f83182d2e8c3a63d85b59633d"
     },
     {
       "date": "2026-10-08",
@@ -659,7 +659,7 @@
       "publicPath": "2026/10/08/index.html",
       "sourceFile": "20261008_ALUX_AI智能体情报日报.html",
       "sha256": "96d9cb6b8fb9ea3a09b8374bec4aa272f20df53b9706690cddb76c14c82d90a3",
-      "publicSha256": "008dfdeeba5046317e1b2cfe925e0d6ea88c79e6cdf273c429e5dccdfe6d466b"
+      "publicSha256": "137139c4581df8f094e9ef59fff598ad4f65718d0d6d6b21cacfc2d14cd46824"
     },
     {
       "date": "2026-10-07",
@@ -670,7 +670,7 @@
       "publicPath": "2026/10/07/index.html",
       "sourceFile": "20261007_ALUX_AI智能体情报日报.html",
       "sha256": "052cc8241b851dfa738f7e6cb4a78fa161da826e585fc5171f0ee5b3bf61fbd6",
-      "publicSha256": "3cf17437aa2609b733d4172f024bb83b510dbe81e40d8247de7f28d7b0aa7a1c"
+      "publicSha256": "3e49f4e722f424d8c6fc91333a81049874674b1a5ec35ecf5594b7f60717dac9"
     },
     {
       "date": "2026-10-06",
@@ -681,7 +681,7 @@
       "publicPath": "2026/10/06/index.html",
       "sourceFile": "20261006_ALUX_AI智能体情报日报.html",
       "sha256": "292b375c42273e034c2116040d0bb8f44209f58c1fbcfa9a650316e7bbadb28b",
-      "publicSha256": "aacfde466fe4ca2e6b582924a13e333f0ce0113652cafea9a713c9f4fbdb81bd"
+      "publicSha256": "b7e4317fbd0c0a9a685af9522f37bf0f7dfe68cadd5e9a30c3d4e8fe44d715de"
     },
     {
       "date": "2026-10-05",
@@ -692,7 +692,7 @@
       "publicPath": "2026/10/05/index.html",
       "sourceFile": "20261005_ALUX_AI智能体情报日报.html",
       "sha256": "c73599985fca338df1886c24f049c5694fd96ec5afc468428e55f3fe74ea0f29",
-      "publicSha256": "75ca0dfb599a8450a0eaaf06f387871b46336a5368be7954454550ff6c375258"
+      "publicSha256": "b55bc495f564164bce0c72a7d7d678eec05e40013e967fda8a2dc40dafc123bf"
     },
     {
       "date": "2026-10-04",
@@ -703,7 +703,7 @@
       "publicPath": "2026/10/04/index.html",
       "sourceFile": "20261004_ALUX_AI智能体情报日报.html",
       "sha256": "d44813a0636e7dc3c979278f8e76c5638d4c1a308e4350e4de6cb526f45ded8e",
-      "publicSha256": "fc7cf689c5451d2497bdbbb8a2c463dcc4bdc4f76d01148baac5b673d15875f8"
+      "publicSha256": "7ac081ae986b42470fd6b597540f062b1463628a1deaf0dec2af766ffdf2e6cc"
     },
     {
       "date": "2026-09-29",
@@ -714,7 +714,7 @@
       "publicPath": "2026/09/29/index.html",
       "sourceFile": "20260929_ALUX_AI智能体情报日报.html",
       "sha256": "2fdf20ebf5b62c7ada3afc9a8d6d1eec76427c7aaf0228be732064464eeb3ba9",
-      "publicSha256": "ec9a2aff500e82ee97fc56ff79cdf126087cc95a835ed0c8abae41c02e6c4b9f"
+      "publicSha256": "54b75a3bedd498554f9a8a68c36a57df1662bb17cc84c3aee51e2db92bf5fe88"
     },
     {
       "date": "2026-09-28",
@@ -725,7 +725,7 @@
       "publicPath": "2026/09/28/index.html",
       "sourceFile": "20260928_ALUX_AI智能体情报日报.html",
       "sha256": "f4a2932a966ccda64b1b0f1f99172dcb924109707cf48468fbe832be9e0ba7bb",
-      "publicSha256": "89d993d1fd835cfefeb0bb381f9bdec3298ad94c6b3961c663d3177120f197c2"
+      "publicSha256": "87f8511b0de31c2792ab839524514fceb0f66675c57e6873e2ac58a0cbed16e1"
     },
     {
       "date": "2026-09-27",
@@ -736,7 +736,7 @@
       "publicPath": "2026/09/27/index.html",
       "sourceFile": "20260927_ALUX_AI智能体情报日报.html",
       "sha256": "83ad2f7fd67b7da85290b24878249a18ed9e9ebbabb69a66d7ff3b232ddabbf2",
-      "publicSha256": "252f278573ce65c6baaa515ca7cebcca8279447d6d48c790423b69b730841a32"
+      "publicSha256": "2957a74647d255a0b3c054e0a22c10c4d24014f8a2ab7b308f299e98830ecd93"
     },
     {
       "date": "2026-09-26",
@@ -747,7 +747,7 @@
       "publicPath": "2026/09/26/index.html",
       "sourceFile": "20260926_ALUX_AI智能体情报日报.html",
       "sha256": "45a1877afa9de4b849ff4d16faf4c1c9f456c4bdba1b865a6c3de609cb5cc41a",
-      "publicSha256": "81704ba2e9ac1a6cb5be2e1c5c29c915523e11a53e8c4801b8dc25ef1b9acb97"
+      "publicSha256": "5d30d0732d9e42424fa709e80cef02ba347969c61dcfe5124ca49b1c3acb9664"
     },
     {
       "date": "2026-09-25",
@@ -758,7 +758,7 @@
       "publicPath": "2026/09/25/index.html",
       "sourceFile": "20260925_ALUX_AI智能体情报日报.html",
       "sha256": "b9ac8ac5e659f1851b52dcd639e43cbc0c3fcdcf177da0072afb9deda21de868",
-      "publicSha256": "8c78feafc7bceb8baa784e9d5eabe7fc744c3cb0cf99fb431be0f84db7f55336"
+      "publicSha256": "c1d6a7e3654959ceaa1b7fddd9230f4c28139c31a972cf397b3b62cf4d3129e4"
     },
     {
       "date": "2026-09-24",
@@ -769,7 +769,7 @@
       "publicPath": "2026/09/24/index.html",
       "sourceFile": "20260924_ALUX_AI智能体情报日报.html",
       "sha256": "dede113e99d486498d4fd5cbef0f2be7de1a8fd7f302694fcadcf7a97a59bdf9",
-      "publicSha256": "ea6538ece7d04ff8d039e0d7a06de8ad1691bf122b2f70f90d873606d391af97"
+      "publicSha256": "477049aea10c35ab16480ce7c9492c2e7af3ddaee8de21915989cf73f6598f62"
     },
     {
       "date": "2026-09-23",
@@ -780,7 +780,7 @@
       "publicPath": "2026/09/23/index.html",
       "sourceFile": "20260923_ALUX_AI智能体情报日报.html",
       "sha256": "19d1315c29157e91f10177d881f38c211ca58e432ea07ea5eb9b5815bc6b24b4",
-      "publicSha256": "400995ade2b7373d92e45fb2aad2277544505562c94233113b2c0e99eee08f29"
+      "publicSha256": "d211933815d38cc967cbaf1eed6d9275ca6dce292de2678b9115486610c3ede5"
     },
     {
       "date": "2026-09-21",
@@ -791,7 +791,7 @@
       "publicPath": "2026/09/21/index.html",
       "sourceFile": "20260921_ALUX_AI智能体情报日报.html",
       "sha256": "81e4c062906c732c7e0c53ddd8902d543596a181992dae67b1a2b673aee9895f",
-      "publicSha256": "963f2c5422e791607ea3c6bbc6f7ea621e05f0f57fb72df0c20da87989b644f6"
+      "publicSha256": "2059b904798620e2562541709874c8abf6ee6b801a4f32e5f02f5a804adef643"
     },
     {
       "date": "2026-09-20",
@@ -802,7 +802,7 @@
       "publicPath": "2026/09/20/index.html",
       "sourceFile": "20260920_ALUX_AI智能体情报日报.html",
       "sha256": "aa45e281ca332196658db37dc600fac1791e748de667b367378166d1b717c07c",
-      "publicSha256": "4cc04d5bf8770524942097777f4208bf51b79afdf782ab19681480bfef8bc861"
+      "publicSha256": "5b1b87723fb14eabe6a593c1a3e4f842626f04d06a45e7149d2e0e11aeb3539d"
     },
     {
       "date": "2026-09-14",
@@ -813,7 +813,7 @@
       "publicPath": "2026/09/14/index.html",
       "sourceFile": "20260914_ALUX_AI智能体情报日报.html",
       "sha256": "71b1cefeda3ca3f0bf683927bd00a970b335546b5b30fe3308f0e051de697b73",
-      "publicSha256": "8f0133f459b4bd2d5cd288361e9bc37d82f64dc42e755ce421089bb6c008acaa"
+      "publicSha256": "93c776051dc24bbce84a183071d0d023973fd8c59f649efc31e76eb166867f15"
     },
     {
       "date": "2026-09-13",
@@ -824,7 +824,7 @@
       "publicPath": "2026/09/13/index.html",
       "sourceFile": "20260913_ALUX_AI智能体情报日报.html",
       "sha256": "78cf698ba45d14d33597f7e557495b6a2cded534bd2d7cc9ac98d307e0149499",
-      "publicSha256": "fad4392ec0ad0c0d4377b05ae1e1e8e40e7fd9e80508e01ef6c3b9b59eceda84"
+      "publicSha256": "7af925c49e5148eaa836d5f83065258def79fd9437c5972acc689fbdc080bc05"
     },
     {
       "date": "2026-09-12",
@@ -835,7 +835,7 @@
       "publicPath": "2026/09/12/index.html",
       "sourceFile": "20260912_ALUX_AI智能体情报日报.html",
       "sha256": "6e8b362b5e2070a82402d8464b33a0d0e604bee18d285a2e3e823caf33549e92",
-      "publicSha256": "8cde41dee2838eaad63c37cdeb2b97e737df221414a92f6791ba4b41275a963f"
+      "publicSha256": "56989d32ad53c5482e6fe4682ee96b8b0ffe73da876b75a98cab41ce3f3e8068"
     },
     {
       "date": "2026-09-11",
@@ -846,7 +846,7 @@
       "publicPath": "2026/09/11/index.html",
       "sourceFile": "20260911_ALUX_AI智能体情报日报.html",
       "sha256": "8c8e624fade2d732d626f21d65c12d69cdf14c33a5b88d35addb99ce08edb704",
-      "publicSha256": "9855f72ed2bc8f52ddd94426c682f91b54c4c873ec9e3e035010122bb2991017"
+      "publicSha256": "26691f76a77efbd91b66c7ea630d5d148972038ad923153b68d04f591623b3e3"
     },
     {
       "date": "2026-09-10",
@@ -857,7 +857,7 @@
       "publicPath": "2026/09/10/index.html",
       "sourceFile": "20260910_ALUX_AI智能体情报日报.html",
       "sha256": "1295724db635e11e627451b67a3f774520858f7fdcae1ab0d20c7926f2cd2021",
-      "publicSha256": "11b4397bc53cb18f0de1a0722fc0984d4bd254fe54e76615cabb6d838e873eeb"
+      "publicSha256": "69fb77bd8be031bc32af291ae001e9f0be94527ce85d0da379520ca09a048767"
     },
     {
       "date": "2026-09-09",
@@ -868,7 +868,7 @@
       "publicPath": "2026/09/09/index.html",
       "sourceFile": "20260909_ALUX_AI智能体情报日报.html",
       "sha256": "67b53d66da839490f8860fe5c53815c14f2a151ab838a6e6e926e99ef30b17ca",
-      "publicSha256": "27d70e0802c0fcc9b92cb1e21ae251fa5ca92d670cf775abaf9c7a9686d8e241"
+      "publicSha256": "12f87aea4b7bec7c2a1b476d424d54965d4ffbebf7116d794a4447d366f21bd5"
     },
     {
       "date": "2026-09-08",
@@ -879,7 +879,7 @@
       "publicPath": "2026/09/08/index.html",
       "sourceFile": "20260908_ALUX_AI智能体情报日报.html",
       "sha256": "574ac58b7a1e4674ce2706eadf17d57020cba3468ed597f029503d7ccaf31cb1",
-      "publicSha256": "125753f78f2de8166601eb901b433cf728cb3009925af991f287168c4756000b"
+      "publicSha256": "32ab35d7b3339d6070584d0041c2a1b8541f004af9ebf5e9d47d70e328c39981"
     },
     {
       "date": "2026-09-07",
@@ -890,7 +890,7 @@
       "publicPath": "2026/09/07/index.html",
       "sourceFile": "20260907_ALUX_AI智能体情报日报.html",
       "sha256": "32b25936cbcffb4f49b103d8c0a67630a3d4abc47a513ca8090f17e7258b7923",
-      "publicSha256": "ebf45d1bf40e0f5a609cc0208995d2da239db4cfaa5b10ff17e1ee46a539a949"
+      "publicSha256": "bbbaee407fb9c0c88b66e45813b9fdcd5e2c2c39ed29f4b97b7869145edabd95"
     },
     {
       "date": "2026-09-06",
@@ -901,7 +901,7 @@
       "publicPath": "2026/09/06/index.html",
       "sourceFile": "20260906_ALUX_AI智能体情报日报.html",
       "sha256": "09e301aa7f12d6632739e5ed6c89f4fffb635cafd6941e8522f1e3c60b22d493",
-      "publicSha256": "0ca0c46415865ad2bb29522321777b180c8941ae4e33e188ccd300d676a8e3c6"
+      "publicSha256": "f0d327426fb861afb2e63fa61295469307a9c5211d4612dc69cb4586b2ee3605"
     },
     {
       "date": "2026-09-05",
@@ -912,7 +912,7 @@
       "publicPath": "2026/09/05/index.html",
       "sourceFile": "20260905_ALUX_AI智能体情报日报.html",
       "sha256": "f6a2dcad9a6967ba377fc249bb7f631fb11949d401003ff833b44a618b74dc97",
-      "publicSha256": "bc318485cefdf798e411e60ff64c9e916720c070126091392fd851f1ae6e5e19"
+      "publicSha256": "0b805056eacb1fcd671b65c4f58a81f47d06acd2e78db6e3178a62f7b1e1c818"
     },
     {
       "date": "2026-09-04",
@@ -923,7 +923,7 @@
       "publicPath": "2026/09/04/index.html",
       "sourceFile": "20260904_ALUX_AI智能体情报日报.html",
       "sha256": "8a9ab1aac13dce7cbfc5aa8d1d2d15ef7b5cf827a1ec6d29eb0f606d1ab10738",
-      "publicSha256": "5311b3b67e31d39fc4f914d6f8d3d19f2192a947f87d3bd9caad597716479084"
+      "publicSha256": "9db58c2ce3a0aeaecef97e17773110b0d49ea423daccc3e61f2d9c6797083d5f"
     },
     {
       "date": "2026-09-03",
@@ -934,7 +934,7 @@
       "publicPath": "2026/09/03/index.html",
       "sourceFile": "20260903_ALUX_AI智能体情报日报.html",
       "sha256": "c64607d5998db01550fa1e9c10bc8b01b03c02992a166fa5fe0f1d28d6d6109b",
-      "publicSha256": "b0b30583e8c0aee887c207534e6429b063552764f04ce1a0c9c55ca8865e2edd"
+      "publicSha256": "db101363353237af6211ebdf1567c2a0d2d1654f51cdda20efa55d692ee2d559"
     },
     {
       "date": "2026-09-02",
@@ -945,7 +945,7 @@
       "publicPath": "2026/09/02/index.html",
       "sourceFile": "20260902_ALUX_AI智能体情报日报.html",
       "sha256": "fbde580c6d18595217ab046b1f8bf2f2102008aae408c3184aa3144aeaf80021",
-      "publicSha256": "185bbc0f9a70af867acad8e2a50e288f2087d6fe98b23fb8681ff5fe23f8da5c"
+      "publicSha256": "6df45334a59f48ed7b4c1d62b88853ff14130b16a7792b8be8bee02ba9165357"
     },
     {
       "date": "2026-09-01",
@@ -956,7 +956,7 @@
       "publicPath": "2026/09/01/index.html",
       "sourceFile": "20260901_ALUX_AI智能体情报日报.html",
       "sha256": "fdaf6b80c8493467beed6e86319ca412f382c156f32d9377eceb0ecdc0d6ecf6",
-      "publicSha256": "f80be38b83286025892fc06c82817284999ed7ca6b241c3a1a98ed0393cf0496"
+      "publicSha256": "69d09a64b38116c635e19a6f8899d0b98aa83328b0ba402b28c8c70b5e529c9e"
     },
     {
       "date": "2026-08-31",
@@ -967,7 +967,7 @@
       "publicPath": "2026/08/31/index.html",
       "sourceFile": "20260831_ALUX_AI智能体情报日报.html",
       "sha256": "1458f4d33b1a9da86255dfd29b1ab2b2ac1bdbd8335ebcb5452a5402e5b9cfc9",
-      "publicSha256": "e9ec90eb9e48e5f0d10b381f5c53a4eabae697447fc4509d01e590da478ec90d"
+      "publicSha256": "29f88e509721ffe7daabd35e40c4cd99ab8413006cb63d87d6402c83546054c3"
     },
     {
       "date": "2026-08-30",
@@ -978,7 +978,7 @@
       "publicPath": "2026/08/30/index.html",
       "sourceFile": "20260830_ALUX_AI智能体情报日报.html",
       "sha256": "8375274caa907f0a3583251e3e0977e99bca0bda3b066bf24d7fae68fdbf107d",
-      "publicSha256": "cc00c5cd776e515add0d26031cd8cd884000f3762f4741b00af219dda306b5e5"
+      "publicSha256": "7b644bd30f86fe02d9a2b15e3b40de833e5427a3d36289464e5c04acd04f6ed6"
     },
     {
       "date": "2026-08-29",
@@ -989,7 +989,7 @@
       "publicPath": "2026/08/29/index.html",
       "sourceFile": "20260829_ALUX_AI智能体情报日报.html",
       "sha256": "765957902fbe1b281e3c18f55135ef769db262b5a737d1c02dac4ce8d7f892cb",
-      "publicSha256": "19dee831de63b5b2a0ceb5f3aa7488cfcf0d306d487832d4ca674e76ecc30697"
+      "publicSha256": "35581f8c626c24bf97a502b99e7f6989144c8fca0727e86f7d3ff9d3f3b7e7cb"
     },
     {
       "date": "2026-08-28",
@@ -1000,7 +1000,7 @@
       "publicPath": "2026/08/28/index.html",
       "sourceFile": "20260828_ALUX_AI智能体情报日报.html",
       "sha256": "6d7f40d5ea65911cd240239ee2f734aea6987744f6dcd674fcab3edc7da93180",
-      "publicSha256": "3aeeb72c5e2776d62a40471f01e5f360e4d8b69f42052eb38efd61ea91dd7841"
+      "publicSha256": "393775b2eaf35a10a83d8847b2ee127dbb79402659dc5583934c3e8993244375"
     },
     {
       "date": "2026-08-27",
@@ -1011,7 +1011,7 @@
       "publicPath": "2026/08/27/index.html",
       "sourceFile": "20260827_ALUX_AI智能体情报日报.html",
       "sha256": "054f7495e9bbd5f3d8a9bb533c10f0d893ab130805a7a61331a9f133747cdd0b",
-      "publicSha256": "3e605c381ad85c98844eba9083d8421313a90186045a66fcd91ddacbcdf71449"
+      "publicSha256": "d43d63365bbeb0ebb581f3b1d04f29e8360e72b959cdb49beccc01700bce09a1"
     },
     {
       "date": "2026-08-26",
@@ -1022,7 +1022,7 @@
       "publicPath": "2026/08/26/index.html",
       "sourceFile": "20260826_ALUX_AI智能体情报日报.html",
       "sha256": "cf46931779249d4fe60b1b67608be2664c569baeb0911910e819c22b6f3e822a",
-      "publicSha256": "55254eed9396a5d6731144c36d70e31e1ea97edb3d8a98b7caaca26683c5fc7b"
+      "publicSha256": "24555c5d465c4f5705468f4950a034f02e2805cf77fc971f6ee93d520595f256"
     },
     {
       "date": "2026-08-25",
@@ -1033,7 +1033,7 @@
       "publicPath": "2026/08/25/index.html",
       "sourceFile": "20260825_ALUX_AI智能体情报日报.html",
       "sha256": "9439be60115b81e3beb5fdd3edd2db7fee05e7ebe2c73b4a3f99a49cd68dd18d",
-      "publicSha256": "c4e8fa8e1b5609034b93464f6b232371309bdb98fc4a21f7a33e6e892c2b16ac"
+      "publicSha256": "fdcf8ea00b7cc484796554f138ab512a6a4ca6c98fa603caafdad434878201fa"
     },
     {
       "date": "2026-08-24",
@@ -1044,7 +1044,7 @@
       "publicPath": "2026/08/24/index.html",
       "sourceFile": "20260824_ALUX_AI智能体情报日报.html",
       "sha256": "261fcddf3848df352fce8853fe0006ceb95ac4b01b76e39c56cbe1d7ebd07489",
-      "publicSha256": "16ffc1e69228ef903d69f497b60f0292944160814847b3dc9e3573be5bcb7433"
+      "publicSha256": "dee83222328c8e12915f5d30ecdebe087088a4b5638e47ac552b367116be2a99"
     },
     {
       "date": "2026-08-23",
@@ -1055,7 +1055,7 @@
       "publicPath": "2026/08/23/index.html",
       "sourceFile": "20260823_ALUX_AI智能体情报日报.html",
       "sha256": "abe10c8773416ddb8c7679ae8b1d67a21f37405bfb5002751120350abdcd4a4a",
-      "publicSha256": "46ba4b8772f035b97ac9d419ffe7bf6037659bccd77f4c850460b3d34fe38139"
+      "publicSha256": "397ff428e1da71c698ccbea8368b1713e0bbfcb6e5df6e094d25cf32bc769b0a"
     },
     {
       "date": "2026-08-22",
@@ -1066,7 +1066,7 @@
       "publicPath": "2026/08/22/index.html",
       "sourceFile": "20260822_ALUX_AI智能体情报日报.html",
       "sha256": "42bf7ffb12f4683a375302d76f810b6677b9a641338323f49ac56f273009a6a9",
-      "publicSha256": "50bf9b887455f7f32d4e5d34848a2ff5c851a7ce320faa2d21aadd8c9b7ad085"
+      "publicSha256": "ac73e3920b4a546e2150a43ff602527a701c3206ee09b513e78fd95cd018b9ee"
     },
     {
       "date": "2026-08-21",
@@ -1077,7 +1077,7 @@
       "publicPath": "2026/08/21/index.html",
       "sourceFile": "20260821_ALUX_AI智能体情报日报.html",
       "sha256": "06f9be2bb1be82a68a59bc6dd967cb6033d11d37b2b2704bb75669228389e06e",
-      "publicSha256": "04f22358117a18123f4d9f138fbe8ecec7b20297dec05e008f5ea0993039e853"
+      "publicSha256": "f1fc36d6f11440336daceb6ba7ab69c32e10b05966fde9166de0f77035bcf795"
     },
     {
       "date": "2026-08-20",
@@ -1088,7 +1088,7 @@
       "publicPath": "2026/08/20/index.html",
       "sourceFile": "20260820_ALUX_AI智能体情报日报.html",
       "sha256": "3d3517cb409308bd6627ec0c3729889937cf1c926907d792a6c44a2c7bc71f48",
-      "publicSha256": "d385818a69001916a0ad6853cd98eec8c1a6cf07ae8db2068c10c3c71ca28245"
+      "publicSha256": "36b715158bd191c4fbcdb637b99a696760d497c8e677ef3cedbc0a38f22bd15f"
     },
     {
       "date": "2026-08-18",
@@ -1099,7 +1099,7 @@
       "publicPath": "2026/08/18/index.html",
       "sourceFile": "20260818_ALUX_AI智能体情报日报.html",
       "sha256": "64e9e5b88ea308a3d1f34965b6d13e179f60ff10c8515c18be231eb3f06ffca3",
-      "publicSha256": "c8b15072a8f7018866f3bb4b8e82c942b178329af62a04b2f76c35145daf668d"
+      "publicSha256": "e15cd1638d36f7ab0c9fc8b4e2b72e7a72097330e83192310296d1de2f2e53c5"
     },
     {
       "date": "2026-08-17",
@@ -1110,7 +1110,7 @@
       "publicPath": "2026/08/17/index.html",
       "sourceFile": "20260817_ALUX_AI智能体情报日报.html",
       "sha256": "b5ad7823496ba83af3be9db4fa0c14a76a2e38fc0c566838c3f2f5bf7bfa6965",
-      "publicSha256": "0e4a255fc065ee6999ad11f8a8e7164cbd290740e0eaa1060d86ff6ee8efc827"
+      "publicSha256": "16c7d3c6f376a1b66d6b9823d9eb8634d2251afe3689487c4be057eb8d4f5e38"
     },
     {
       "date": "2026-08-16",
@@ -1121,7 +1121,7 @@
       "publicPath": "2026/08/16/index.html",
       "sourceFile": "20260816_ALUX_AI智能体情报日报.html",
       "sha256": "a85e228366a6682f1f937185ea8c3de2e9cc3b9b7b86e75221133b30f009ce34",
-      "publicSha256": "ea5e385cceded2d93739c48a401bbc4644155c1d2e52398daf9364efcf5f03d3"
+      "publicSha256": "51f17a56f7cec098c99412ee7257872c05bec7fd344414eaf601d00515be8519"
     },
     {
       "date": "2026-08-15",
@@ -1132,7 +1132,7 @@
       "publicPath": "2026/08/15/index.html",
       "sourceFile": "20260815_ALUX_AI智能体情报日报.html",
       "sha256": "2147d88b723d0c4023590336b7d4f72f593498af506776b831e7db726e7582fd",
-      "publicSha256": "3601b88936948674240fd740fe70f239c7c111ae8af52e29741f521256d5f521"
+      "publicSha256": "46b8647839483f897c496ecf7dc971853cd50bc4dc371741dee550772a6dced5"
     },
     {
       "date": "2026-08-14",
@@ -1143,7 +1143,7 @@
       "publicPath": "2026/08/14/index.html",
       "sourceFile": "20260814_ALUX_AI智能体情报日报.html",
       "sha256": "235a2e9ea68b3131d4a0806f9d3a35104a2852e88417ff3b9b837cb445e8a824",
-      "publicSha256": "f85fc7c1c4178944b8096d3160b7ac14bba1cd859d03f963c7b3375569051ff0"
+      "publicSha256": "19c7e3aadbc81abcacafd176f7557067a86bbe0d3a359a50d34805b20a1a1a98"
     },
     {
       "date": "2026-08-13",
@@ -1154,7 +1154,7 @@
       "publicPath": "2026/08/13/index.html",
       "sourceFile": "20260813_ALUX_AI智能体情报日报.html",
       "sha256": "95aa05ec729f754dc0c49174cc05678d677e509191d462970e8de6433bbeda8f",
-      "publicSha256": "58fa3ec2f08d808d05065907226297fe03976f9cda50e6c5c599ebb73388ee6c"
+      "publicSha256": "7243a315ced349a3550b1e5160726cd73ccf7efd6892df0ea93f02b088960552"
     },
     {
       "date": "2026-08-12",
@@ -1165,7 +1165,7 @@
       "publicPath": "2026/08/12/index.html",
       "sourceFile": "20260812_ALUX_AI智能体情报日报.html",
       "sha256": "f91c4400d14f35c4a1ff9f5374810436f030f8333978954517eb229c6a7dd428",
-      "publicSha256": "d26789194e0d2400683d3c99d059070efe72a5504446991470f4c44efbd612fc"
+      "publicSha256": "fec9e897824d65bb982be34b1ba2eb5f565f16abc831074b936889cd0ed17398"
     },
     {
       "date": "2026-08-11",
@@ -1176,7 +1176,7 @@
       "publicPath": "2026/08/11/index.html",
       "sourceFile": "20260811_ALUX_AI智能体情报日报.html",
       "sha256": "68c730900ef8086dcc5ae10c584fa915d262c02097e6a93ef1c0055cc0f42a8b",
-      "publicSha256": "b8221b29e0211eca626bca5522d4ae1876ca40a5771723e4d17ac330a0101cf6"
+      "publicSha256": "ac298b419a6cbb17c551608ba9d84bb1b9ec9a5bfc4b5efab672c3cc9b3fd189"
     },
     {
       "date": "2026-08-10",
@@ -1187,7 +1187,7 @@
       "publicPath": "2026/08/10/index.html",
       "sourceFile": "20260810_ALUX_AI智能体情报日报.html",
       "sha256": "fd5e098a2406089a68db628aa74cd9f73a050c7fa816ddfd5e4767b74f59d269",
-      "publicSha256": "f3828145e703c01736993e8505890c5e334df9ef6eee0dd8a3b3bb02d46d98dc"
+      "publicSha256": "9032965b4cfdb70fbe154ac1aef7420e54c27c66df809b65bf9eb3e0948142be"
     },
     {
       "date": "2026-08-09",
@@ -1198,7 +1198,7 @@
       "publicPath": "2026/08/09/index.html",
       "sourceFile": "20260809_ALUX_AI智能体情报日报.html",
       "sha256": "e6be83cb1c90aaedd7c4d1de458dbbbcbf8e86ccb88eb10033d6c655d73da20c",
-      "publicSha256": "d9e9554111d914fa7bbda6acbd8d57559f2245884df41cc702c59e5720da5965"
+      "publicSha256": "848b0716a1d44fbf22c9aa6e5448b67412ec1b714b0c3ded604c1c798a275dc0"
     },
     {
       "date": "2026-08-08",
@@ -1209,7 +1209,7 @@
       "publicPath": "2026/08/08/index.html",
       "sourceFile": "20260808_ALUX_AI智能体情报日报.html",
       "sha256": "c52b7de5ccb3c94501d442a694c47404fdfa6c8eca009e30216d6232e5631c93",
-      "publicSha256": "103abe0e07005d68041e1fe96f5645f92182354ca04fd5946135d0c3afcac0dd"
+      "publicSha256": "d483b36a18a233966998f0c75e27de1c37e6afacbd4edac308294075967d0f17"
     },
     {
       "date": "2026-08-01",
@@ -1220,7 +1220,7 @@
       "publicPath": "2026/08/01/index.html",
       "sourceFile": "20260801_ALUX_AI智能体情报日报.html",
       "sha256": "cbf41c8f8e9cfff8e73e51a94ff479dfa680c111d0e462394cadcee2629c5ce3",
-      "publicSha256": "075f900939bb5aa0178340452782b5e72977a427de5d868d1d462544bb7b4924"
+      "publicSha256": "136cc811c70801c3a068df256ff9878b721962d01bedb9e1c27eefd2257e27d8"
     },
     {
       "date": "2026-07-31",
@@ -1231,7 +1231,7 @@
       "publicPath": "2026/07/31/index.html",
       "sourceFile": "20260731_ALUX_AI智能体情报日报.html",
       "sha256": "5ee97d908fd60bd951092f111a778dd8eb5818e759f7e23e5ae972e3494fb1c0",
-      "publicSha256": "cecb5053bee28863514c8fe41e7661b4ac0fe5c3e93e055e3de785ad9fe39ffd"
+      "publicSha256": "28927b40d655d050411249b28fd69326aee1340d5da42781eebbb838b362f7fc"
     },
     {
       "date": "2026-07-30",
@@ -1242,7 +1242,7 @@
       "publicPath": "2026/07/30/index.html",
       "sourceFile": "20260730_ALUX_AI智能体情报日报.html",
       "sha256": "5abd7a7483e98530573368e1d2b76475c854b6830787e522408a89835e39aa3f",
-      "publicSha256": "e113d43263437a5ef0f4d84e1b9935881e262a5a58aada004739222034cf0953"
+      "publicSha256": "b042220c1123a8d6c1cbcc257123438685b34659be66fe6fb297c480c30f6f2b"
     },
     {
       "date": "2026-07-29",
@@ -1253,7 +1253,7 @@
       "publicPath": "2026/07/29/index.html",
       "sourceFile": "20260729_ALUX_AI智能体情报日报.html",
       "sha256": "10bf6254d958a9e5eab6ee830b4a51b193cd82cdaec432ad054ccc580e723e93",
-      "publicSha256": "643be4461275c7dfc131825f64ce9033a22b7afa169f65b83cf7f8912a9f7a86"
+      "publicSha256": "69856eba25fcb6b726124afa32217c6dfa9ef2e1fe2d272747234c553b486872"
     },
     {
       "date": "2026-07-28",
@@ -1264,7 +1264,7 @@
       "publicPath": "2026/07/28/index.html",
       "sourceFile": "20260728_ALUX_AI智能体情报日报.html",
       "sha256": "f34ea1ebb658ca3b14f5cc4f9b33ee2b113feac008071080f69cdca5e5fabac3",
-      "publicSha256": "3722cba2f6951770cf8141811e0a66af521cd99778975e6083edbda46c2040bb"
+      "publicSha256": "1c9f5b8124f1f3d8a861e08a40e71c02666c3c90508979505e4f91437aa40029"
     },
     {
       "date": "2026-07-27",
@@ -1275,7 +1275,7 @@
       "publicPath": "2026/07/27/index.html",
       "sourceFile": "20260727_ALUX_AI智能体情报日报.html",
       "sha256": "00160112d6f5c4e69f9e637ad8cf20d3c0b89dded350bf83c83691706d9a39ca",
-      "publicSha256": "887b45d1b5ed8880347b87f5bb7f5c356cfe403b77b0bbbefd534d1f9d807eba"
+      "publicSha256": "c7f1146eb498d0f38fabc7c049b14af766ca2e38c70baf8fd62618c1907baa0b"
     },
     {
       "date": "2026-07-26",
@@ -1286,7 +1286,7 @@
       "publicPath": "2026/07/26/index.html",
       "sourceFile": "20260726_ALUX_AI智能体情报日报.html",
       "sha256": "d7cb136ec59352067d81e48a40d81f338299007186a01ff78771fd6f1e13d74a",
-      "publicSha256": "af0ac5ef23bf1dabd9333fc95e0ae36710ef4d367c6e1671585f8bc7d5988958"
+      "publicSha256": "1d72fc5a243a30d3672b1b330eca45ef931f70024ba0867def680882e6961dbc"
     },
     {
       "date": "2026-07-25",
@@ -1297,7 +1297,7 @@
       "publicPath": "2026/07/25/index.html",
       "sourceFile": "20260725_ALUX_AI智能体情报日报.html",
       "sha256": "180f43bc12a6cfdafae17d90019427b7b8d2338f7e07d98a8f80586f34943818",
-      "publicSha256": "179e173ba4691556672f2f4e6d0f5ddc1eaafe05a83e94e3f47ccc3b0ae6fafa"
+      "publicSha256": "4f5b470d0a222348233cdb545cef3a50bc3d73a1500aa4b3f8e8dac0fe45c515"
     },
     {
       "date": "2026-07-24",
@@ -1308,7 +1308,7 @@
       "publicPath": "2026/07/24/index.html",
       "sourceFile": "20260724_ALUX_AI智能体情报日报.html",
       "sha256": "7cca2fd978df3bc0ac2276659e97fde99bd76b3b6ce453356d7a451159baaace",
-      "publicSha256": "b08229718f8ac6447ecabbae0c6bc32a3a31053182d6b7dda1899c4f57378964"
+      "publicSha256": "208c02891621ca9c1de5152b1bb2ef80f7005909a0d3b0599941c49fcbc3fa51"
     },
     {
       "date": "2026-07-23",
@@ -1319,7 +1319,7 @@
       "publicPath": "2026/07/23/index.html",
       "sourceFile": "20260723_ALUX_AI智能体情报日报.html",
       "sha256": "78509969fa7802f18bdbce8993b5e48d1739e02f64ee90acc9a8d1fe5606e5e3",
-      "publicSha256": "e01a12ec3461e3c8180a94a0a804a01231f30adf39d6a574357797e59733621a"
+      "publicSha256": "e55455758e251699dc34ce6f32e9843a9ef1208740fc1a603b95e5795efe81cb"
     },
     {
       "date": "2026-07-22",
@@ -1330,7 +1330,7 @@
       "publicPath": "2026/07/22/index.html",
       "sourceFile": "20260722_ALUX_AI智能体情报日报.html",
       "sha256": "dba70034289d3dc8414cd9b070d9dc09dd02a2a7c1818c311f46a0f4d7eb9f51",
-      "publicSha256": "fad15b46cbd75db81df1ffab8a2791413a1d4f6f2165c2f05ac73d9da110ed1d"
+      "publicSha256": "963c87ccfbdbaa5ee3dadfb892e557c3295e4b04d4c79c548f41cb576e70b246"
     },
     {
       "date": "2026-07-21",
@@ -1341,7 +1341,7 @@
       "publicPath": "2026/07/21/index.html",
       "sourceFile": "20260721_ALUX_AI智能体情报日报.html",
       "sha256": "f9c4bba7b527da962ab0479dc935077183c4a17d8349d44420d06f42fb8e8a16",
-      "publicSha256": "2f2772c44f50b29cbf4f072a6a7d029d731bc2fd4301fb5c53770dd62b170e66"
+      "publicSha256": "f60d4503bea36764eb4ba637f9b9429bdbb843c587ec0aa1cae2859eeca08992"
     },
     {
       "date": "2026-07-20",
@@ -1352,7 +1352,7 @@
       "publicPath": "2026/07/20/index.html",
       "sourceFile": "20260720_ALUX_AI智能体情报日报.html",
       "sha256": "b226e6d3a31a5e438d02a35f529a602287b3b3b67ca61a2ec6e9b0ceb117988b",
-      "publicSha256": "ec9ea1f6674c77124ee9a7cc7b8563e0234eb3e9179bfd15e13003735d29f42f"
+      "publicSha256": "8d305439503742a3b410620212f9401a53ca646a961547b5bcd0e61610c0b101"
     },
     {
       "date": "2026-07-19",
@@ -1363,7 +1363,7 @@
       "publicPath": "2026/07/19/index.html",
       "sourceFile": "20260719_ALUX_AI智能体情报日报.html",
       "sha256": "9b8490633721545343579c420cd10d3c879575e9d6265fb5eec18eae95a74d91",
-      "publicSha256": "f49a0c43d6baea72186d28ccf9f38b6020496f378dace47d1b36d5ca1d7d49d3"
+      "publicSha256": "97aa23613f92aa522a45d5035aa57c920f7cebdee8b09806d618e36e8a295f3a"
     },
     {
       "date": "2026-07-18",
@@ -1374,7 +1374,7 @@
       "publicPath": "2026/07/18/index.html",
       "sourceFile": "20260718_ALUX_AI智能体情报日报.html",
       "sha256": "43a5591196ba32ccd746a8fed0e45535d28d88f7ec0c799b8ba4bb2735071fd8",
-      "publicSha256": "a8b2ee6d1d59571870c7d2d3f2ce86b13b9d615196fc7bfea5dd770914c4d2a7"
+      "publicSha256": "177095e82cc9eeed6feb119ce0b2ae13472ac353069e5790d69401867a68cff3"
     },
     {
       "date": "2026-07-17",
@@ -1385,7 +1385,7 @@
       "publicPath": "2026/07/17/index.html",
       "sourceFile": "20260717_ALUX_AI智能体情报日报.html",
       "sha256": "d4dc9d17ead25228637bec2c7d0341d757a2f3d5b4a43e736c5596a2e8bdc87d",
-      "publicSha256": "24484af1e014499ccb38f082061575a0d6d4d4f3d7269a81488f2194d242225e"
+      "publicSha256": "b8e9e526545e9d6d60509842ef1b395d31fabac1feb2a3cb819f5ba0568a82cf"
     },
     {
       "date": "2026-07-16",
@@ -1396,7 +1396,7 @@
       "publicPath": "2026/07/16/index.html",
       "sourceFile": "20260716_ALUX_AI智能体情报日报.html",
       "sha256": "5f13d9fb664f01f31d6eb5b8b01d79e6416e90188656d84fb8a10a81ff5b5114",
-      "publicSha256": "a39b2a89f959679dd12358470df5076db097f931265e8f6078b2cd125e0716e9"
+      "publicSha256": "571eecf55f35592077d22ffd1dd3ea0a68d5cf69e334c3cbfc31edf456fd6c85"
     },
     {
       "date": "2026-07-15",
@@ -1407,7 +1407,7 @@
       "publicPath": "2026/07/15/index.html",
       "sourceFile": "20260715_ALUX_AI智能体情报日报.html",
       "sha256": "d03a3f396311bf5c2a8db373286f312d222fa25cbf79d797685d8db62585650c",
-      "publicSha256": "55cf880a5c11123c912f9c393448c6a446660759374bd67cf1bed60ad12dc95a"
+      "publicSha256": "02a5ebc0389b42fde6a52b3ac2ecd3b57edf94338a1b7de019ad85c3f704c783"
     },
     {
       "date": "2026-07-14",
@@ -1418,7 +1418,7 @@
       "publicPath": "2026/07/14/index.html",
       "sourceFile": "20260714_ALUX_AI智能体情报日报.html",
       "sha256": "436d7ff772c8a9797c26a6a9af9ad4b8815cf133381e63f9b38486b23151ba0e",
-      "publicSha256": "a6e28f6e70c1460e42366451e1a1fe80bf439c32952fc3c0e34e9d0567e5dbc0"
+      "publicSha256": "c3aeb8d9fa9141725fca9f72925e189da77cf5507631cded8ac6a0c1451db2a2"
     },
     {
       "date": "2026-07-13",
@@ -1429,7 +1429,7 @@
       "publicPath": "2026/07/13/index.html",
       "sourceFile": "20260713_ALUX_AI智能体情报日报.html",
       "sha256": "ed58353c6f4ba65967d9f13bdeff2aed02e90303f297b6b15057bc5bc7dec5d7",
-      "publicSha256": "666aed96aaebdd1ec27e622fbf0c27f4a0383702481d2d4ec068cc0ce1a4ff30"
+      "publicSha256": "5c3c65709cc53074e891d8e7c7040deb499cd7371a09da6985432e1a79389c9d"
     },
     {
       "date": "2026-07-12",
@@ -1440,7 +1440,7 @@
       "publicPath": "2026/07/12/index.html",
       "sourceFile": "20260712_ALUX_AI智能体情报日报.html",
       "sha256": "ed6e42e47cb01c0963430f646955ac7bb47971ef4dadc7e56299bc7cc0dd0064",
-      "publicSha256": "8836c331bb5af71e655bdc09842fb2c2890f078336df8a34bb900cb54117adba"
+      "publicSha256": "708301a79bbfbd3ae11bac3c1eced300d9af86640c79a2ffd982b6260cf3d924"
     },
     {
       "date": "2026-07-11",
@@ -1451,7 +1451,7 @@
       "publicPath": "2026/07/11/index.html",
       "sourceFile": "20260711_ALUX_AI智能体情报日报.html",
       "sha256": "4d2ca426e41daff3e65add8b372ab00059a32ce66cfd280e0abe241c5ae2952f",
-      "publicSha256": "6ed7f7648cd69fedbbb5c7e0043a0659d9ac68c72a9d799ef7d5a9c2250d0cf2"
+      "publicSha256": "7f30da35035ecb12136a32ab44d9022702e2b7ef146a114715dda644bc3e0e46"
     },
     {
       "date": "2026-07-10",
@@ -1462,7 +1462,7 @@
       "publicPath": "2026/07/10/index.html",
       "sourceFile": "20260710_ALUX_AI智能体情报日报.html",
       "sha256": "4eb0c74ebd648fbe20dad6360b9a7b31684ddba4ff890c0521bd6331793821b1",
-      "publicSha256": "ef3e3c4533db2e2a67885a9d3228acec66b99332f4f35450e53750814758a4de"
+      "publicSha256": "f3f296904a4b01f6fcdac7a0236f74cb850f5afa2ca49f9225832817468300e6"
     },
     {
       "date": "2026-07-09",
@@ -1473,7 +1473,7 @@
       "publicPath": "2026/07/09/index.html",
       "sourceFile": "20260709_ALUX_AI智能体情报日报.html",
       "sha256": "75a138b69c5e3d89e9b04c912a813aaf47349ef15f8b573ba66e65f3de4357ef",
-      "publicSha256": "aa10d7512be07162d3e5f262675c9c67a4913b158c6e06afb8359d69aac0123e"
+      "publicSha256": "1bcf5b7c3ed8d9ea766f60d768c5f56e72c03417e5babf281584800c7a2c5754"
     },
     {
       "date": "2026-07-08",
@@ -1484,7 +1484,7 @@
       "publicPath": "2026/07/08/index.html",
       "sourceFile": "20260708_ALUX_AI智能体情报日报.html",
       "sha256": "bc0f1fbd1a8011658152f5b19b706d474a354b979ab6c5a9cbc5502b29ae1fe5",
-      "publicSha256": "900eab128186fb6cf99a7efa7ea4c063be3939423522a8ceb49eba3b20a86326"
+      "publicSha256": "9c4d8bfc8bd54a56d60e09ed752963ed3ed46cb01a33e7fb4abf659c34532b7a"
     },
     {
       "date": "2026-07-07",
@@ -1495,7 +1495,7 @@
       "publicPath": "2026/07/07/index.html",
       "sourceFile": "20260707_ALUX_AI智能体情报日报.html",
       "sha256": "57207203e446b4782cb86318e9865863fee9f5d7691d74e02bb44ef09aa6d60b",
-      "publicSha256": "0937cdddf1f9bf4ebe296af3a2e2f8e32e45149d99f4529d79159edff589f8b6"
+      "publicSha256": "41fc27283732cc4b955eff942dc74a06fd473382c79ef69ddd060449781b30a6"
     },
     {
       "date": "2026-07-06",
@@ -1506,7 +1506,7 @@
       "publicPath": "2026/07/06/index.html",
       "sourceFile": "20260706_ALUX_AI智能体情报日报.html",
       "sha256": "64619242852b3a83aca5bf2d7ebe354cce1c737fd0763b9d32b0697a15fd6ee1",
-      "publicSha256": "1fc1a4cb88170020c4ff79e3f77768bc4070b22640736c23f4a3e4dcbbc1c920"
+      "publicSha256": "68a24a210c9723459461a986e8cdc5a1b9df9a4d0b7b2e7b29ea6317a448e382"
     },
     {
       "date": "2026-07-05",
@@ -1517,7 +1517,7 @@
       "publicPath": "2026/07/05/index.html",
       "sourceFile": "20260705_ALUX_AI智能体情报日报.html",
       "sha256": "7e4454422ce170e81c6aff9bbf5bd16a57a82371076d6d7a10934fe9da6d780b",
-      "publicSha256": "4e061be05fb77395cef15d642d49ea9af53a49d8e85025611bfe15ed3910b523"
+      "publicSha256": "ba9bc4f11b24d92404890705dafbf449bb852286c5630ee0923e32df4e454a1d"
     },
     {
       "date": "2026-07-04",
@@ -1528,7 +1528,7 @@
       "publicPath": "2026/07/04/index.html",
       "sourceFile": "20260704_ALUX_AI智能体情报日报.html",
       "sha256": "2b71ed8cb40e30261d0921359cea087e54421f2b1bbb262f705d86e94b095937",
-      "publicSha256": "3e4e2e4b63e3cfa912a0df08b5c24b9679c80269febd4f5c51cd705a988a8e99"
+      "publicSha256": "e0b9778c07a3ac05a02c47cc7650e2824d7211512af07adfa4e9e0f6be0c07c4"
     },
     {
       "date": "2026-07-03",
@@ -1539,7 +1539,7 @@
       "publicPath": "2026/07/03/index.html",
       "sourceFile": "20260703_ALUX_AI智能体情报日报.html",
       "sha256": "a739476a917bc57f6a94713dd73083f0ae9c8076c96c2a73dc3ec354ebbfff3c",
-      "publicSha256": "62e7f74e906f3550efb3fe5cedcd0afecc2892eb157183924ad91eeab281332f"
+      "publicSha256": "16361cb660b5ef2893ea9de4abb82958cd0085374121a4557b261fc5ce29cce0"
     },
     {
       "date": "2026-07-02",
@@ -1550,7 +1550,7 @@
       "publicPath": "2026/07/02/index.html",
       "sourceFile": "20260702_ALUX_AI智能体情报日报.html",
       "sha256": "b1fbf92dc370d01bd8e6646cc4c0141968cf3635718503ff480c58c45fb03741",
-      "publicSha256": "5d660a696872ef56284a46d14ebefbcf46498e2a5112a5d2b6adf7058cf1c270"
+      "publicSha256": "b30fb5be6b33ee4db0596f21e30a28583718259d485f7fc9201af7dfb37e1355"
     },
     {
       "date": "2026-07-01",
@@ -1561,7 +1561,7 @@
       "publicPath": "2026/07/01/index.html",
       "sourceFile": "20260701_ALUX_AI智能体情报日报.html",
       "sha256": "0fcef64a8ebe184b8e15ae83946826e1895a99765ffb3bf696e3a55ccd0325ba",
-      "publicSha256": "68dd523cfcc68d38eafe53616e18d5b7b545be9fca49467ebbba1415705323c4"
+      "publicSha256": "ac89e7798ba5cd333f8665c2663dad2ef89ac8e2180adee8519d94ab022f9873"
     },
     {
       "date": "2026-06-30",
@@ -1572,7 +1572,7 @@
       "publicPath": "2026/06/30/index.html",
       "sourceFile": "20260630_ALUX_AI智能体情报日报.html",
       "sha256": "4ad8a6758bb8986d35907fe972ac58db1364496b053572d559f3faa13d974401",
-      "publicSha256": "fe1e2592139641ea507a985c726dcee9eff3f3b333b6be6369f00b27903804c8"
+      "publicSha256": "bea0b89cd6b0a75c7ef6d5c4c84f20576e23f8f5e4849e5857f68fb949f7ecdb"
     },
     {
       "date": "2026-06-29",
@@ -1583,7 +1583,7 @@
       "publicPath": "2026/06/29/index.html",
       "sourceFile": "20260629_ALUX_AI智能体情报日报.html",
       "sha256": "0fd59b90fd546d0c854b9985aec32c26ae7a4e2a9e98c9c493acf23296d99ac5",
-      "publicSha256": "89f11f8d79c4b2a53c9ed2696e061be51621832c6ad151836f4bba6f810f964e"
+      "publicSha256": "24e53fd07aef97edc5e790697c75fc2018931990b418e3feae9e809189d8d847"
     },
     {
       "date": "2026-06-28",
@@ -1594,7 +1594,7 @@
       "publicPath": "2026/06/28/index.html",
       "sourceFile": "20260628_ALUX_AI智能体情报日报.html",
       "sha256": "6ff2861a7bf06fa3afe7e12afc97b302834d61bd6526dd080524247f6c50fd6d",
-      "publicSha256": "6eb5688d4a30308b8e2ce4c3a686f357f0939aaccbc10b905e55c504cee3ab8d"
+      "publicSha256": "c4bd710539a3249dd2188da3dcf24ce643b0d3ca3d493dfa0d8f2e9a58fbc964"
     }
   ]
 }

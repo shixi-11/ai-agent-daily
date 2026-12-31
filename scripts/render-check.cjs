@@ -535,16 +535,16 @@ async function inspectHomepage(browser, locale, viewport) {
   if (result.monthLines.some((lines) => lines !== 1)) throw new Error(`${locale.key}/${viewport.name}: month heading wrapped ${result.monthLines}`);
   if (result.dateLines !== 1) throw new Error(`${locale.key}/${viewport.name}: archive range wrapped to ${result.dateLines} lines`);
   if (result.dateRangeBleed) throw new Error(`${locale.key}/${viewport.name}: archive range escaped its fact cell ${JSON.stringify(result.dateRangeBleed)}`);
-  if (!result.logoLoaded || result.logoSrc !== '/daily/assets/shixi-mark.png' || result.favicon !== '/daily/assets/shixi-favicon.png') {
+  if (!result.logoLoaded || result.logoSrc !== '/daily/assets/alux-mark.png' || result.favicon !== '/daily/assets/alux-favicon.png') {
     throw new Error(`${locale.key}/${viewport.name}: site logo/favicon missing`);
   }
-  if (result.logoAppearance.background !== 'rgba(0, 0, 0, 0)' ||
+  if (result.logoAppearance.background !== 'rgb(255, 255, 255)' ||
       result.logoAppearance.imageWidth < 26 ||
       result.logoAppearance.filter !== 'none') {
     throw new Error(`${locale.key}/${viewport.name}: framed site page mark drifted ${JSON.stringify(result.logoAppearance)}`);
   }
-  if (!result.faviconSurface || result.faviconSurface.naturalWidth !== 96 || result.faviconSurface.naturalHeight !== 96 ||
-      result.faviconSurface.opaquePixels < 24 || result.faviconSurface.darkPixels < 24) {
+  if (!result.faviconSurface || !result.faviconSurface.cornersAreWhite ||
+      result.faviconSurface.opaquePixels !== 1024 || result.faviconSurface.darkPixels < 24) {
     throw new Error(`${locale.key}/${viewport.name}: favicon does not match the site mark dimensions and visible detail ${JSON.stringify(result.faviconSurface)}`);
   }
   if (result.factBalance.some(({ top, bottom }) => Math.abs((top - 2) - bottom) > 1.5)) {
@@ -702,9 +702,9 @@ async function inspectReport(browser, locale, viewport, url, capture) {
   if (!result.alternate) throw new Error(`${locale.key}/${viewport.name}${url}: language alternate missing`);
   if (!result.canonical?.startsWith('https://ai.alux.network/daily/')) throw new Error(`${locale.key}/${viewport.name}${url}: canonical mismatch`);
   if (result.externalLinks === 0) throw new Error(`${locale.key}/${viewport.name}${url}: external sources missing`);
-  if (result.favicon !== '/daily/assets/shixi-favicon.png') throw new Error(`${locale.key}/${viewport.name}${url}: favicon missing`);
-  if (!result.faviconSurface || result.faviconSurface.naturalWidth !== 96 || result.faviconSurface.naturalHeight !== 96 ||
-      result.faviconSurface.opaquePixels < 24 || result.faviconSurface.darkPixels < 24) {
+  if (result.favicon !== '/daily/assets/alux-favicon.png') throw new Error(`${locale.key}/${viewport.name}${url}: favicon missing`);
+  if (!result.faviconSurface || !result.faviconSurface.cornersAreWhite ||
+      result.faviconSurface.opaquePixels !== 1024 || result.faviconSurface.darkPixels < 24) {
     throw new Error(`${locale.key}/${viewport.name}${url}: favicon does not match the site mark dimensions and visible detail ${JSON.stringify(result.faviconSurface)}`);
   }
   if (result.heatRowBleeds.length) throw new Error(`${locale.key}/${viewport.name}${url}: heat-row label overlap ${JSON.stringify(result.heatRowBleeds)}`);

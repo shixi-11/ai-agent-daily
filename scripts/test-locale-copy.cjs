@@ -34,10 +34,10 @@ for (const [zh, en] of [
     .some((error) => error.includes('untranslated UI copy')), `must reject untranslated label: ${en}`);
 }
 assert(home.zhHtml.includes('AI资讯日报<small lang="en">AI NEWS DAILY</small>'));
-assert(home.zhHtml.includes('/assets/shixi-mark.png'));
-assert(home.enHtml.includes('/assets/shixi-mark.png'));
-assert(home.zhHtml.includes('/assets/shixi-favicon.png'));
-assert(home.enHtml.includes('/assets/shixi-favicon.png'));
+assert(home.zhHtml.includes('/assets/alux-mark.png'));
+assert(home.enHtml.includes('/assets/alux-mark.png'));
+assert(home.zhHtml.includes('/assets/alux-favicon.png'));
+assert(home.enHtml.includes('/assets/alux-favicon.png'));
 assert(!home.zhHtml.includes('ALUX情报'));
 assert(!home.zhHtml.includes('日报归档'));
 assert(!home.enHtml.includes('ALUX Intelligence'));
