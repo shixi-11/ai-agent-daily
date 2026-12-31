@@ -1288,6 +1288,15 @@
       "translationSha256": "8597d20a948e05d2b6e40abe4296e344766c2275624b5d6f92f3748e93032725",
       "status": "reviewed",
       "reviewedAt": "2026-12-29T07:24:49.915Z"
+    },
+    {
+      "date": "2026-12-31",
+      "sourceFile": "20261231_ALUX_AI智能体情报日报.html",
+      "translationFile": "20261231.body.html",
+      "sourceSha256": "5ac0a511936de2b8f6c91ba5bce256dc0b17b8a1a5daedb79143f80784940a69",
+      "translationSha256": "ead8d76c5009dd7ade2cec6077cd6f29e79f63bd189561f6735124162bd85154",
+      "status": "reviewed",
+      "reviewedAt": "2026-12-31T01:38:45.872Z"
     }
   ]
 }

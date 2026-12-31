@@ -6,6 +6,13 @@
     <description>新模型、新产品与有趣发现。由光之十一出品。</description>
     <language>zh-CN</language>
     <item>
+      <title>2026-12-31 AI Agent从在线演示到本地试用</title>
+      <link>https://ai.alux.network/daily/2026/12/31/</link>
+      <guid>https://ai.alux.network/daily/2026/12/31/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+      <description>MiniCPM-o、MoGe-4D 和 Joi 交出可下载权重；图像、视频和推理工具更便于在自己的条件下验证。</description>
+    </item>
+    <item>
       <title>2026-12-29 AI Agent谁来保管会话</title>
       <link>https://ai.alux.network/daily/2026/12/29/</link>
       <guid>https://ai.alux.network/daily/2026/12/29/</guid>
@@ -207,13 +214,6 @@
       <guid>https://ai.alux.network/daily/2026/11/06/</guid>
       <pubDate>Thu, 05 Nov 2026 16:00:00 GMT</pubDate>
       <description>视频可以接着改，收藏能沿出处扩展，游戏世界由自己的Agent带路；安全与记忆研究则提醒我们，能力还要经得起核查。</description>
-    </item>
-    <item>
-      <title>2026-11-05 AI Agent创作入口与执行凭据</title>
-      <link>https://ai.alux.network/daily/2026/11/05/</link>
-      <guid>https://ai.alux.network/daily/2026/11/05/</guid>
-      <pubDate>Wed, 04 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Hy4加入视觉与电脑操作，GPT Image走向矢量与动图；另一边，原生运行时和小型创作工具让Agent更容易接进真实流程。</description>
     </item>
   </channel>
 </rss>

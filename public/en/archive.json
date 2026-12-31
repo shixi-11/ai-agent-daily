@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "en-US",
-  "generatedAt": "2026-12-29T07:24:49.915Z",
+  "generatedAt": "2026-12-31T01:38:45.872Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily/en",
   "publicationUrl": "https://ai.alux.network/daily/en/",
   "latest": {
-    "date": "2026-12-29",
-    "url": "/daily/en/2026/12/29/",
+    "date": "2026-12-31",
+    "url": "/daily/en/2026/12/31/",
     "latestUrl": "/daily/en/latest/",
-    "alternateUrl": "/daily/2026/12/29/"
+    "alternateUrl": "/daily/2026/12/31/"
   },
   "reports": [
+    {
+      "date": "2026-12-31",
+      "title": "AI Agent — Deployable Demos",
+      "lead": "MiniCPM-o, MoGe-4D, and Joi release weights, while image, video, and inference tools make more work testable on your own terms.",
+      "url": "/daily/en/2026/12/31/",
+      "alternateUrl": "/daily/2026/12/31/",
+      "publicPath": "en/2026/12/31/index.html",
+      "sourceFile": "20261231.body.html",
+      "sha256": "ead8d76c5009dd7ade2cec6077cd6f29e79f63bd189561f6735124162bd85154",
+      "publicSha256": "210c4743f9ef6ede275cfb9ef10a24cfdc7e4d2974cbe42f82ba0de3e75cf94e"
+    },
     {
       "date": "2026-12-29",
       "title": "AI Agent — Who holds session state?",
@@ -21,7 +32,7 @@
       "publicPath": "en/2026/12/29/index.html",
       "sourceFile": "20261229.body.html",
       "sha256": "8597d20a948e05d2b6e40abe4296e344766c2275624b5d6f92f3748e93032725",
-      "publicSha256": "0dc2904ff1bffc022f351bddcf0d8125984e67618bc90de4523bfa1ae68d4551"
+      "publicSha256": "e8023f07344ef9e20b0fab4d96da1b650aff873281bcc61a6ee556bac01374e8"
     },
     {
       "date": "2026-12-28",

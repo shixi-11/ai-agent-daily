@@ -1,17 +1,28 @@
 {
   "schemaVersion": 3,
   "locale": "zh-CN",
-  "generatedAt": "2026-12-29T07:24:49.915Z",
+  "generatedAt": "2026-12-31T01:38:45.872Z",
   "baseUrl": "https://ai.alux.network",
   "publicationPath": "/daily",
   "publicationUrl": "https://ai.alux.network/daily/",
   "latest": {
-    "date": "2026-12-29",
-    "url": "/daily/2026/12/29/",
+    "date": "2026-12-31",
+    "url": "/daily/2026/12/31/",
     "latestUrl": "/daily/latest/",
-    "alternateUrl": "/daily/en/2026/12/29/"
+    "alternateUrl": "/daily/en/2026/12/31/"
   },
   "reports": [
+    {
+      "date": "2026-12-31",
+      "title": "AI Agent从在线演示到本地试用",
+      "lead": "MiniCPM-o、MoGe-4D 和 Joi 交出可下载权重；图像、视频和推理工具更便于在自己的条件下验证。",
+      "url": "/daily/2026/12/31/",
+      "alternateUrl": "/daily/en/2026/12/31/",
+      "publicPath": "2026/12/31/index.html",
+      "sourceFile": "20261231_ALUX_AI智能体情报日报.html",
+      "sha256": "5ac0a511936de2b8f6c91ba5bce256dc0b17b8a1a5daedb79143f80784940a69",
+      "publicSha256": "5480157eec36fbaa62bc8533a014783d10978809f1fe1b318093ee1763f0cbcf"
+    },
     {
       "date": "2026-12-29",
       "title": "AI Agent谁来保管会话",
@@ -21,7 +32,7 @@
       "publicPath": "2026/12/29/index.html",
       "sourceFile": "20261229_ALUX_AI智能体情报日报.html",
       "sha256": "8f47a50d39f106721f5dd4977e8b87b0883dd127429faced7e1e6d180c0cd00a",
-      "publicSha256": "727bef2cb3da86313eefe63cec1b9dcc387fc6e6335333f0dc71c085b51be09e"
+      "publicSha256": "56ba86a45686b98fae58586b21ad0a8b940b4bd4884aa229262368adc5f3eef3"
     },
     {
       "date": "2026-12-28",
